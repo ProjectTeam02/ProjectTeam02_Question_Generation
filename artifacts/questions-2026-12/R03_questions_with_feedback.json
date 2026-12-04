@@ -1,0 +1,543 @@
+[
+  {
+    "authoringQuestionId": "R03-S0301-001",
+    "authoringVersion": 1,
+    "topicNo": 3,
+    "stageKey": "3-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0301",
+    "assessmentConceptRef": "C1101",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 거래에서 30만 원을 1년 동안 빌려줬더니 31만 2천 원을 돌려받았어요. 세금과 수수료가 없을 때, 1년 금리를 구하려면 이자 1만 2천 원을 무엇으로 나눠야 하나요?",
+    "choices": [
+      {
+        "text": "돌려받은 원리금 31만 2천 원",
+        "isCorrect": false,
+        "feedbackText": "원리금에는 이자가 이미 포함돼요. 금리는 이자가 붙기 전의 원금을 기준으로 구해요."
+      },
+      {
+        "text": "발생한 이자 1만 2천 원",
+        "isCorrect": false,
+        "feedbackText": "이자는 구하는 비율의 분자예요. 이 이자가 처음 원금에서 얼마나 되는지를 봐요."
+      },
+      {
+        "text": "처음 빌려준 원금 30만 원",
+        "isCorrect": true
+      },
+      {
+        "text": "원금에서 이자를 뺀 28만 8천 원",
+        "isCorrect": false,
+        "feedbackText": "받은 이자를 원금에서 차감할 이유가 없어요. 실제로 빌려준 30만 원에 이자가 붙었어요."
+      }
+    ],
+    "explanation": "금리는 원금에 대한 이자의 비율이에요. 1년 이자 1만 2천 원을 처음 빌려준 30만 원으로 나누면 연 4%예요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0301-C03",
+      "S0301-C05"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_847"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R03-S0301-002",
+    "authoringVersion": 1,
+    "topicNo": 3,
+    "stageKey": "3-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0301",
+    "assessmentConceptRef": "C1101",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 예금에 45만 원을 1년 맡겨요. 연 금리는 4%이고 이자는 만기에 한 번 지급돼요. 세금과 수수료가 없을 때, 1년 이자는 얼마인가요?",
+    "choices": [
+      {
+        "text": "4,500원",
+        "isCorrect": false,
+        "feedbackText": "4,500원은 45만 원의 1%예요. 약정 금리인 4%를 적용하세요."
+      },
+      {
+        "text": "18,000원",
+        "isCorrect": true
+      },
+      {
+        "text": "180,000원",
+        "isCorrect": false,
+        "feedbackText": "4%는 0.04예요. 0.4로 바꾸면 약정 금리의 열 배를 적용하게 돼요."
+      },
+      {
+        "text": "468,000원",
+        "isCorrect": false,
+        "feedbackText": "이 값은 원금과 이자를 합친 금액이에요. 여기서는 원금에 더해지는 이자만 구해요."
+      }
+    ],
+    "explanation": "한 기간의 이자는 원금에 그 기간에 해당하는 금리를 곱해요. 45만 원의 4%는 45만 원 × 0.04 = 18,000원이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0301-C04"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_847"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R03-S0301-003",
+    "authoringVersion": 1,
+    "topicNo": 3,
+    "stageKey": "3-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0301",
+    "assessmentConceptRef": "C1101",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 거래 A는 원금 30만 원, 거래 B는 원금 60만 원이에요. 둘 다 기간은 1년이고 수수료 없이 이자 1만 8천 원을 받았어요. 두 거래의 연 금리를 바르게 비교한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "연 금리는 같아요. 이자의 액수가 같기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "같은 이자라도 원금에서 차지하는 비율은 달라요. 이자를 각 거래의 원금으로 나누세요."
+      },
+      {
+        "text": "B가 더 높아요. 더 큰 원금을 맡겼기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "같은 이자액을 더 큰 원금으로 나누면 비율은 작아져요."
+      },
+      {
+        "text": "연 금리는 비교할 수 없어요. 만기에 돌려받는 합계가 없기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "원금과 1년 이자만으로 금리를 구할 수 있어요. 이자까지 더한 만기 합계를 분모로 사용하지 않아요."
+      },
+      {
+        "text": "A가 더 높아요. 같은 이자를 더 작은 원금으로 나누기 때문이에요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "이자 1만 8천 원을 각각의 원금으로 나누면 A는 연 6%, B는 연 3%예요. 기간과 이자가 같을 때 원금이 작은 거래의 금리가 더 높아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0301-C04"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_847"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R03-S0302-001",
+    "authoringVersion": 1,
+    "topicNo": 3,
+    "stageKey": "3-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0302",
+    "assessmentConceptRef": "C1102",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 예금에 맡긴 돈의 구매력이 지난 1년 동안 늘었는지 판단하려고 해요. 세금과 수수료는 제외해요. 어떤 두 비율을 비교해야 하나요?",
+    "choices": [
+      {
+        "text": "예금의 1년 명목금리와 같은 1년의 물가상승률",
+        "isCorrect": true
+      },
+      {
+        "text": "예금의 1년 명목금리와 예금 가입 당시의 물가수준",
+        "isCorrect": false,
+        "feedbackText": "가입 때의 물가수준만으로는 그 뒤 가격이 얼마나 움직였는지 알 수 없어요."
+      },
+      {
+        "text": "예금의 1년 명목금리와 앞으로 1년의 예상 물가상승률",
+        "isCorrect": false,
+        "feedbackText": "이미 지난 1년의 구매력은 그 예금 기간에 실제로 관찰한 물가 변화로 판단해요."
+      },
+      {
+        "text": "예금 가입 당시와 만기 때의 물가상승률",
+        "isCorrect": false,
+        "feedbackText": "물가만 비교하면 예금액이 얼마나 늘었는지 반영하지 못해요."
+      }
+    ],
+    "explanation": "구매력은 돈으로 살 수 있는 양이에요. 예금액이 증가한 비율인 1년 명목금리와 같은 기간에 물가가 오른 비율을 비교해야 해요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0302-C03",
+      "S0302-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0234",
+      "bok2026-0405"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R03-S0302-002",
+    "authoringVersion": 1,
+    "topicNo": 3,
+    "stageKey": "3-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0302",
+    "assessmentConceptRef": "C1102",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 예금의 1년 명목금리는 2%였어요. 세금과 수수료를 무시하고, 같은 1년 동안 물가가 5% 올랐다고 해요. 이 예금액으로 살 수 있는 양은 어떻게 변했나요?",
+    "choices": [
+      {
+        "text": "늘었어요. 예금액 자체가 증가했기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "예금액이 늘어도 물가가 더 빠르게 오르면 살 수 있는 양은 줄어요."
+      },
+      {
+        "text": "그대로예요. 두 비율이 모두 양수이기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "구매력이 같으려면 두 비율의 부호뿐 아니라 크기도 같아야 해요."
+      },
+      {
+        "text": "줄었어요. 물가가 예금액보다 더 큰 비율로 올랐기 때문이에요.",
+        "isCorrect": true
+      },
+      {
+        "text": "알 수 없어요. 예금한 원금이 얼마인지 모르기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "같은 기간에 돈과 물가가 변한 비율을 알면 구체적인 원금 없이도 구매력의 방향을 판단할 수 있어요."
+      }
+    ],
+    "explanation": "예금액은 2% 늘었지만 물가는 같은 기간에 5% 올랐어요. 돈이 불어나는 속도보다 물가가 올라가는 속도가 빨랐으므로 구매력은 줄었어요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0302-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0234",
+      "bok2026-0405"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R03-S0302-003",
+    "authoringVersion": 1,
+    "topicNo": 3,
+    "stageKey": "3-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0302",
+    "assessmentConceptRef": "C1102",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "세금과 수수료가 없는 가상 예금에 넣은 돈이 1년 동안 4% 늘었어요. 이 기간에 물가도 정확히 4% 올랐어요. 기간이 끝났을 때 예금액의 구매력은 어떻게 됐나요?",
+    "choices": [
+      {
+        "text": "높아졌어요. 살 수 있는 양도 잔액과 같은 비율로 늘어요.",
+        "isCorrect": false,
+        "feedbackText": "잔액은 늘었지만 같은 물건을 사는 데 드는 비용도 같은 비율로 늘었어요."
+      },
+      {
+        "text": "그대로예요. 예금액과 물가가 같은 비율로 늘었어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "낮아졌어요. 물가가 조금이라도 오르면 항상 줄어요.",
+        "isCorrect": false,
+        "feedbackText": "예금액도 변했어요. 구매력은 물가만 보고 판단할 수 없어요."
+      },
+      {
+        "text": "알 수 없어요. 앞으로 물가가 더 변할 수 있어요.",
+        "isCorrect": false,
+        "feedbackText": "묻는 시점은 이미 끝난 1년 뒤예요. 그 다음의 물가는 이 비교에 필요하지 않아요."
+      }
+    ],
+    "explanation": "예금액과 같은 물건을 사는 비용이 모두 처음의 1.04배가 됐어요. 돈과 가격이 똑같은 비율로 움직여 이 돈으로 살 수 있는 양은 그대로예요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0302-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0234",
+      "bok2026-0405"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R03-S0303-001",
+    "authoringVersion": 1,
+    "topicNo": 3,
+    "stageKey": "3-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0303",
+    "assessmentConceptRef": "S0303:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 대출 A의 금리는 2년 약정 동안 연 4%로 유지돼요. B의 금리는 처음 연 4%지만 6개월마다 계약상 준거금리에 고정 가산금리를 더해 다시 정해요. 두 약정을 바르게 분류한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "A는 변동금리, B는 고정금리예요.",
+        "isCorrect": false,
+        "feedbackText": "고정과 변동은 처음 몇 %인지가 아니라 약정 기간에 금리를 다시 정하는지를 보고 구별해요."
+      },
+      {
+        "text": "A는 고정금리, B는 변동금리예요.",
+        "isCorrect": true
+      },
+      {
+        "text": "A와 B 모두 고정금리예요.",
+        "isCorrect": false,
+        "feedbackText": "두 금리가 시작할 때 같아도 B는 조정일마다 준거금리를 다시 반영해요."
+      },
+      {
+        "text": "A와 B 모두 변동금리예요.",
+        "isCorrect": false,
+        "feedbackText": "외부 금리가 바뀌어도 A는 약정 기간 동안 연 4%가 유지돼요."
+      }
+    ],
+    "explanation": "A는 약정 기간에 금리가 일정하므로 고정금리예요. B는 6개월마다 준거금리에 따라 약정금리를 다시 정하므로 변동금리예요.",
+    "difficulty": "EASY",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0303-C02"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0044"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R03-S0303-002",
+    "authoringVersion": 1,
+    "topicNo": 3,
+    "stageKey": "3-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0303",
+    "assessmentConceptRef": "S0303:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 변동금리 대출은 매년 조정일에 연 준거금리와 고정 가산금리 1.2%p를 더해 다음 1년의 금리를 정해요. 연 준거금리가 직전 조정일의 3.5%에서 이번 조정일에는 2.0%로 내렸어요. 원금, 이자 적용 기간, 다른 계약 조건이 같다면 조정 뒤 1년 이자는 직전 1년보다 어떻게 되나요?",
+    "choices": [
+      {
+        "text": "늘어요. 낮아진 준거금리만큼 가산금리가 자동으로 올라요.",
+        "isCorrect": false,
+        "feedbackText": "이 약정의 가산금리는 1.2%p로 고정되어 있어서 준거금리 하락을 상쇄하지 않아요."
+      },
+      {
+        "text": "그대로예요. 원금이 같으면 언제나 이자도 같아요.",
+        "isCorrect": false,
+        "feedbackText": "이자는 원금뿐 아니라 적용 금리에도 달려 있어요. 이번 조정일에 낮아진 준거금리를 반영했어요."
+      },
+      {
+        "text": "줄어요. 고정 가산금리에 더하는 준거금리가 조정일에 낮아졌어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "비교할 수 없어요. 원금의 정확한 액수가 없어요.",
+        "isCorrect": false,
+        "feedbackText": "두 기간의 원금이 같고 적용 금리가 낮아졌으므로 원금의 구체적인 액수 없이도 증감 방향은 알 수 있어요."
+      }
+    ],
+    "explanation": "고정 가산금리 1.2%p를 더하면 직전 금리는 연 4.7%, 조정 뒤에는 연 3.2%예요. 같은 원금에 같은 기간 동안 더 낮은 금리를 적용하므로 이자가 줄어요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0303-C03",
+      "S0303-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0044",
+      "bok2026-0007"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R03-S0303-003",
+    "authoringVersion": 1,
+    "topicNo": 3,
+    "stageKey": "3-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0303",
+    "assessmentConceptRef": "S0303:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 변동금리 대출은 1월 1일과 7월 1일에만 ‘준거금리 + 고정 가산금리 1.5%p’를 적용해 금리를 다시 정해요. 1월 1일에 준거금리는 연 3.0%였고, 5월에 연 4.2%로 올랐어요. 약정 변경이나 예외 조정이 없다면 6월에 적용되는 대출금리는 얼마인가요?",
+    "choices": [
+      {
+        "text": "연 5.7%",
+        "isCorrect": false,
+        "feedbackText": "연 4.2%에 1.5%p를 더한 값이지만, 6월에는 약정한 다음 조정일이 아직 오지 않았어요."
+      },
+      {
+        "text": "연 4.2%",
+        "isCorrect": false,
+        "feedbackText": "지금의 준거금리만 읽은 값이에요. 적용 중인 대출금리는 직전 조정일에 가산금리까지 포함해 정했어요."
+      },
+      {
+        "text": "연 3.0%",
+        "isCorrect": false,
+        "feedbackText": "직전 조정일의 준거금리만 읽은 값이에요. 약정 대출금리에는 1.5%p도 포함돼요."
+      },
+      {
+        "text": "연 4.5%",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "6월은 1월 1일과 7월 1일 사이에 있어요. 다음 조정일까지는 1월 1일에 정한 연 3.0% + 1.5%p = 연 4.5%가 적용돼요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0303-C02",
+      "S0303-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0044",
+      "bok2026-0007"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R03-S0304-001",
+    "authoringVersion": 1,
+    "topicNo": 3,
+    "stageKey": "3-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0304",
+    "assessmentConceptRef": "C1204",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 대출은 매년 말 이자를 내요. 원금 80만 원 중 첫해 말에 원금 20만 원과 첫해 이자 4만 원을 냈고, 둘째 해 말까지 다른 납부는 없어요. 둘째 해 이자를 구할 때 연 금리를 곱할 기준 금액은 무엇인가요?",
+    "choices": [
+      {
+        "text": "둘째 해 초에 남아 있는 원금 60만 원",
+        "isCorrect": true
+      },
+      {
+        "text": "처음 빌린 원금 80만 원",
+        "isCorrect": false,
+        "feedbackText": "첫해 말에 원금 20만 원을 갚았으므로 둘째 해에는 원금이 처음보다 작아요."
+      },
+      {
+        "text": "첫해 말에 갚은 원금 20만 원",
+        "isCorrect": false,
+        "feedbackText": "이미 갚은 20만 원은 둘째 해에 이자가 붙는 원금에 포함되지 않아요."
+      },
+      {
+        "text": "첫해에 낸 이자를 빼서 구한 56만 원",
+        "isCorrect": false,
+        "feedbackText": "첫해 이자 4만 원을 낸 것은 원금을 갚은 것과 별개예요. 남은 원금에서 이자를 한 번 더 빼지 않아요."
+      }
+    ],
+    "explanation": "이 약정에서는 기간 시작 시점에 남은 원금에 금리를 적용해요. 둘째 해 시작 때 남은 원금은 80만 원 − 20만 원 = 60만 원이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0304-C02"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R03-S0304-002",
+    "authoringVersion": 1,
+    "topicNo": 3,
+    "stageKey": "3-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0304",
+    "assessmentConceptRef": "C1204",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 대출 원금 90만 원에 연 4%를 적용해요. 첫해 말에 이자와 함께 원금 30만 원을 갚았어요. 둘째 해에는 끝날 때까지 원금 변동이 없고 수수료도 없어요. 둘째 해 이자는 얼마인가요?",
+    "choices": [
+      {
+        "text": "36,000원",
+        "isCorrect": false,
+        "feedbackText": "처음 원금 90만 원에 4%를 적용한 값이에요. 먼저 첫해 말에 갚은 원금을 빼세요."
+      },
+      {
+        "text": "12,000원",
+        "isCorrect": false,
+        "feedbackText": "원금 30만 원은 이미 갚은 금액이에요. 이자는 둘째 해에도 남아 있는 원금에 붙어요."
+      },
+      {
+        "text": "60만 원",
+        "isCorrect": false,
+        "feedbackText": "60만 원은 둘째 해 초의 원금 잔액이에요. 여기에 연 4%를 적용해야 이자가 돼요."
+      },
+      {
+        "text": "24,000원",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "첫해 말에 30만 원을 갚아 둘째 해 시작의 잔액은 90만 원 − 30만 원 = 60만 원이에요. 둘째 해 이자는 60만 원 × 0.04 = 24,000원이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0304-C02",
+      "S0304-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R03-S0304-003",
+    "authoringVersion": 1,
+    "topicNo": 3,
+    "stageKey": "3-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0304",
+    "assessmentConceptRef": "C1204",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 대출 A와 B는 원금 160만 원, 연 6%, 2년 만기로 같아요. 해마다 말에 그해 초 원금 잔액에 대한 이자와 약정된 원금을 내요. 수수료는 없어요.\nA: 원금 상환액은 첫해 말 0원, 둘째 해 말 160만 원\nB: 원금 상환액은 첫해 말 80만 원, 둘째 해 말 80만 원\n두 대출의 2년 총이자를 바르게 비교한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "총이자는 같아요. 둘 다 갚는 원금의 합계가 같아요.",
+        "isCorrect": false,
+        "feedbackText": "모두 갚은 원금은 같지만, 둘째 해 초에 아직 남아 있는 원금은 달라요."
+      },
+      {
+        "text": "B의 총이자가 A보다 48,000원 적어요. B는 둘째 해 초 원금이 80만 원만 남아요.",
+        "isCorrect": true
+      },
+      {
+        "text": "A의 총이자가 B보다 48,000원 적어요. A는 원금을 마지막에만 갚아요.",
+        "isCorrect": false,
+        "feedbackText": "A는 원금을 늦게 갚으므로 둘째 해에 이자가 붙는 기준 금액이 더 커요."
+      },
+      {
+        "text": "B의 총이자가 A보다 96,000원 적어요. B는 둘째 해 이자를 내지 않아요.",
+        "isCorrect": false,
+        "feedbackText": "B도 둘째 해에 원금 80만 원이 남아 있으므로 48,000원의 이자를 내요."
+      }
+    ],
+    "explanation": "A는 두 해 모두 160만 원에 6%가 붙어 192,000원이에요. B는 첫해 96,000원, 둘째 해 48,000원으로 총 144,000원이에요. B가 원금을 먼저 줄여 총이자가 48,000원 적어요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0304-C03",
+      "S0304-C04",
+      "S0304-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_REPAYMENT_EXAMPLE",
+      "kdi_dic_1267"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  }
+]

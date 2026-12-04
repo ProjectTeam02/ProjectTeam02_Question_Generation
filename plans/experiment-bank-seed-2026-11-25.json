@@ -1,0 +1,15 @@
+{
+  "scope": "Saved successful local experiment only; not production bank",
+  "sourceResults": [
+    "run-results/kdi-inflation-20261124-01/result.json"
+  ],
+  "bankSnapshot": {
+    "complete": true,
+    "questions": [
+      {
+        "questionId": "62e27866-50bd-4c0e-9eea-ba4fdeb253f9:0",
+        "question": "다음 중 경제학에서 말하는 인플레이션을 가장 알맞게 설명한 것은 무엇인가?"
+      }
+    ]
+  }
+}

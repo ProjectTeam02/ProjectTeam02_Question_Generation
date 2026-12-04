@@ -1,0 +1,472 @@
+[
+  {
+    "authoringQuestionId": "R09-BOSS-001",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0901",
+    "assessmentConceptRef": "C1004",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행의 장부에는 고객에게 받을 대출금 72만 원, 결제에 쓸 준비금 18만 원, 고객에게 돌려줄 예금 64만 원과 자본만 적혀 있어요. 가은행의 자본은 얼마예요?",
+    "choices": [
+      {
+        "text": "8만 원",
+        "isCorrect": false,
+        "feedbackText": "대출금 72만 원에서 예금 64만 원만 빼면 8만 원이에요. 은행이 보유한 준비금 18만 원도 자산에 포함해야 해요."
+      },
+      {
+        "text": "26만 원",
+        "isCorrect": true
+      },
+      {
+        "text": "64만 원",
+        "isCorrect": false,
+        "feedbackText": "64만 원은 은행이 고객에게 돌려줘야 할 예금이에요. 자본을 찾으려면 은행 전체 자산에서 이 금액을 빼야 해요."
+      },
+      {
+        "text": "90만 원",
+        "isCorrect": false,
+        "feedbackText": "90만 원은 대출금과 준비금을 합한 총자산이에요. 이 안에는 은행이 예금 고객에게 갚아야 할 몫도 있어요."
+      }
+    ],
+    "explanation": "가은행의 자산은 대출금 72만 원과 준비금 18만 원을 더한 90만 원이에요. 예금부채 64만 원을 빼면 자본은 26만 원이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0901-C02",
+      "S0901-C03",
+      "S0901-C04",
+      "S0901-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0607",
+      "kdi_dic_887",
+      "bok2026-0435"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-BOSS-002",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0901",
+    "assessmentConceptRef": "C1004",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "나은행은 각각 다른 고객에게 받을 대출금 65만 원과 돌려줄 예금 75만 원이 있어요. 준비금은 35만 원, 자본은 25만 원이에요. 직원이 대출금에서 예금을 뺀 뒤 준비금을 더한 25만 원만 자산으로 쓰고, 부채 칸은 비워 뒀어요. 양쪽 합계가 25만 원으로 일치하는데, 이 장부를 어떻게 고쳐야 할까요?",
+    "choices": [
+      {
+        "text": "합계가 같으므로 자산 25만 원, 부채 0원으로 둬요.",
+        "isCorrect": false,
+        "feedbackText": "예금을 자산에서 빼고 부채에서도 누락하면 양쪽 합계가 같을 수 있어요. 장부에는 여전히 고객에게 돌려줘야 할 의무가 남아 있어요."
+      },
+      {
+        "text": "대출금만 자산에 65만 원, 예금만 부채에 75만 원으로 적어요.",
+        "isCorrect": false,
+        "feedbackText": "대출금과 예금을 따로 기록해야 한다는 방향은 맞아요. 다만 은행이 보유한 준비금 35만 원도 자산에 포함해야 해요."
+      },
+      {
+        "text": "대출금과 예금을 모두 자산으로 옮겨 자산 175만 원으로 적어요.",
+        "isCorrect": false,
+        "feedbackText": "은행이 예금을 받고 보유하게 된 자금과 고객에게 예금을 갚아야 할 의무는 구분해요. 나은행의 고객 예금 75만 원은 부채예요."
+      },
+      {
+        "text": "대출금과 준비금을 합해 자산 100만 원, 예금을 부채 75만 원으로 적어요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "서로 다른 고객에게 받을 대출금과 돌려줄 예금은 별개의 권리와 의무예요. 자산은 대출금 65만 원과 준비금 35만 원을 합친 100만 원, 부채는 예금 75만 원이에요. 부채 75만 원과 자본 25만 원을 합하면 자산 100만 원과 일치해요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0901-C02",
+      "S0901-C03",
+      "S0901-C04",
+      "S0901-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0607",
+      "kdi_dic_887",
+      "bok2026-0435"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-BOSS-003",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0902",
+    "assessmentConceptRef": "C1006",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행이 민수와 유나에게 각각 20만 원을 빌려주기로 했어요. 민수의 대출은 아직 실행되지 않았고, 유나의 대출만 실행되어 유나의 가은행 계좌에 전액 들어왔어요. 다른 거래는 없어요. 이번에 늘어난 대출자산과 예금부채는 누구의 대출 때문에 생겼나요?",
+    "choices": [
+      {
+        "text": "유나의 대출 때문에 두 항목이 모두 늘었어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "민수의 대출 때문에 두 항목이 모두 늘었어요.",
+        "isCorrect": false,
+        "feedbackText": "민수의 대출은 아직 실행되지 않았어요. 이번에 실제로 대출금이 입금된 계좌를 찾아야 해요."
+      },
+      {
+        "text": "두 사람의 대출 때문에 두 항목이 모두 늘었어요.",
+        "isCorrect": false,
+        "feedbackText": "빌려주기로 한 금액을 모두 더하면 아직 실행되지 않은 민수의 대출까지 들어가요."
+      },
+      {
+        "text": "민수의 대출 때문에 대출자산이, 유나의 대출 때문에 예금부채가 늘었어요.",
+        "isCorrect": false,
+        "feedbackText": "유나에게 실제로 대출해 주면서 가은행은 유나에게 돌려받을 권리도 얻었어요. 두 항목은 같은 대출 거래에서 생겨요."
+      }
+    ],
+    "explanation": "유나의 대출만 실행됐어요. 가은행에서는 유나에게 받을 대출금 20만 원이 자산에, 유나 계좌에 생긴 예금 20만 원이 부채에 함께 더해져요.",
+    "difficulty": "EASY",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0902-C02",
+      "S0902-C03",
+      "S0902-C04",
+      "S0902-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-BOSS-004",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0902",
+    "assessmentConceptRef": "C1006",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행은 소라에게 50만 원을 대출해 소라의 가은행 계좌에 넣었어요. 소라는 그중 14만 원을 같은 가은행에 계좌가 있는 가게에 이체했어요. 별도 수수료나 다른 거래가 없을 때, 대출 직전과 비교해 가은행의 고객 예금 합계는 얼마나 늘었나요?",
+    "choices": [
+      {
+        "text": "14만 원",
+        "isCorrect": false,
+        "feedbackText": "14만 원은 소라에게서 가게로 옮긴 금액이에요. 가게 계좌의 증가액만 보면 대출로 처음 늘어난 예금을 빠뜨리게 돼요."
+      },
+      {
+        "text": "36만 원",
+        "isCorrect": false,
+        "feedbackText": "36만 원은 대출로 받은 50만 원 중 소라 계좌에 남은 몫이에요. 같은 은행의 가게 계좌에 들어간 14만 원도 합계에 포함해요."
+      },
+      {
+        "text": "50만 원",
+        "isCorrect": true
+      },
+      {
+        "text": "64만 원",
+        "isCorrect": false,
+        "feedbackText": "64만 원으로 세면 대출 때 생긴 50만 원에 이미 포함된 14만 원을 한 번 더 더하게 돼요."
+      }
+    ],
+    "explanation": "대출이 실행되면서 가은행의 고객 예금 합계가 50만 원 늘어요. 소라 계좌에서 14만 원이 줄고 가게 계좌에서 같은 금액이 늘었으므로, 같은 은행 안에서 한 이체는 그 합계를 바꾸지 않아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0902-C02",
+      "S0902-C03",
+      "S0902-C04",
+      "S0902-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-BOSS-005",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0902",
+    "assessmentConceptRef": "C1006",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행이 은지에게 48만 원을 대출해 은지의 가은행 계좌에 넣었어요. 이후 은지가 18만 원을 나은행 고객에게 보냈고, 두 은행은 중앙은행 결제계좌로 그 한 건을 결제했어요. 수수료와 다른 거래는 없어요. 대출 직전과 비교해 두 은행의 고객 예금 합계와 중앙은행 결제계좌 잔액 합계는 어떻게 달라졌나요?",
+    "choices": [
+      {
+        "text": "고객 예금 합계는 30만 원 늘고, 결제계좌 잔액 합계는 그대로예요.",
+        "isCorrect": false,
+        "feedbackText": "30만 원은 가은행 계좌에 남은 몫이에요. 나은행 고객의 예금에 더해진 18만 원도 두 은행의 합계에 들어가요."
+      },
+      {
+        "text": "고객 예금 합계는 48만 원 늘고, 결제계좌 잔액 합계는 그대로예요.",
+        "isCorrect": true
+      },
+      {
+        "text": "고객 예금 합계는 48만 원 늘고, 결제계좌 잔액 합계도 18만 원 늘어요.",
+        "isCorrect": false,
+        "feedbackText": "나은행의 결제계좌 잔액은 18만 원 늘지만 가은행 잔액이 같은 금액만큼 줄어요. 두 은행의 결제계좌 잔액을 합하면 늘지 않아요."
+      },
+      {
+        "text": "고객 예금 합계는 66만 원 늘고, 결제계좌 잔액 합계도 18만 원 늘어요.",
+        "isCorrect": false,
+        "feedbackText": "나은행에 들어온 18만 원은 가은행에서 넘어온 몫이에요. 고객 예금과 결제계좌 잔액 모두에서 가은행이 보낸 금액도 빼야 해요."
+      }
+    ],
+    "explanation": "대출을 받을 때 고객 예금 48만 원이 늘고 결제계좌에서는 자금이 이동하지 않아요. 타행 결제 때 가은행 고객 예금과 결제계좌 잔액이 각각 18만 원 줄고 나은행의 두 잔액은 각각 18만 원 늘어요. 따라서 두 은행을 합하면 처음 대출 때 생긴 예금 48만 원만 순증해요.",
+    "difficulty": "HARD",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0902-C02",
+      "S0902-C03",
+      "S0902-C04",
+      "S0902-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-BOSS-006",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0903",
+    "assessmentConceptRef": "S0903:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행에는 결제할 자금도, 손실을 감당할 자본도 충분해요. 대출 신청도 많이 들어왔지만, 은행이 살펴보니 신청자들이 현재 소득으로는 원리금을 갚기 어려웠어요. 주어진 여건에서 어떤 변화가 생기면 추가 대출의 제약을 직접 줄일 수 있나요?",
+    "choices": [
+      {
+        "text": "신청자들의 소득이 안정되어 원리금을 갚을 가능성이 높아져요.",
+        "isCorrect": true
+      },
+      {
+        "text": "은행이 결제에 바로 쓸 수 있는 자금을 더 확보해요.",
+        "isCorrect": false,
+        "feedbackText": "가은행은 이미 결제자금이 충분해요. 결제자금을 더 늘려도 이번 사례에서 드러난 신청자들의 상환 문제는 남아요."
+      },
+      {
+        "text": "갚을 여건은 그대로인 신청자들이 대출을 더 많이 신청해요.",
+        "isCorrect": false,
+        "feedbackText": "대출 신청이 늘면 수요는 커져요. 이 사례에서는 이미 신청이 많고, 실제로 갚을 수 있는지가 제약이에요."
+      },
+      {
+        "text": "은행이 예상 손실에 대비할 자본을 더 확보해요.",
+        "isCorrect": false,
+        "feedbackText": "자본은 은행이 손실을 버틸 여유예요. 이 경우 자본은 이미 충분하고, 신청자의 상환 가능성을 확인해야 해요."
+      }
+    ],
+    "explanation": "가은행에 대출 신청은 들어오지만, 신청자들이 갚기 어려워 은행이 승인하기 어려운 상황이에요. 신청자 소득이 안정되어 상환 가능성이 높아지면 이 제약이 직접 줄어요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0903-C02",
+      "S0903-C03",
+      "S0903-C04",
+      "S0903-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LENDING_CONSTRAINTS"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-BOSS-007",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0903",
+    "assessmentConceptRef": "S0903:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 은행의 대출 심사 회의예요. 상환 가능성이 있는 신청자들의 대출 요청은 총 80억 원이고, 요청액의 일부만 승인할 수도 있어요. 은행은 결제자금 여건으로는 최대 45억 원, 손실을 감당할 자본 여건으로는 최대 30억 원을 승인할 수 있고 두 한도를 모두 지켜요. 결제자금 기준 한도만 60억 원으로 높아지면 최대 승인 가능액은 얼마예요?",
+    "choices": [
+      {
+        "text": "15억 원",
+        "isCorrect": false,
+        "feedbackText": "15억 원은 결제자금 기준 한도의 증가폭이에요. 질문은 한도가 바뀐 뒤 승인할 수 있는 전체 금액을 물어요."
+      },
+      {
+        "text": "45억 원",
+        "isCorrect": false,
+        "feedbackText": "45억 원은 커지기 전의 결제자금 기준 한도예요. 그전에도 자본 기준 한도 30억 원 때문에 45억 원까지 승인할 수 없었어요."
+      },
+      {
+        "text": "60억 원",
+        "isCorrect": false,
+        "feedbackText": "60억 원까지는 결제자금 조건을 만족해요. 자본 기준으로는 30억 원까지만 가능하므로 두 한도를 함께 확인해야 해요."
+      },
+      {
+        "text": "30억 원",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "추가 대출은 이 사례에서 제시한 결제자금 기준 한도와 자본 기준 한도를 모두 지켜야 해요. 자본으로 감당할 수 있는 최댓값은 30억 원으로 그대로이므로, 결제자금 기준 한도가 높아져도 30억 원이 최대예요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0903-C02",
+      "S0903-C03",
+      "S0903-C04",
+      "S0903-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LENDING_CONSTRAINTS"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-BOSS-008",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0904",
+    "assessmentConceptRef": "C2803",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행은 오늘 오후 3시까지 20억 원을 지급해야 하고, 바로 쓸 수 있는 돈은 12억 원이에요. 내일 받을 대출 원금 10억 원이 예정돼 있어요. 차입자가 원금을 전액 일찍 갚아 오늘 오후 2시에 실제로 그 돈을 쓸 수 있게 됐어요. 이때 오늘 지급에 필요한 자금은 어떻게 달라졌나요?",
+    "choices": [
+      {
+        "text": "8억 원이 모자란 상태가 그대로예요.",
+        "isCorrect": false,
+        "feedbackText": "오후 2시에 실제로 받은 원금은 오후 3시 지급에 쓸 수 있어요. 오늘 은행이 쓸 수 있는 돈을 다시 계산해야 해요."
+      },
+      {
+        "text": "8억 원 부족했다가 지급액보다 2억 원 많아져요.",
+        "isCorrect": true
+      },
+      {
+        "text": "8억 원 부족했다가 지급액과 정확히 같아져요.",
+        "isCorrect": false,
+        "feedbackText": "처음 부족분은 8억 원이고 일찍 들어온 돈은 10억 원이에요. 부족분을 채우고도 2억 원이 남아요."
+      },
+      {
+        "text": "원금이 들어온 만큼 지급해야 할 금액도 30억 원으로 늘어요.",
+        "isCorrect": false,
+        "feedbackText": "은행이 대출 원금을 돌려받는 일은 쓸 수 있는 자금이 들어오는 일이에요. 주어진 지급 의무 20억 원에는 변화가 없어요."
+      }
+    ],
+    "explanation": "처음에는 오늘 지급할 20억 원에 비해 바로 쓸 돈이 12억 원이라 8억 원이 모자랐어요. 지급 시각 전에 원금 10억 원이 실제로 들어오면 쓸 수 있는 돈이 22억 원이 되어, 지급에 필요한 금액보다 2억 원 많아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0904-C02",
+      "S0904-C03",
+      "S0904-C04",
+      "S0904-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0477",
+      "SUP_R09_FED_LIQUIDITY",
+      "bok2026-0476"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-BOSS-009",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0904",
+    "assessmentConceptRef": "C2803",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 은행의 현재 총자산은 80억 원, 총부채는 90억 원이에요. 오늘 15억 원을 지급해야 하는데 즉시 쓸 수 있는 자금은 5억 원이에요. 지급 전에 12억 원을 마련하는 두 방안을 비교해요. A는 새로 12억 원을 빌려 현금으로 받고, B에서는 은행이 주주에게서 현금 12억 원을 출자받아요. 두 방안 모두 현금을 바로 쓸 수 있고 별도 비용은 없어요. 자금을 마련한 직후 상태를 바르게 비교한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "두 방안 모두 당일 지급이 가능하고 장부상 부채초과가 사라져요.",
+        "isCorrect": false,
+        "feedbackText": "새로 빌리는 A는 현금이 늘면서 부채도 같은 금액만큼 늘어요. A에서는 자산보다 부채가 10억 원 더 많은 상태가 그대로예요."
+      },
+      {
+        "text": "A만 당일 지급이 가능하고, B에서는 장부상 부채초과만 사라져요.",
+        "isCorrect": false,
+        "feedbackText": "B도 현금 12억 원이 실제로 들어오는 방안이에요. B에서 바로 쓸 돈 역시 17억 원이어서 오늘 15억 원을 지급할 수 있어요."
+      },
+      {
+        "text": "두 방안 모두 당일 지급이 가능하고, B에서만 장부상 부채초과가 사라져요.",
+        "isCorrect": true
+      },
+      {
+        "text": "두 방안 모두 당일 지급이 가능하지만 장부상 부채초과는 그대로예요.",
+        "isCorrect": false,
+        "feedbackText": "B는 빚을 내는 대신 주주가 출자하는 방안이에요. 자산은 92억 원으로 늘고 부채는 90억 원으로 그대로여서 부채초과가 사라져요."
+      }
+    ],
+    "explanation": "A와 B 모두 즉시 쓸 돈이 17억 원이 되어 오늘 지급할 15억 원을 감당해요. A는 자산이 92억 원, 부채가 102억 원이어서 장부상 부채초과가 10억 원 남아요. B는 자산이 92억 원, 부채가 90억 원이어서 장부상 부채초과가 사라져요.",
+    "difficulty": "HARD",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0904-C02",
+      "S0904-C03",
+      "S0904-C04",
+      "S0904-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0477",
+      "SUP_R09_FED_LIQUIDITY",
+      "bok2026-0476"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-BOSS-010",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0904",
+    "assessmentConceptRef": "C2803",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 은행의 손실을 반영한 장부에서 총자산은 76억 원, 총부채는 90억 원이에요. 오늘 오전 11시까지 9억 원을 지급해야 하지만 그때까지 쓸 수 있는 돈은 6억 원이에요. 오후에 들어올 돈은 오전 11시까지 당겨 쓸 수 없고, 그 밖에 조달할 돈도 없어요. 두 상황을 함께 판단하면 어떤 상태예요?",
+    "choices": [
+      {
+        "text": "오전 지급에 쓸 자금이 모자라고, 장부상 부채가 자산보다 많아요.",
+        "isCorrect": true
+      },
+      {
+        "text": "오전 지급에 쓸 자금이 모자라지만, 장부상 부채가 자산보다 적어요.",
+        "isCorrect": false,
+        "feedbackText": "오전에 쓸 수 있는 돈은 부족해요. 장부도 따로 보면 총부채 90억 원이 총자산 76억 원보다 커요."
+      },
+      {
+        "text": "오전 지급은 가능하지만, 장부상 부채가 자산보다 많아요.",
+        "isCorrect": false,
+        "feedbackText": "장부상 부채가 자산보다 많은 것은 맞아요. 오후에 들어올 돈은 오전에 쓸 수 없으므로 오전 지급에는 3억 원이 부족해요."
+      },
+      {
+        "text": "오전 지급도 가능하고, 장부상 부채가 자산보다 적어요.",
+        "isCorrect": false,
+        "feedbackText": "지급에는 오전에 쓸 수 있는 6억 원과 오전 지급액 9억 원을 비교해요. 장부에는 부채 90억 원과 자산 76억 원을 따로 비교해요."
+      }
+    ],
+    "explanation": "오전에는 9억 원을 지급해야 하는데 6억 원만 쓸 수 있어 3억 원이 부족해요. 손실을 반영한 총자산 76억 원은 총부채 90억 원보다 14억 원 적어요. 이 은행에는 두 문제가 함께 있어요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0904-C02",
+      "S0904-C03",
+      "S0904-C04",
+      "S0904-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0477",
+      "SUP_R09_FED_LIQUIDITY",
+      "bok2026-0476"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  }
+]

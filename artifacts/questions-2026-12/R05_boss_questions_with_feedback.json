@@ -1,0 +1,468 @@
+[
+  {
+    "authoringQuestionId": "R05-BOSS-001",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0501",
+    "assessmentConceptRef": "C1701",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "액면가 15만 원, 연 표면금리 4%, 만기 4년인 가상 채권은 이자를 매년 말에 한 번 주고 원금을 만기에 상환해요. 2년 차 이자가 지급된 직후에 이 채권을 샀어요. 매입 뒤 만기까지 약정대로 받을 금액의 합계는 얼마인가요?",
+    "choices": [
+      {
+        "text": "174,000원",
+        "isCorrect": false,
+        "feedbackText": "매입 전에 지급된 1년 차와 2년 차 이자가 포함됐어요. 새 보유자는 매입 뒤 지급분만 받아요."
+      },
+      {
+        "text": "162,000원",
+        "isCorrect": true
+      },
+      {
+        "text": "156,000원",
+        "isCorrect": false,
+        "feedbackText": "4년 차 이자와 원금은 들어 있지만, 매입 후 받는 3년 차 이자 6,000원이 빠졌어요."
+      },
+      {
+        "text": "12,000원",
+        "isCorrect": false,
+        "feedbackText": "매입 뒤 이자 두 번을 합한 금액이에요. 만기에는 약정 원금 15만 원도 받아요."
+      }
+    ],
+    "explanation": "한 해 이자는 150,000원 × 0.04 = 6,000원이에요. 매입 뒤에는 3년 차 이자와 4년 차 이자, 만기의 원금을 받으므로 합계는 6,000원 + 6,000원 + 150,000원 = 162,000원이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0501-C02",
+      "S0501-C03",
+      "S0501-C04"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_2030",
+      "bok2026-0698"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-BOSS-002",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0501",
+    "assessmentConceptRef": "C1701",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가 채권은 액면가 20만 원에 연 표면금리 5%, 나 채권은 액면가 10만 원에 연 표면금리 10%예요. 두 가상 채권은 연말에 한 번씩 이자를 지급하고, 올해는 두 채권 모두 만기 전이에요. 올해 말 지급액을 바르게 비교한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "가에서 10,000원, 나에서 5,000원을 받아요.",
+        "isCorrect": false,
+        "feedbackText": "나에 가의 표면금리 5%를 적용한 값이에요. 나의 액면가에는 나의 표면금리 10%를 곱해요."
+      },
+      {
+        "text": "가에서 20,000원, 나에서 10,000원을 받아요.",
+        "isCorrect": false,
+        "feedbackText": "가에 나의 표면금리 10%를 적용한 값이에요. 가의 액면가에는 가의 표면금리 5%를 곱해요."
+      },
+      {
+        "text": "가에서 210,000원, 나에서 110,000원을 받아요.",
+        "isCorrect": false,
+        "feedbackText": "올해 말은 만기 전이라 두 채권 모두 액면가를 돌려받지 않아요."
+      },
+      {
+        "text": "가와 나에서 각각 10,000원을 받아요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "가는 200,000원 × 0.05, 나는 100,000원 × 0.10으로 계산해요. 표면금리와 액면가는 다르지만 한 해 이자는 모두 10,000원이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0501-C02",
+      "S0501-C03",
+      "S0501-C04"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_2030",
+      "bok2026-0698"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-BOSS-003",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0502",
+    "assessmentConceptRef": "C1702",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 채권은 오늘부터 1년 후와 2년 후에 각각 돈을 지급해요. 태호는 연 1회 복리로 가격을 계산하며 두 지급액을 모두 1.05로 한 번만 나눴어요. 올바른 가격과 비교하면 태호의 계산 결과는 어떤가요? 두 지급액은 모두 양수예요.",
+    "choices": [
+      {
+        "text": "올바른 가격보다 높아요.",
+        "isCorrect": true
+      },
+      {
+        "text": "올바른 가격보다 낮아요.",
+        "isCorrect": false,
+        "feedbackText": "2년 후 지급액은 1.05로 한 번만 나누면 충분히 할인되지 않아요. 그 지급의 현재가치가 크게 계산돼요."
+      },
+      {
+        "text": "올바른 가격과 같아요.",
+        "isCorrect": false,
+        "feedbackText": "연 할인율은 두 지급에 같지만, 2년 뒤 지급액에는 2년치 할인 효과를 반영해야 해요."
+      },
+      {
+        "text": "2년 후 지급액이 1년 후 지급액보다 큰지에 따라 달라요.",
+        "isCorrect": false,
+        "feedbackText": "어느 지급액이 더 큰지와 관계없이 2년 후 지급액에 할인이 한 해분 덜 적용됐어요. 1년 후 지급액 계산은 맞아요."
+      }
+    ],
+    "explanation": "1년 후에는 1.05로, 2년 후에는 (1.05 × 1.05)로 나누어야 해요. 태호는 두 번째 지급액을 덜 할인했으므로 현재가치의 합을 크게 구했어요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0502-C02",
+      "S0502-C03",
+      "S0502-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "kdi_dic_2030"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-BOSS-004",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0502",
+    "assessmentConceptRef": "C1702",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가 채권은 1년 후 4만 원과 2년 후 6만 원을, 나 채권은 1년 후 3만 원과 2년 후 7만 원을 지급해요. 약정 지급이 이루어지고 두 채권 모두 같은 양의 연 할인율과 연 1회 복리를 적용해요. 오늘 가격을 바르게 비교한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "나는 2년 후 지급액이 커서 더 비싸요.",
+        "isCorrect": false,
+        "feedbackText": "두 채권의 총 지급액은 같아요. 나에서 2년 후에 더 받는 1만 원은 가의 1년 후에 받는 1만 원보다 오늘 가치가 작아요."
+      },
+      {
+        "text": "두 채권은 총 지급액이 같아서 가격도 같아요.",
+        "isCorrect": false,
+        "feedbackText": "총액이 같아도 돈을 받는 시점이 다르면 오늘 가치는 달라져요."
+      },
+      {
+        "text": "가는 같은 총액 중 더 많은 금액을 먼저 받아 더 비싸요.",
+        "isCorrect": true
+      },
+      {
+        "text": "할인율이 얼마인지 알기 전에는 두 채권의 가격을 비교할 수 없어요.",
+        "isCorrect": false,
+        "feedbackText": "할인율이 양수라는 조건이면 같은 금액을 1년 후 받는 경우의 오늘 가치가 2년 후 받는 경우보다 크다는 점을 알 수 있어요."
+      }
+    ],
+    "explanation": "나와 비교하면 가는 2년 후에 받을 1만 원을 1년 후에 앞당겨 받아요. 양의 할인율에서는 더 일찍 받는 돈의 현재가치가 크므로 가의 가격이 높아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0502-C02",
+      "S0502-C03",
+      "S0502-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "kdi_dic_2030"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-BOSS-005",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0502",
+    "assessmentConceptRef": "C1702",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 채권의 오늘 가격은 30만 원이에요. 1년 후에는 22,000원을 받고, 2년 후에 마지막 지급액을 한 번 더 받아요. 연 할인율이 10%이고 연 1회 복리를 적용할 때, 2년 후 마지막 지급액은 얼마인가요?",
+    "choices": [
+      {
+        "text": "308,000원",
+        "isCorrect": false,
+        "feedbackText": "2년 후 지급액의 현재가치 280,000원에 한 해치만 곱한 값이에요. 2년 후 금액으로 바꾸려면 1.10²을 곱해요."
+      },
+      {
+        "text": "338,800원",
+        "isCorrect": true
+      },
+      {
+        "text": "280,000원",
+        "isCorrect": false,
+        "feedbackText": "이 값은 마지막 지급액의 오늘 가치예요. 실제 2년 후 받는 금액을 구하려면 2년치 할인 효과를 되돌려요."
+      },
+      {
+        "text": "363,000원",
+        "isCorrect": false,
+        "feedbackText": "30만 원 전부를 2년 후 지급의 현재가치로 보고 계산한 값이에요. 1년 후 지급의 현재가치 20,000원을 먼저 빼야 해요."
+      }
+    ],
+    "explanation": "1년 후 지급의 현재가치는 22,000원 ÷ 1.10 = 20,000원이에요. 가격에서 이를 빼면 2년 후 지급의 현재가치는 280,000원이에요. 실제 마지막 지급액은 280,000원 × 1.10² = 338,800원이에요.",
+    "difficulty": "HARD",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0502-C02",
+      "S0502-C03",
+      "S0502-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "kdi_dic_2030"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-BOSS-006",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0503",
+    "assessmentConceptRef": "C1703",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 채권을 오늘 9만 원에 샀어요. 이 채권은 1년 뒤 만기에 99,000원만 한 번 지급하고, 세금과 수수료는 없어요. 약정대로 지급된다면 연 만기수익률(YTM)은 얼마인가요?",
+    "choices": [
+      {
+        "text": "0%",
+        "isCorrect": false,
+        "feedbackText": "중간 이자가 없어도 만기 지급액이 매입가격보다 크면 수익이 생겨요."
+      },
+      {
+        "text": "약 9.09%",
+        "isCorrect": false,
+        "feedbackText": "늘어난 돈 9,000원을 만기 지급액 99,000원으로 나눈 값이에요. 수익률을 구할 때는 오늘 낸 90,000원을 기준으로 해요."
+      },
+      {
+        "text": "110%",
+        "isCorrect": false,
+        "feedbackText": "만기 지급액을 매입가격으로 나눈 값이에요. 원금에 해당하는 100%를 빼야 수익률이 나와요."
+      },
+      {
+        "text": "10%",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "연 만기수익률은 90,000원 = 99,000원 ÷ (1 + 수익률)을 만족하는 값이에요. 99,000원 ÷ 90,000원은 1.10이므로 수익률은 10%예요.",
+    "difficulty": "EASY",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0503-C02",
+      "S0503-C03",
+      "S0503-C04",
+      "S0503-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM",
+      "bok2026-0698",
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-BOSS-007",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0503",
+    "assessmentConceptRef": "C1703",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "약정 지급액과 날짜가 고정된 가상 채권이 있어요. 연 1회 복리로 할인하니, 연 4%에서 현재가치 합은 정확히 25만 원, 연 6%에서는 정확히 24만 1,000원이었어요. 오늘 매입가격이 24만 5,000원이라면 연 만기수익률(YTM)은 어느 범위에 있나요?",
+    "choices": [
+      {
+        "text": "4%보다 크고 6%보다 작아요.",
+        "isCorrect": true
+      },
+      {
+        "text": "4%보다 작아요.",
+        "isCorrect": false,
+        "feedbackText": "4%보다 낮은 할인율을 쓰면 현재가치 합은 25만 원보다 더 커져요. 24만 5,000원을 맞추려면 4%보다 높은 값이 필요해요."
+      },
+      {
+        "text": "6%보다 커요.",
+        "isCorrect": false,
+        "feedbackText": "6%보다 높은 할인율을 쓰면 현재가치 합은 24만 1,000원보다 더 작아져요. 24만 5,000원을 맞추려면 6%보다 낮은 값이 필요해요."
+      },
+      {
+        "text": "표에서 가격이 일치하는 값이 없으므로 두 수익률 사이에 있는지도 알 수 없어요.",
+        "isCorrect": false,
+        "feedbackText": "정확한 수익률을 찾으려면 더 계산해야 하지만, 할인율을 높이면 현재가치가 연속적으로 줄어드는 성질로 범위는 알 수 있어요."
+      }
+    ],
+    "explanation": "할인율이 높아지면 같은 약정 지급액의 현재가치 합은 작아져요. 매입가격은 4%에서 계산한 가격보다 낮고 6%에서 계산한 가격보다 높으므로 YTM은 4%와 6% 사이예요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0503-C02",
+      "S0503-C03",
+      "S0503-C04",
+      "S0503-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM",
+      "bok2026-0698",
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-BOSS-008",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0503",
+    "assessmentConceptRef": "C1703",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "오늘 매입가격이 각각 10만 원인 가상 채권 가와 나가 있어요. 가는 1년 뒤에, 나는 2년 뒤에 각각 121,000원을 한 번 받고 끝나요. 약정대로 지급되고 연 1회 복리를 적용하며 세금과 수수료는 없어요. 두 채권의 연 만기수익률(YTM)은 어떻게 되나요?",
+    "choices": [
+      {
+        "text": "가와 나 모두 21%예요.",
+        "isCorrect": false,
+        "feedbackText": "21%는 기간 전체의 수익률이에요. 나는 2년에 걸쳐 121,000원을 받으므로 두 해의 복리를 적용해 연 수익률을 구해요."
+      },
+      {
+        "text": "가는 21%, 나는 10.5%예요.",
+        "isCorrect": false,
+        "feedbackText": "나의 전체 수익률 21%를 2로 나누면 단리로 나눈 값이 돼요. 연 1회 복리에서는 1.105를 제곱하면 1.21을 넘어요."
+      },
+      {
+        "text": "가는 21%, 나는 10%예요.",
+        "isCorrect": true
+      },
+      {
+        "text": "가는 10%, 나는 21%예요.",
+        "isCorrect": false,
+        "feedbackText": "1년 뒤에 같은 금액을 받는 가가 연 수익률이 더 높아요. 지급기간이 짧은 쪽과 긴 쪽의 값을 서로 바꾸어 적었어요."
+      }
+    ],
+    "explanation": "매입가격 100,000원이 121,000원이 되려면 가는 한 해에 1.21배가 되어야 해요. 나는 1.10 × 1.10 = 1.21이므로 해마다 1.10배가 되면 돼요. 연 YTM은 각각 21%와 10%예요.",
+    "difficulty": "HARD",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0503-C02",
+      "S0503-C03",
+      "S0503-C04",
+      "S0503-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM",
+      "bok2026-0698",
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-BOSS-009",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0504",
+    "assessmentConceptRef": "C1704",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 채권이 1년 후에 108,000원을 한 번 지급해요. 약정대로 지급되고 세금과 수수료는 없어요. 한 매수자가 연 수익률 8% 이상을 원할 때, 제시할 수 있는 매입가격의 최대액은 얼마인가요?",
+    "choices": [
+      {
+        "text": "108,000원",
+        "isCorrect": false,
+        "feedbackText": "만기 지급액 전부를 오늘 내면 수익률은 0%예요. 요구수익률 8%를 반영해 지급액을 할인해야 해요."
+      },
+      {
+        "text": "99,360원",
+        "isCorrect": false,
+        "feedbackText": "미래 지급액에서 그 금액의 8%를 뺀 값이에요. 여기서 8%는 오늘 매입가격을 기준으로 한 수익률이에요."
+      },
+      {
+        "text": "116,640원",
+        "isCorrect": false,
+        "feedbackText": "만기 지급액에 1.08을 곱한 값이에요. 미래 금액을 오늘 가격으로 바꿀 때는 1.08로 나눠요."
+      },
+      {
+        "text": "100,000원",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "108,000원 ÷ 1.08 = 100,000원에 사면 연 수익률이 8%예요. 더 높은 가격을 내면 같은 지급액에서 얻는 수익률이 8%보다 낮아져요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0504-C02",
+      "S0504-C03",
+      "S0504-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0045",
+      "SUP_R05_SEC_BOND_YTM"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-BOSS-010",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0504",
+    "assessmentConceptRef": "C1704",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가와 나 두 채권은 각각 1년 뒤 105,000원을 한 번 지급하고, 지급액과 날짜는 그대로예요. 같은 시점에 가격을 다시 계산하면서 가의 연 요구수익률은 3%에서 5%로, 나의 연 요구수익률은 6%에서 5%로 바꿨어요. 새 가격과 변동 방향을 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "가의 가격은 내리고 나의 가격은 올라, 새 가격은 같아요.",
+        "isCorrect": true
+      },
+      {
+        "text": "가의 가격은 오르고 나의 가격은 내려, 새 가격은 같아요.",
+        "isCorrect": false,
+        "feedbackText": "새 할인율과 지급액은 같아서 새 가격은 같아요. 다만 할인율이 오른 가의 가격은 내리고, 할인율이 내린 나의 가격은 올라요."
+      },
+      {
+        "text": "가와 나의 가격이 모두 내려, 새 가격은 같아요.",
+        "isCorrect": false,
+        "feedbackText": "가의 할인율은 상승했지만 나의 할인율은 하락했어요. 나의 미래 지급액은 전보다 덜 할인돼요."
+      },
+      {
+        "text": "가의 가격은 내리고 나의 가격은 오르지만, 새 가격은 나가 더 높아요.",
+        "isCorrect": false,
+        "feedbackText": "변동 방향은 맞아요. 두 채권은 새 할인율과 미래 지급액, 지급 날짜가 같으므로 재계산한 가격도 같아요."
+      }
+    ],
+    "explanation": "가는 더 큰 할인율로 다시 계산해 가격이 내려가고, 나는 더 작은 할인율을 적용해 가격이 올라요. 새 가격은 두 채권 모두 105,000원 ÷ 1.05 = 100,000원이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0504-C02",
+      "S0504-C03",
+      "S0504-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0045",
+      "SUP_R05_SEC_BOND_YTM"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  }
+]

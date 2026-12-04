@@ -1,0 +1,549 @@
+[
+  {
+    "authoringQuestionId": "R01-S0101-001",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0101",
+    "assessmentConceptRef": "C0103",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "어떤 선택의 기회비용을 확인하려면 무엇을 찾아야 하나요?",
+    "choices": [
+      {
+        "text": "포기한 대안들이 주었을 모든 가치의 합",
+        "isCorrect": false,
+        "feedbackText": "실제로 선택할 수 있었던 것은 대안 중 하나예요. 포기한 가치를 전부 합하면 놓친 기회를 부풀리게 돼요."
+      },
+      {
+        "text": "가능했던 대안 중 포기한 가장 가치 있는 하나의 가치",
+        "isCorrect": true
+      },
+      {
+        "text": "선택한 활동을 하려고 실제로 낸 돈",
+        "isCorrect": false,
+        "feedbackText": "낸 돈은 실제 지출이에요. 기회비용을 찾을 때는 그 선택 때문에 놓친 가장 좋은 대안을 살펴요."
+      },
+      {
+        "text": "실제로 선택한 활동에서 얻은 가치",
+        "isCorrect": false,
+        "feedbackText": "선택한 활동의 가치는 얻은 편익이에요. 기회비용은 얻은 것에서 찾는 게 아니라 포기한 대안에서 찾아요."
+      }
+    ],
+    "explanation": "기회비용은 어떤 선택 때문에 포기한 대안 중 가장 가치가 큰 하나의 가치예요. 먼저 선택한 것을 빼고, 실제로 가능했던 나머지 대안 중 가장 좋은 것을 찾아요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0101-C03",
+      "S0101-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0161"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-S0101-002",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0101",
+    "assessmentConceptRef": "C0103",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "쉬는 시간에 정원 가꾸기, 만화 그리기, 친구에게 편지 쓰기 중 하나만 할 수 있어요. 각 활동의 만족도가 12점, 8점, 5점이라고 할 때 정원 가꾸기를 선택한 기회비용은 몇 점인가요?",
+    "choices": [
+      {
+        "text": "5점",
+        "isCorrect": false,
+        "feedbackText": "5점인 편지 쓰기도 포기했지만, 포기한 대안 중에는 만족도가 더 높은 만화 그리기가 있었어요."
+      },
+      {
+        "text": "12점",
+        "isCorrect": false,
+        "feedbackText": "12점은 실제로 선택한 정원 가꾸기의 만족도예요. 기회비용은 포기한 대안의 만족도를 확인해야 해요."
+      },
+      {
+        "text": "13점",
+        "isCorrect": false,
+        "feedbackText": "8점과 5점을 더한 값이에요. 정원 가꾸기를 하지 않았더라도 두 활동을 모두 할 수는 없었어요."
+      },
+      {
+        "text": "8점",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "정원 가꾸기를 골라 포기한 대안은 만화 그리기 8점과 편지 쓰기 5점이에요. 그중 가장 가치 있는 만화 그리기의 8점이 기회비용이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0101-C03",
+      "S0101-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0161"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-S0101-003",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0101",
+    "assessmentConceptRef": "C0103",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "토요일 같은 시간에 무료 목공 체험, 기타 연습, 사진 정리 중 하나만 할 수 있어요. 나는 목공 체험에 참가했어요. 체험을 신청하지 않았다면 기타 연습을 했을 거예요. 이 선택의 기회비용은 무엇인가요?",
+    "choices": [
+      {
+        "text": "그 시간에 기타를 연습해서 얻었을 가치",
+        "isCorrect": true
+      },
+      {
+        "text": "무료 체험이어서 0원",
+        "isCorrect": false,
+        "feedbackText": "입장료가 무료여도 체험에 쓴 시간에는 다른 활동을 할 수 없어요. 그때 했을 가장 좋은 활동을 찾아요."
+      },
+      {
+        "text": "기타 연습과 사진 정리를 모두 해서 얻었을 가치",
+        "isCorrect": false,
+        "feedbackText": "세 활동이 같은 시간이라 둘을 모두 할 수 없어요. 체험을 빼면 실제로 골랐을 활동은 기타 연습이에요."
+      },
+      {
+        "text": "목공 체험에서 얻은 즐거움",
+        "isCorrect": false,
+        "feedbackText": "체험에서 얻은 즐거움은 선택으로 얻은 편익이에요. 기회비용은 같은 시간에 하지 못한 가장 좋은 대안의 가치예요."
+      }
+    ],
+    "explanation": "입장료를 내지 않아도 한정된 시간을 사용해요. 목공 체험을 선택하지 않았다면 기타 연습을 했을 상황이므로, 기타를 연습해서 얻었을 가치가 기회비용이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0101-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0161",
+      "kdi_dic_733"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-S0102-001",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0102",
+    "assessmentConceptRef": "C0105",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "행사 안내 방송을 한 번 더 하면 방문객 안내에 도움이 되지만, 같은 시간에 응대 인력 교육을 할 수 없어요. 한 번 더 방송할지 판단하는 데 가장 적절한 비교는 무엇인가요?",
+    "choices": [
+      {
+        "text": "지금까지 방송한 시간과 남은 행사 시간",
+        "isCorrect": false,
+        "feedbackText": "남은 시간은 방송이 가능한지 알려 줄 수 있어요. 한 번 더 할지는 그 방송으로 새로 얻는 도움과 포기하는 교육의 가치를 비교해야 해요."
+      },
+      {
+        "text": "지금까지 얻은 방송의 전체 편익과 첫 방송의 비용",
+        "isCorrect": false,
+        "feedbackText": "전체 편익과 첫 방송의 비용은 지금 방송을 추가했을 때 달라지는 값이 아니에요. 추가되는 두 값을 비교해요."
+      },
+      {
+        "text": "방송을 한 번 더 할 때 늘어나는 안내 편익과 포기하는 교육의 가치",
+        "isCorrect": true
+      },
+      {
+        "text": "추가 방송의 현금 지출과 지금까지 얻은 전체 방문객 수",
+        "isCorrect": false,
+        "feedbackText": "현금 지출이 적어도 교육을 못 하는 비용이 있어요. 이미 방문한 전체 인원도 추가 방송의 편익과 달라요."
+      }
+    ],
+    "explanation": "한계적 사고에서는 지금 상태를 기준으로 하나 더 할 때 새로 얻는 편익과 새로 생기는 비용을 비교해요. 여기서는 추가 안내의 편익과 못 하게 되는 교육의 가치가 비교 대상이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0102-C03",
+      "S0102-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0710",
+      "bok2026-0712"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-S0102-002",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0102",
+    "assessmentConceptRef": "C0105",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "사진 한 장은 이미 인화했고, 둘째 장을 인화할 수 있어요. 같은 점수 기준으로 매긴 편익과 비용은 아래와 같아요. 추가로 고려할 조건은 없을 때 둘째 장은 어떻게 하는 게 좋나요?\n첫째 장: 편익 12점, 비용 5점\n둘째 장: 편익 4점, 비용 6점",
+    "choices": [
+      {
+        "text": "인화해요. 두 장의 편익 합계가 비용 합계보다 높아요.",
+        "isCorrect": false,
+        "feedbackText": "두 장 합계가 이득이어도 첫 장만 인화했을 때의 순편익은 더 커요. 둘째 장 자체의 편익과 비용을 비교하세요."
+      },
+      {
+        "text": "인화해요. 첫째 장의 편익이 둘째 장의 비용보다 높아요.",
+        "isCorrect": false,
+        "feedbackText": "서로 다른 장의 값을 대응시켰어요. 둘째 장을 고를 때는 둘째 장의 편익 4점과 비용 6점을 비교해요."
+      },
+      {
+        "text": "인화하지 않아요. 둘째 장의 편익이 첫째 장보다 낮아요.",
+        "isCorrect": false,
+        "feedbackText": "편익이 첫 장보다 적어도 둘째 장의 비용보다 크다면 추가할 수 있어요. 같은 장의 편익과 비용을 비교해야 해요."
+      },
+      {
+        "text": "인화하지 않아요. 둘째 장의 편익 4점이 추가 비용 6점보다 작아요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "둘째 장을 인화하면 새로 얻는 편익은 4점, 추가 비용은 6점이므로 순편익이 2점 줄어요. 이미 인화한 첫째 장은 공통이므로 둘째 장에 대해서만 판단해요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0102-C03",
+      "S0102-C04"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_3033",
+      "bok2026-0710",
+      "bok2026-0712"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-S0102-003",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0102",
+    "assessmentConceptRef": "C0104",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "동아리가 홍보물을 순서대로 최대 세 묶음까지 만들 수 있어요. 추가 편익은 첫째 10점, 둘째 8점, 셋째 2점이고 각 묶음을 만들 때의 기회비용은 4점이에요. 만들지 않으면 순편익은 0점이고 다른 조건은 없어요. 어느 선택의 순편익이 가장 큰가요?",
+    "choices": [
+      {
+        "text": "한 묶음 만들기",
+        "isCorrect": false,
+        "feedbackText": "한 묶음의 순편익은 6점이에요. 둘째 묶음도 편익이 비용보다 4점 높아서 추가하면 순편익이 더 커져요."
+      },
+      {
+        "text": "두 묶음 만들기",
+        "isCorrect": true
+      },
+      {
+        "text": "세 묶음 만들기",
+        "isCorrect": false,
+        "feedbackText": "세 묶음의 순편익은 양수이지만 셋째 묶음을 추가하는 순간 순편익이 2점 줄어요. 두 묶음과 직접 비교해 보세요."
+      },
+      {
+        "text": "만들지 않기",
+        "isCorrect": false,
+        "feedbackText": "아무것도 만들지 않으면 0점이에요. 첫째와 둘째 묶음은 각각 추가 편익이 기회비용보다 높아요."
+      }
+    ],
+    "explanation": "한 묶음은 10−4=6점, 두 묶음은 6+(8−4)=10점, 세 묶음은 10+(2−4)=8점이에요. 만들어 얻는 전체 편익이 세 묶음에서 커도, 순편익은 두 묶음일 때 가장 커요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0102-C04",
+      "S0102-C05"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_3033"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-S0103-001",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0103",
+    "assessmentConceptRef": "C0203",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "간단한 시장 거래표를 볼 때, 균형가격을 찾는 방법으로 가장 알맞은 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "수요량이 가장 많은 행의 가격을 고른다.",
+        "isCorrect": false,
+        "feedbackText": "수요량이 많아도 공급량과 같지 않으면 그 가격은 균형가격이 아니에요."
+      },
+      {
+        "text": "공급량이 가장 많은 행의 가격을 고른다.",
+        "isCorrect": false,
+        "feedbackText": "공급량의 크기만 보면 구매자 쪽의 주문 수량을 놓쳐요. 같은 행의 두 수량을 비교해야 해요."
+      },
+      {
+        "text": "거래표에 있는 가격 중 가운데 가격을 고른다.",
+        "isCorrect": false,
+        "feedbackText": "가격표의 가운데에 있어도 두 수량이 항상 같지는 않아요. 균형을 정하는 기준은 표의 위치가 아니에요."
+      },
+      {
+        "text": "같은 행에서 수요량과 공급량이 같은 가격을 고른다.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "균형가격은 해당 가격에서 구매자가 사려는 수량과 판매자가 팔려는 수량이 일치하는 가격이에요. 먼저 같은 가격의 두 수량을 확인하세요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0103-C03",
+      "S0103-C05"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_609",
+      "kdi_dic_1618"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-S0103-002",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0103",
+    "assessmentConceptRef": "C0203",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 플리마켓에서 같은 시간 동안 책갈피의 가격별 거래 의향을 조사했어요. 다음 중 균형가격과 균형거래량이 맞게 짝지어진 것은 무엇인가요?\n500원: 수요량 14개, 공급량 6개\n1,000원: 수요량 10개, 공급량 10개\n1,500원: 수요량 6개, 공급량 14개",
+    "choices": [
+      {
+        "text": "1,000원, 10개",
+        "isCorrect": true
+      },
+      {
+        "text": "500원, 14개",
+        "isCorrect": false,
+        "feedbackText": "500원에서는 14개를 사려고 하지만 6개만 팔려고 해요. 수요량이 가장 큰 행이 균형인 것은 아니에요."
+      },
+      {
+        "text": "1,500원, 14개",
+        "isCorrect": false,
+        "feedbackText": "1,500원에서 14개는 공급량이고 수요량은 6개예요. 값이 같은 두 수량을 찾아야 해요."
+      },
+      {
+        "text": "1,000원, 20개",
+        "isCorrect": false,
+        "feedbackText": "1,000원은 맞아요. 같은 책갈피 10개를 사고파는 것이므로 수요량 10개와 공급량 10개를 더하지 않아요."
+      }
+    ],
+    "explanation": "1,000원 행에서는 사려는 책갈피와 팔려는 책갈피가 모두 10개예요. 그래서 균형가격은 1,000원, 균형거래량은 그 가격에서 일치한 수량인 10개예요.",
+    "difficulty": "EASY",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0103-C03"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_609",
+      "kdi_dic_1618"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-S0103-003",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0103",
+    "assessmentConceptRef": "C0203",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 시장에서 단추 가격이 800원일 때 구매자는 7개를 사려 하고 판매자는 11개를 팔려 해요. 이 가격에서의 상태를 바르게 설명한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "사고 싶은 수량이 더 많아 4개가 모자라요.",
+        "isCorrect": false,
+        "feedbackText": "사고 싶은 것은 7개, 팔려는 것은 11개예요. 더 많은 쪽은 공급량이므로 모자람이 아니라 남음이에요."
+      },
+      {
+        "text": "시장에 사고파는 사람이 모두 있으므로 균형이에요.",
+        "isCorrect": false,
+        "feedbackText": "양쪽이 있다는 사실만으로는 균형이 아니에요. 같은 가격에서 수요량과 공급량이 일치해야 해요."
+      },
+      {
+        "text": "공급량이 수요량보다 4개 많은 상태예요.",
+        "isCorrect": true
+      },
+      {
+        "text": "단추 11개가 모두 팔려서 남는 수량은 없어요.",
+        "isCorrect": false,
+        "feedbackText": "11개는 팔려는 수량이에요. 이 가격에 사려는 수량은 7개이므로 제시한 수량을 모두 팔 수는 없어요."
+      }
+    ],
+    "explanation": "800원에서 공급량 11개가 수요량 7개보다 4개 많아요. 이 가격에서는 팔려는 수량과 사려는 수량이 같지 않으므로 균형이 아니에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0103-C01",
+      "S0103-C02",
+      "S0103-C04"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_609"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-S0104-001",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0104",
+    "assessmentConceptRef": "C1001",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "화폐의 세 기능과 그 뜻이 모두 바르게 연결된 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "교환의 매개–돈을 보관해 나중에 쓰기\n가치의 척도–같은 단위로 가격 표시하기\n가치의 저장–물건값 치르기",
+        "isCorrect": false,
+        "feedbackText": "같은 단위로 가격을 표시하는 것은 가치의 척도가 맞아요. 물건값을 치르는 것이 교환의 매개이고, 돈을 보관해 나중에 쓰는 것이 가치의 저장이에요."
+      },
+      {
+        "text": "교환의 매개–물건값 치르기\n가치의 척도–돈을 보관해 나중에 쓰기\n가치의 저장–같은 단위로 가격 표시하기",
+        "isCorrect": false,
+        "feedbackText": "물건값을 치르는 것은 교환의 매개가 맞아요. 같은 단위로 가격을 표시하는 것은 가치의 척도, 돈을 나중에 쓰도록 보관하는 것은 가치의 저장이에요."
+      },
+      {
+        "text": "교환의 매개–물건값 치르기\n가치의 척도–같은 단위로 가격 표시하기\n가치의 저장–돈을 보관해 나중에 쓰기",
+        "isCorrect": true
+      },
+      {
+        "text": "교환의 매개–같은 단위로 가격 표시하기\n가치의 척도–물건값 치르기\n가치의 저장–돈을 보관해 나중에 쓰기",
+        "isCorrect": false,
+        "feedbackText": "돈을 보관해 나중에 쓰는 것은 가치의 저장이 맞아요. 돈으로 값을 치를 때는 교환의 매개, 같은 단위로 가격을 표시할 때는 가치의 척도예요."
+      }
+    ],
+    "explanation": "거래할 때 값을 치르는 기능은 교환의 매개예요. 여러 물건의 가격을 같은 단위로 나타내고 비교하면 가치의 척도, 돈을 보관해 나중에 쓰면 가치의 저장이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0104-C02",
+      "S0104-C03",
+      "S0104-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R01_FED_MONEY"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-S0104-002",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0104",
+    "assessmentConceptRef": "C1001",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "지연이는 지하철 매표기에 원 단위로 표시된 요금을 보고, 현금을 넣어 승차권을 샀어요. 현금을 넣어 요금을 낸 행동에서 드러난 화폐의 기능과 그 이유를 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "가치의 척도예요. 화면에 요금이 원 단위로 표시됐기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "화면에 요금을 원 단위로 표시한 것은 가치의 척도예요. 문제에서 묻는 것은 요금을 표시한 일이 아니라 지연이가 현금으로 값을 치른 일이에요."
+      },
+      {
+        "text": "교환의 매개예요. 승차권을 사기 위해 현금으로 대금을 치렀기 때문이에요.",
+        "isCorrect": true
+      },
+      {
+        "text": "가치의 저장이에요. 산 승차권을 열차에 탈 때까지 가지고 있기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "승차권을 가지고 있는 행동은 돈을 나중에 쓰려고 보관한 행동과 달라요. 현금을 넣는 순간 지연이는 승차권을 얻기 위해 돈을 지불했어요."
+      },
+      {
+        "text": "교환의 매개예요. 현금을 가지고 있으면 나중에 쓸 수 있기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "기능의 이름은 맞아요. 다만 나중에 쓰려고 돈을 가지고 있는 것은 가치의 저장이고, 지금 현금으로 요금을 냈다는 점이 교환의 매개를 보여줘요."
+      }
+    ],
+    "explanation": "지연이는 승차권을 얻기 위해 돈을 실제로 지불했어요. 이렇게 돈이 거래에서 대금을 치르는 수단으로 쓰일 때 교환의 매개 기능을 해요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0104-C02",
+      "S0104-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R01_FED_MONEY"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-S0104-003",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0104",
+    "assessmentConceptRef": "C1001",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "동아리 축제를 준비하며 두 가지 일이 있었어요.\nㄱ. 준비팀이 음료와 간식의 판매 가격을 모두 원 단위로 표시했어요.\nㄴ. 지우가 받은 용돈을 축제 날 쓰려고 봉투에 따로 넣어 두었어요.\nㄱ과 ㄴ에서 화폐가 수행한 기능을 바르게 연결한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "ㄱ. 교환의 매개\nㄴ. 가치의 저장",
+        "isCorrect": false,
+        "feedbackText": "ㄴ은 용돈을 나중에 쓰려고 보관했으므로 가치의 저장이 맞아요. ㄱ에서는 대금을 받은 것이 아니라 가격을 원 단위로 나타냈으므로 가치의 척도예요."
+      },
+      {
+        "text": "ㄱ. 가치의 저장\nㄴ. 가치의 척도",
+        "isCorrect": false,
+        "feedbackText": "ㄱ은 돈을 보관한 일이 아니라 가격 표시로 비교 기준을 만든 일이에요. ㄴ은 가격을 나타낸 일이 아니라 용돈을 보관해 나중에 쓰려는 일이에요."
+      },
+      {
+        "text": "ㄱ. 가치의 척도\nㄴ. 교환의 매개",
+        "isCorrect": false,
+        "feedbackText": "ㄱ은 가격을 같은 단위로 표시했으므로 가치의 척도가 맞아요. ㄴ에서는 아직 돈을 지불하지 않았고, 나중에 쓰려고 보관했으므로 가치의 저장이에요."
+      },
+      {
+        "text": "ㄱ. 가치의 척도\nㄴ. 가치의 저장",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "ㄱ은 가격을 원이라는 공통 단위로 표시해 비교할 수 있게 하므로 가치의 척도예요. ㄴ은 지금 받은 돈을 미래에 쓰려고 남겨 두었으므로 가치의 저장이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0104-C03",
+      "S0104-C04",
+      "S0104-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R01_FED_MONEY"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  }
+]

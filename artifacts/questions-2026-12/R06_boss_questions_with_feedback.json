@@ -1,0 +1,465 @@
+[
+  {
+    "authoringQuestionId": "R06-BOSS-001",
+    "authoringVersion": 1,
+    "topicNo": 6,
+    "stageKey": "6-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0601",
+    "assessmentConceptRef": "S0601:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "오늘을 기준으로 가상 채권의 마지막 약정 지급은 6년 뒤, 맥컬리 듀레이션은 4.1년이라고 적혀 있어요. 오늘 이후의 약정 지급액은 모두 양수예요. 이 기록에서 확실히 알 수 있는 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "4.1년 뒤가 마지막 지급일이에요.",
+        "isCorrect": false,
+        "feedbackText": "4.1년은 지급일을 현재가치 비중으로 평균 낸 값이에요. 마지막 지급일은 6년 뒤로 정해져 있어요."
+      },
+      {
+        "text": "6년 뒤 만기보다 앞선 약정 지급일이 있어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "4.1년 뒤에 첫 원금 상환을 받아요.",
+        "isCorrect": false,
+        "feedbackText": "가중평균이 4.1년이라는 정보로는 원금을 나누어 주는지, 어느 날짜에 주는지 알 수 없어요."
+      },
+      {
+        "text": "6년 뒤에 한 번만 지급해요.",
+        "isCorrect": false,
+        "feedbackText": "만기에 한 번만 지급하면 평균에 넣을 날짜도 6년 뒤 하나뿐이므로 듀레이션은 6년이에요."
+      }
+    ],
+    "explanation": "만기 한 번만 돈을 받으면 평균 지급 시점도 6년이에요. 4.1년으로 더 빠르려면 6년보다 앞선 지급 시점에 양의 현재가치 비중이 있어야 해요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0601-C02",
+      "S0601-C03",
+      "S0601-C04",
+      "S0601-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0206"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R06-BOSS-002",
+    "authoringVersion": 1,
+    "topicNo": 6,
+    "stageKey": "6-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0601",
+    "assessmentConceptRef": "S0601:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가 채권은 1년과 6년 뒤에 지급하고 현재가치 비중은 각각 60%, 40%예요. 나 채권은 4년 뒤에만 지급해요. 오늘을 기준으로 비교할 때 만기와 평균 지급 시점을 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "가의 만기가 더 늦고, 가의 평균 지급 시점도 더 늦어요.",
+        "isCorrect": false,
+        "feedbackText": "가의 마지막 지급일은 늦지만 1년 후 지급의 비중도 반영해야 해요. 가의 평균은 3년, 나는 4년이에요."
+      },
+      {
+        "text": "가의 만기가 더 빠르고, 가의 평균 지급 시점도 더 빨라요.",
+        "isCorrect": false,
+        "feedbackText": "가의 평균은 더 빠르지만, 만기는 가의 6년 후와 나의 4년 후 중 가가 더 늦어요."
+      },
+      {
+        "text": "가의 만기가 더 늦고, 두 채권의 평균 지급 시점은 같아요.",
+        "isCorrect": false,
+        "feedbackText": "가의 평균 지급 시점은 1년과 6년을 현재가치 비중에 따라 평균 내서 구해요. 3년이므로 나의 4년과 달라요."
+      },
+      {
+        "text": "가의 만기가 더 늦지만, 가의 평균 지급 시점은 더 빨라요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "마지막 지급은 가가 6년, 나가 4년 뒤예요. 평균 지급 시점은 가가 1 × 0.60 + 6 × 0.40 = 3년, 나는 지급일이 하나이므로 4년이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0601-C02",
+      "S0601-C03",
+      "S0601-C04",
+      "S0601-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0206"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R06-BOSS-003",
+    "authoringVersion": 1,
+    "topicNo": 6,
+    "stageKey": "6-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0602",
+    "assessmentConceptRef": "S0602:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "오늘을 기준으로 가상 채권은 1년과 3년 뒤에만 지급해요. 맥컬리 듀레이션이 2.5년이라면, 3년 뒤 지급액의 현재가치가 전체 가격에서 차지하는 비중은 얼마인가요?",
+    "choices": [
+      {
+        "text": "75%",
+        "isCorrect": true
+      },
+      {
+        "text": "25%",
+        "isCorrect": false,
+        "feedbackText": "3년 뒤 비중을 25%로 두면 1년 뒤 비중은 75%가 돼요. 그때 평균은 1.5년으로 주어진 값보다 짧아요."
+      },
+      {
+        "text": "50%",
+        "isCorrect": false,
+        "feedbackText": "두 시점에 같은 비중을 주면 평균은 2년이에요. 평균을 2.5년으로 높이려면 3년 뒤 지급에 더 큰 비중을 줘야 해요."
+      },
+      {
+        "text": "83.3% 정도",
+        "isCorrect": false,
+        "feedbackText": "2.5년을 3년으로만 나눈 값이에요. 실제 평균에는 1년 뒤 지급의 비중도 들어가요."
+      }
+    ],
+    "explanation": "3년 뒤 비중이 75%라면 1년 뒤는 25%예요. 1 × 0.25 + 3 × 0.75 = 2.5년으로, 주어진 듀레이션과 같아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0602-C03",
+      "S0602-C04",
+      "S0602-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+      "bok2026-0206"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R06-BOSS-004",
+    "authoringVersion": 1,
+    "topicNo": 6,
+    "stageKey": "6-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0602",
+    "assessmentConceptRef": "S0602:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가와 나 두 가상 채권을 한 단위씩 보유해요. 가의 지급액을 오늘 가치로 환산하면 1년 뒤 지급은 3만 원, 3년 뒤 지급은 1만 원이에요. 나는 2년 뒤에 한 번 지급하며 그 현재가치는 6만 원이에요. 모든 지급 시점을 현재가치 비중으로 가중평균한 맥컬리 듀레이션은 얼마인가요?",
+    "choices": [
+      {
+        "text": "1.75년",
+        "isCorrect": false,
+        "feedbackText": "채권별 듀레이션 1.5년과 2년을 단순히 평균 낸 값이에요. 두 채권의 현재가치 합계가 다르므로 지급액별 현재가치 비중을 반영해야 해요."
+      },
+      {
+        "text": "2.0년",
+        "isCorrect": false,
+        "feedbackText": "세 지급 시점을 똑같이 취급한 평균이에요. 1년, 2년, 3년에 해당하는 현재가치 비중은 서로 달라요."
+      },
+      {
+        "text": "1.8년",
+        "isCorrect": true
+      },
+      {
+        "text": "2.2년",
+        "isCorrect": false,
+        "feedbackText": "1년 뒤와 3년 뒤 지급의 현재가치 3만 원과 1만 원을 서로 바꿔 적용한 값이에요."
+      }
+    ],
+    "explanation": "모든 지급의 현재가치는 10만 원이에요. 시점별 비중은 1년에 30%, 2년에 60%, 3년에 10%이므로 1 × 0.30 + 2 × 0.60 + 3 × 0.10 = 1.8년이에요.",
+    "difficulty": "HARD",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0602-C03",
+      "S0602-C04",
+      "S0602-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+      "bok2026-0206"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R06-BOSS-005",
+    "authoringVersion": 1,
+    "topicNo": 6,
+    "stageKey": "6-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0602",
+    "assessmentConceptRef": "S0602:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 채권의 1년, 2년, 4년 뒤 지급액은 현재가치 비중이 각각 30%, 50%, 20%예요. 2년 뒤 지급을 3년 뒤로 옮기되 지급액을 조정해 현재가치 비중은 그대로 유지했어요. 맥컬리 듀레이션은 어떻게 변하나요?",
+    "choices": [
+      {
+        "text": "1년 늘어요.",
+        "isCorrect": false,
+        "feedbackText": "1년은 옮긴 지급 한 건의 지연 기간이에요. 이 지급은 전체 현재가치 중 절반을 차지하므로 평균에는 절반만 반영돼요."
+      },
+      {
+        "text": "0.5년 늘어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "약 0.33년 늘어요.",
+        "isCorrect": false,
+        "feedbackText": "세 날짜를 같은 비중으로 보고 1년을 3으로 나눈 값이에요. 옮긴 지급의 실제 가중치는 50%예요."
+      },
+      {
+        "text": "변하지 않아요.",
+        "isCorrect": false,
+        "feedbackText": "비중은 같아도 50%를 곱하는 지급 시점이 2년 뒤에서 3년 뒤로 바뀌었어요."
+      }
+    ],
+    "explanation": "옮긴 지급이 평균에 더하는 값은 2 × 0.50에서 3 × 0.50으로 변해요. 다른 지급일과 비중은 그대로이므로 전체 평균은 0.5년 길어져요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0602-C03",
+      "S0602-C04",
+      "S0602-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+      "bok2026-0206"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R06-BOSS-006",
+    "authoringVersion": 1,
+    "topicNo": 6,
+    "stageKey": "6-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0603",
+    "assessmentConceptRef": "C1706",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "두 가상 채권은 모두 연 1회 복리를 적용해요. 가와 나의 맥컬리 듀레이션은 각각 3.0년이고, 연 만기수익률은 가가 2%, 나가 5%예요. 수정 듀레이션은 어느 채권이 더 큰가요?",
+    "choices": [
+      {
+        "text": "나가 더 커요. 더 높은 수익률을 곱하기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "수정 듀레이션을 구할 때 (1 + 연 만기수익률)을 곱하지 않고 나눠요. 분모가 큰 나의 값이 더 작아요."
+      },
+      {
+        "text": "둘은 같아요. 맥컬리 듀레이션이 같기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "맥컬리 듀레이션은 같지만 수정 듀레이션을 구할 때 쓰는 수익률이 달라요."
+      },
+      {
+        "text": "지급액을 몰라 비교할 수 없어요.",
+        "isCorrect": false,
+        "feedbackText": "이미 맥컬리 듀레이션과 연 만기수익률이 있어 수정 듀레이션을 비교하는 데 필요한 값이 주어졌어요."
+      },
+      {
+        "text": "가가 더 커요. 나누는 값이 더 작기 때문이에요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "연 1회 복리에서 가는 3.0 ÷ 1.02, 나는 3.0 ÷ 1.05예요. 분자가 같고 가의 분모가 작아서 가의 수정 듀레이션이 더 커요.",
+    "difficulty": "EASY",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0603-C02",
+      "S0603-C03",
+      "S0603-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0206",
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R06-BOSS-007",
+    "authoringVersion": 1,
+    "topicNo": 6,
+    "stageKey": "6-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0603",
+    "assessmentConceptRef": "C1706",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "연 1회 복리를 적용하는 가상 채권의 수정 듀레이션은 4.80이고 연 만기수익률은 5%예요. 수정 듀레이션으로 바꾸기 전 맥컬리 듀레이션은 얼마였나요? 소수점 둘째 자리까지 나타내세요.",
+    "choices": [
+      {
+        "text": "5.04년",
+        "isCorrect": true
+      },
+      {
+        "text": "4.57년",
+        "isCorrect": false,
+        "feedbackText": "4.80을 1.05로 나눴어요. 이미 수정 듀레이션이 주어졌으므로 원래 값으로 돌아가려면 1.05를 곱해야 해요."
+      },
+      {
+        "text": "4.80년",
+        "isCorrect": false,
+        "feedbackText": "연 수익률이 5%일 때는 변환에 1.05가 들어가므로 주어진 수정 듀레이션과 원래 맥컬리 듀레이션이 달라요."
+      },
+      {
+        "text": "4.85년",
+        "isCorrect": false,
+        "feedbackText": "4.80에 수익률 0.05를 더한 값이에요. 변환은 더하고 빼는 방식이 아니라 곱하고 나누는 방식이에요."
+      }
+    ],
+    "explanation": "맥컬리 듀레이션을 1.05로 나눈 값이 수정 듀레이션 4.80이에요. 그러므로 역으로 4.80 × 1.05를 계산하면 5.04년이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0603-C02",
+      "S0603-C03",
+      "S0603-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0206",
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R06-BOSS-008",
+    "authoringVersion": 1,
+    "topicNo": 6,
+    "stageKey": "6-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0604",
+    "assessmentConceptRef": "S0604:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 채권 가는 가격 10만 원, 수정 듀레이션 6이고 나는 가격 60만 원, 수정 듀레이션 2예요. 약정 지급은 그대로이고 두 채권의 연 만기수익률은 각각 0.25%p 올라요. 수정 듀레이션으로 근사할 때 가격이 더 큰 비율로 내리는 채권과, 원 단위 하락액이 더 큰 채권을 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "하락률은 가가 더 크고, 하락액도 가가 더 커요.",
+        "isCorrect": false,
+        "feedbackText": "가는 하락률이 더 크지만 기준 가격이 낮아요. 하락액으로 바꾸면 가는 약 1,500원, 나는 약 3,000원이에요."
+      },
+      {
+        "text": "하락률은 나가 더 크고, 하락액도 나가 더 커요.",
+        "isCorrect": false,
+        "feedbackText": "나의 하락액은 더 크지만, 같은 수익률 상승 폭에서는 수정 듀레이션이 큰 가의 하락률이 더 커요."
+      },
+      {
+        "text": "하락률은 가가 더 크고, 하락액은 나가 더 커요.",
+        "isCorrect": true
+      },
+      {
+        "text": "하락률은 두 채권이 같고, 하락액은 나가 더 커요.",
+        "isCorrect": false,
+        "feedbackText": "수익률 변화 폭은 같지만 수정 듀레이션이 달라요. 가는 약 1.5%, 나는 약 0.5% 내려요."
+      }
+    ],
+    "explanation": "0.25%p는 소수로 0.0025예요. 가는 6 × 0.0025 = 1.5%, 나는 2 × 0.0025 = 0.5%만큼 각각 내려요. 기존 가격에 이를 곱하면 가는 약 1,500원, 나는 약 3,000원 하락해요.",
+    "difficulty": "HARD",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0604-C01",
+      "S0604-C02",
+      "S0604-C03",
+      "S0604-C04",
+      "S0604-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R06-BOSS-009",
+    "authoringVersion": 1,
+    "topicNo": 6,
+    "stageKey": "6-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0604",
+    "assessmentConceptRef": "S0604:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "약정 지급이 그대로이고 수정 듀레이션이 4인 가상 채권이 있어요. 작은 수익률 변화에 대한 근사식으로 가격이 약 0.8% 오르는 조건을 찾고 있어요. 연 만기수익률은 얼마만큼 어느 방향으로 바뀌어야 하나요?",
+    "choices": [
+      {
+        "text": "0.2%p 올라요.",
+        "isCorrect": false,
+        "feedbackText": "수익률이 오르면 근사식에서 가격 변화율은 음수가 돼요. 가격이 오르려면 수익률이 내려야 해요."
+      },
+      {
+        "text": "0.8%p 내려요.",
+        "isCorrect": false,
+        "feedbackText": "가격 변화율과 수익률 변화 폭을 같은 수치로 둔 값이에요. 가격 변화율은 수익률 변동 폭에 수정 듀레이션 4를 곱해 구해요."
+      },
+      {
+        "text": "3.2%p 내려요.",
+        "isCorrect": false,
+        "feedbackText": "가격 변화율에서 수익률 변화 폭을 역으로 구할 때는 수정 듀레이션을 곱하지 않고 나눠요."
+      },
+      {
+        "text": "0.2%p 내려요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "0.8%는 소수로 0.008이에요. 근사식 0.008 ≈ −4 × 수익률 변화량에서 변화량은 약 −0.002이므로 수익률은 약 0.2%p 내려야 해요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0604-C01",
+      "S0604-C02",
+      "S0604-C03",
+      "S0604-C04",
+      "S0604-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R06-BOSS-010",
+    "authoringVersion": 1,
+    "topicNo": 6,
+    "stageKey": "6-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0604",
+    "assessmentConceptRef": "S0604:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "다른 조건은 같고, 현재 연 만기수익률이 4.0%인 가상 채권이 있어요. 현재 수정 듀레이션으로 수익률이 4.1%와 7.0%가 되는 두 경우의 가격 변화율을 각각 근사하려 해요. 이 근사에 대한 판단으로 가장 알맞은 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "4.1%가 되는 경우가 수익률 변화 폭이 작아 근사식을 적용하기에 더 적합해요.",
+        "isCorrect": true
+      },
+      {
+        "text": "7.0%가 되는 경우가 가격 반응이 커서 근사식을 적용하기에 더 적합해요.",
+        "isCorrect": false,
+        "feedbackText": "가격이 많이 움직인다는 점이 근사 정확도를 높이지는 않아요. 가격 민감도를 구한 기준에 가까운 작은 수익률 변화에 더 알맞아요."
+      },
+      {
+        "text": "두 경우에 같은 수정 듀레이션을 사용하면 근사의 오차도 같아요.",
+        "isCorrect": false,
+        "feedbackText": "같은 계수를 써도 수익률 변화 폭이 서로 달라요. 현재 수익률에서 멀어질수록 이 근사에만 기대기 어려워요."
+      },
+      {
+        "text": "두 경우 모두 수익률이 오르므로 근사한 가격 변화율도 같아요.",
+        "isCorrect": false,
+        "feedbackText": "상승 방향은 같아도 상승 폭이 달라요. 수정 듀레이션은 변화의 방향뿐 아니라 변동 폭도 반영해요."
+      }
+    ],
+    "explanation": "수정 듀레이션 근사는 현재 수익률 주변의 작은 움직임에 가격이 어떻게 반응하는지 어림해요. 4.0%에서 4.1%가 되는 0.1%p 변화가 7.0%까지 오르는 3.0%p 변화보다 이 근사에 더 알맞아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0604-C01",
+      "S0604-C02",
+      "S0604-C03",
+      "S0604-C04",
+      "S0604-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  }
+]

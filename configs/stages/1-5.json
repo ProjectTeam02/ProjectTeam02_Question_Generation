@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "stage-plan-1",
+  "stageCode": "1-5",
+  "title": "주말 계획 세우기",
+  "stageType": "BOSS",
+  "slots": [
+    {
+      "slotId": "1-5-Q01",
+      "conceptCode": "EXP_ECO_SCARCITY",
+      "supportingConceptCodes": [
+        "EXP_ECO_MODEL"
+      ],
+      "objective": "시간과 자원이 제한된 생활 사례에서 선택이 필요한 이유를 판단한다.",
+      "questionCategory": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 1,
+      "guidance": "주말에 여러 활동을 원하지만 동시에 할 수 없는 상황에서 자원 제약과 모형의 단순화된 가정을 구분한다. 가정은 명시한다."
+    },
+    {
+      "slotId": "1-5-Q02",
+      "conceptCode": "EXP_ECO_OPPORTUNITY",
+      "supportingConceptCodes": [
+        "EXP_ECO_SUNK"
+      ],
+      "objective": "생활 사례에서 시간과 비금전적 이익을 포함한 기회비용을 판단한다.",
+      "questionCategory": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 2,
+      "guidance": "환불 불가능한 기존 예약과 선호 순서가 명확한 대안을 제시한다. 선택에 따라 포기하는 최선의 대안을 묻는다."
+    },
+    {
+      "slotId": "1-5-Q03",
+      "conceptCode": "EXP_ECO_MARGINAL",
+      "supportingConceptCodes": [
+        "EXP_ECO_RATIONAL",
+        "EXP_ECO_SUNK"
+      ],
+      "objective": "추가 행동의 편익과 비용이 제시된 생활 사례에서 그 행동의 타당성을 판단한다.",
+      "questionCategory": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 3,
+      "guidance": "주말 계획에 추가 활동을 넣는 상황이다. 이미 지출한 금액과 앞으로 달라지는 편익·비용을 구분하고 추가 순편익의 방향을 명시한다."
+    },
+    {
+      "slotId": "1-5-Q04",
+      "conceptCode": "EXP_ECO_INCENTIVE",
+      "supportingConceptCodes": [
+        "EXP_ECO_RATIONAL"
+      ],
+      "objective": "조건이 명시된 사례에서 유인이 장려하거나 억제하려는 행동을 판단한다.",
+      "questionCategory": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 4,
+      "guidance": "주말 활동의 참여 조건에 비금전적 보상이나 불이익을 더한 상황에서 어떤 행동을 유도하는지 묻는다. 개인 선호를 무시한 확정적 예측은 피한다."
+    },
+    {
+      "slotId": "1-5-Q05",
+      "conceptCode": "EXP_ECO_SUNK",
+      "supportingConceptCodes": [
+        "EXP_ECO_OPPORTUNITY",
+        "EXP_ECO_RATIONAL"
+      ],
+      "objective": "회수할 수 없는 과거 비용보다 앞으로의 편익과 비용으로 선택을 판단한다.",
+      "questionCategory": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 1,
+      "guidance": "회수할 수 없는 주말 예약 비용과 앞으로 선택 가능한 대안의 선호를 명시한다. 과거 지출에 집착하지 않고 앞으로의 편익·비용을 판단하는 이유를 묻는다."
+    }
+  ]
+}

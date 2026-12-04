@@ -1,0 +1,541 @@
+[
+  {
+    "authoringQuestionId": "R05-S0501-001",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0501",
+    "assessmentConceptRef": "C1701",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상의 이표채 안내서에 액면가, 매입가격, 연 표면금리가 함께 적혀 있어요. 연 표면금리가 기준으로 삼는 금액은 무엇인가요?",
+    "choices": [
+      {
+        "text": "투자자가 채권을 살 때 실제로 낸 금액",
+        "isCorrect": false,
+        "feedbackText": "실제 매입가격은 투자자가 채권을 얼마에 샀는지를 나타내요. 약정 이자에 적용하는 표면금리의 기준은 액면가예요."
+      },
+      {
+        "text": "채권에 약정 원금으로 적힌 액면가",
+        "isCorrect": true
+      },
+      {
+        "text": "이자 지급일에 받기로 한 연간 이자액",
+        "isCorrect": false,
+        "feedbackText": "연간 이자액은 액면가에 표면금리를 적용해 구한 결과예요. 그 계산의 출발점은 연간 이자액이 아니라 액면가예요."
+      },
+      {
+        "text": "만기일에 마지막 이자와 원금을 합쳐 받는 금액",
+        "isCorrect": false,
+        "feedbackText": "만기 지급액에는 원금과 마지막 이자가 함께 들어가요. 연 이자를 정할 때는 그 합계가 아니라 원금에 해당하는 액면가를 써요."
+      }
+    ],
+    "explanation": "표면금리는 액면가를 기준으로 약정한 연간 이자의 비율이에요. 매년 말에 한 번 이자를 주기로 했다면 액면가에 연 표면금리를 곱해 지급일의 이자를 구해요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0501-C02",
+      "S0501-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0698",
+      "kdi_dic_2030"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-S0501-002",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0501",
+    "assessmentConceptRef": "C1701",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상의 이표채는 액면가 25만 원, 연 표면금리 4%, 만기 3년이에요. 오늘부터 매년 말 한 번 약정 이자를 지급해요. 1년 후 첫 지급일에 받을 금액은 얼마인가요?",
+    "choices": [
+      {
+        "text": "0원",
+        "isCorrect": false,
+        "feedbackText": "원금은 만기일에 받지만, 이 채권은 만기 전에 도래하는 첫 지급일에도 약정 이자를 지급해요."
+      },
+      {
+        "text": "30,000원",
+        "isCorrect": false,
+        "feedbackText": "30,000원은 해마다 받는 10,000원을 3년간 모두 합한 값이에요. 여기서는 첫 지급일 한 번에 받는 금액을 물었어요."
+      },
+      {
+        "text": "250,000원",
+        "isCorrect": false,
+        "feedbackText": "250,000원은 만기에 돌려받을 액면가예요. 첫 지급일에는 원금 없이 그해 이자만 받아요."
+      },
+      {
+        "text": "10,000원",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "첫 지급일은 만기 전이라 그해 이자만 받아요. 액면가 250,000원에 연 표면금리 4%를 곱하면 10,000원이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0501-C03"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0698",
+      "kdi_dic_2030"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-S0501-003",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0501",
+    "assessmentConceptRef": "C1701",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "액면가 40만 원인 가상의 이표채가 연 3%의 이자를 매년 말 한 번 지급해요. 만기는 2년으로, 원금 전액은 만기에 상환해요. 2년 후 만기일 하루에 약정대로 받는 금액은 얼마인가요?",
+    "choices": [
+      {
+        "text": "412,000원",
+        "isCorrect": true
+      },
+      {
+        "text": "400,000원",
+        "isCorrect": false,
+        "feedbackText": "400,000원은 원금만 센 금액이에요. 만기일에는 마지막 해의 약정 이자 12,000원도 함께 들어와요."
+      },
+      {
+        "text": "424,000원",
+        "isCorrect": false,
+        "feedbackText": "424,000원은 두 해의 이자와 원금을 모두 합한 금액이에요. 첫해 이자는 이미 별도 지급일에 받아서 만기일 금액에는 다시 넣지 않아요."
+      },
+      {
+        "text": "12,000원",
+        "isCorrect": false,
+        "feedbackText": "12,000원은 한 해의 이자예요. 만기일에는 그해 이자에 원금 400,000원도 더해요."
+      }
+    ],
+    "explanation": "한 해 이자는 400,000원 × 3% = 12,000원이에요. 만기일에는 마지막 이자와 원금을 함께 받으므로 412,000원이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0501-C03"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0698",
+      "kdi_dic_2030"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-S0502-001",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0502",
+    "assessmentConceptRef": "C1702",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "오늘을 기준으로 1년 후에는 이자를 받고, 2년 후에는 마지막 이자와 원금을 받는 이표채가 있어요. 주어진 할인율로 이 채권의 오늘 가격을 구할 때 더해야 하는 값은 무엇인가요?",
+    "choices": [
+      {
+        "text": "1년 후와 2년 후의 지급액을 미래 금액 그대로 더한 값",
+        "isCorrect": false,
+        "feedbackText": "받을 때의 액수를 그대로 더하면 시점 차이가 빠져요. 각각 오늘의 가치로 바꾸고 나서 더해야 해요."
+      },
+      {
+        "text": "1년 후 지급액 그대로와 2년 후 지급액의 현재가치",
+        "isCorrect": false,
+        "feedbackText": "1년 후 받을 이자도 오늘 지급되는 돈이 아니에요. 첫 지급액에도 1년의 할인 기간을 적용해요."
+      },
+      {
+        "text": "두 지급일에 받는 이자들의 현재가치만 더한 값",
+        "isCorrect": false,
+        "feedbackText": "채권은 이자뿐 아니라 만기에 돌려받는 원금도 있어요. 원금도 해당 시점까지 할인해 더해야 해요."
+      },
+      {
+        "text": "두 지급액을 각 지급 시점에 맞게 할인한 현재가치의 합",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "채권가격은 미래의 약정 지급액을 각각 해당 지급일까지의 기간으로 할인해 오늘 가치로 바꾼 뒤 더한 금액이에요. 만기의 마지막 이자와 원금도 포함해요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0502-C01",
+      "S0502-C03"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-S0502-002",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0502",
+    "assessmentConceptRef": "C1702",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 이표채는 매년 말 한 번 지급하고 연 할인율은 10%예요. 지급액과 오늘 기준 현재가치를 아래와 같이 구했어요. 표의 현재가치는 정확한 값이에요. 채권의 오늘 가격은 얼마인가요?\n1년 후 55,000원 → 현재가치 50,000원\n2년 후 605,000원 → 현재가치 500,000원",
+    "choices": [
+      {
+        "text": "660,000원",
+        "isCorrect": false,
+        "feedbackText": "660,000원은 미래 지급액을 할인하지 않고 그대로 더한 값이에요. 오늘 가격을 구할 때는 표의 현재가치를 더해요."
+      },
+      {
+        "text": "500,000원",
+        "isCorrect": false,
+        "feedbackText": "500,000원은 2년 후 지급액의 현재가치만 반영한 값이에요. 1년 후 이자의 현재가치도 포함해야 해요."
+      },
+      {
+        "text": "550,000원",
+        "isCorrect": true
+      },
+      {
+        "text": "555,000원",
+        "isCorrect": false,
+        "feedbackText": "1년 후 지급액 55,000원을 그대로 더했어요. 첫 지급액도 할인했으므로 50,000원을 사용해야 해요."
+      }
+    ],
+    "explanation": "각 지급액을 오늘 기준으로 바꾼 50,000원과 500,000원을 더해요. 채권가격은 550,000원이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0502-C03"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-S0502-003",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0502",
+    "assessmentConceptRef": "C1702",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상의 2년 만기 이표채는 연 표면금리가 4%예요. 액면가를 기준으로 정한 약정 이자를 1년 후와 2년 후에 한 번씩 지급하며, 원금 전액은 만기에 돌려줘요. 오늘 가격을 구할 때 연 1회 복리 할인율 6%를 적용했더니 액면가보다 낮았어요. 그 이유로 가장 알맞은 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "할인율을 적용하면 만기에 받기로 한 약정 원금 자체가 줄어들기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "할인은 미래 지급액을 현재 시점의 가치로 바꾸는 계산이에요. 약정상 만기에 지급하는 원금 자체를 줄이지 않아요."
+      },
+      {
+        "text": "할인율이 표면금리보다 높아 약정 현금흐름의 현재가치 합이 작아지기 때문이에요.",
+        "isCorrect": true
+      },
+      {
+        "text": "남은 만기가 2년이면 1년 후 이자를 가격에서 빼기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "매년 지급하기로 약속했으므로 1년 후 이자도 포함해요. 지급 시점에 맞는 기간으로 할인해 더하는 금액이에요."
+      },
+      {
+        "text": "채권가격이 내려가면 약정 이자도 가격과 같은 비율로 감소하기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "약정 이자는 액면가와 표면금리로 정해져 그대로예요. 가격을 계산하는 할인율의 변화만으로 이자액이 줄어들지 않아요."
+      }
+    ],
+    "explanation": "이 조건에서는 할인율이 표면금리와 같을 때 현재가치 합이 액면가예요. 약정 이자와 원금은 그대로이고 할인율만 표면금리보다 높으면 각 지급액의 현재가치가 작아져 채권가격이 액면가보다 낮아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0502-C03",
+      "S0502-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "SUP_R05_SEC_BOND_YTM"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-S0503-001",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0503",
+    "assessmentConceptRef": "C1703",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "약속된 이자와 원금을 정해진 때에 받는다고 가정할 때, 채권의 만기수익률(YTM)을 바르게 설명한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "액면가를 기준으로 약정 이자액을 결정하는 연간 비율이에요.",
+        "isCorrect": false,
+        "feedbackText": "액면가에 적용해 약정 이자를 정하는 비율은 표면금리예요. 만기수익률은 매입가격이 달라지면 달라질 수 있어요."
+      },
+      {
+        "text": "약정 지급액의 현재가치 합을 내가 매입한 가격과 같게 만드는 수익률이에요.",
+        "isCorrect": true
+      },
+      {
+        "text": "내가 받는 한 해의 이자를 매입가격으로 나눈 값이에요.",
+        "isCorrect": false,
+        "feedbackText": "한 해 이자만 매입가격으로 나누면 만기에 받을 원금과 지급 시점별 가치가 빠져요. 만기수익률은 모든 약정 지급액을 고려해요."
+      },
+      {
+        "text": "약정대로 지급되는지와 관계없이 투자자에게 지급을 보장하는 수익률이에요.",
+        "isCorrect": false,
+        "feedbackText": "만기수익률은 약정 지급액과 매입가격을 바탕으로 구한 값이에요. 지급 약속이 지켜지지 않는 경우까지 수익을 보장하지 않아요."
+      }
+    ],
+    "explanation": "만기수익률은 약속된 각 지급액을 해당 지급일까지의 기간으로 할인한 합이 매입가격과 같게 만드는 수익률이에요. 이 값은 약정대로 지급된다는 가정을 사용해요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0503-C02"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "bok2026-0226"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-S0503-002",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0503",
+    "assessmentConceptRef": "C1703",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상의 연 1회 지급 채권은 1년 후 15,000원, 2년 후 315,000원을 지급해요. 후보 연 할인율별 현재가치 합을 먼저 계산하고 마지막에 원 단위로 반올림했어요.\n4% → 305,658원, 5% → 300,000원\n6% → 294,500원, 7% → 289,152원\n매입가격이 294,500원에 해당할 때, 이 표에서 찾아낸 연 만기수익률은 얼마인가요?",
+    "choices": [
+      {
+        "text": "4%",
+        "isCorrect": false,
+        "feedbackText": "4%에서 현재가치 합은 305,658원으로 매입가격보다 높아요. 매입가격과 일치하는 행을 찾아야 해요."
+      },
+      {
+        "text": "5%",
+        "isCorrect": false,
+        "feedbackText": "5%의 현재가치 합은 300,000원이에요. 매입가격 294,500원과 같은 가격이 나온 행은 따로 있어요."
+      },
+      {
+        "text": "7%",
+        "isCorrect": false,
+        "feedbackText": "7%의 현재가치 합은 289,152원으로 매입가격보다 낮아요. 할인율이 가장 높은 행을 고르는 문제가 아니에요."
+      },
+      {
+        "text": "6%",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "6%로 할인한 현재가치 합의 원 단위 값이 294,500원이에요. 주어진 후보 중 이 값이 매입가격과 일치하므로 연 만기수익률은 6%에 해당해요.",
+    "difficulty": "EASY",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0503-C03"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "bok2026-0226"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-S0503-003",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0503",
+    "assessmentConceptRef": "C1703",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상의 고정 지급 채권을 같은 날 두 사람이 샀어요. 두 사람에게 남은 지급액과 지급일, 연 표면금리는 모두 같아요. 민수는 185,000원, 유나는 197,000원에 샀어요. 예상한 대로 모두 지급될 때, 매입가격으로 구한 만기수익률은 누가 더 높은가요?",
+    "choices": [
+      {
+        "text": "민수가 더 높아요.",
+        "isCorrect": true
+      },
+      {
+        "text": "유나가 더 높아요.",
+        "isCorrect": false,
+        "feedbackText": "같은 지급을 받는데 더 비싸게 사면 현재가치 합을 더 높은 매입가격에 맞춰야 해요. 이를 위해 적용되는 할인율은 더 낮아져요."
+      },
+      {
+        "text": "표면금리가 같으므로 두 사람의 만기수익률은 같아요.",
+        "isCorrect": false,
+        "feedbackText": "표면금리가 같으면 같은 액면가에서 약정 이자액은 같아요. 그래도 동일한 돈을 받기 위해 낸 매입가격이 다르면 만기수익률은 달라져요."
+      },
+      {
+        "text": "만기를 알아야만 두 사람 중 누가 더 높은지 판단할 수 있어요.",
+        "isCorrect": false,
+        "feedbackText": "만기수익률의 정확한 수치를 계산할 때는 지급일을 알아야 해요. 두 사람의 남은 지급액과 날짜가 모두 같다는 조건만으로 어느 쪽이 높은지는 비교할 수 있어요."
+      }
+    ],
+    "explanation": "같은 약정 지급액과 날짜를 기준으로 할인율이 높을수록 현재가치 합은 작아져요. 더 낮은 매입가격에 현재가치 합을 맞추려면 더 높은 할인율이 필요하므로 민수의 만기수익률이 더 높아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0503-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-S0504-001",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0504",
+    "assessmentConceptRef": "C1704",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "같은 날을 기준으로, 요구수익률이 변할 때 이미 발행된 채권의 가격이 반대 방향으로 변하는지 살펴봐요. 이 관계를 적용하기 위해 그대로 두어야 할 조건은 무엇인가요?",
+    "choices": [
+      {
+        "text": "각 지급일은 그대로 두되 지급액은 새 금리에 맞춰 바꿔요.",
+        "isCorrect": false,
+        "feedbackText": "지급액까지 바꾸면 할인율이 달라진 효과와 받을 금액이 달라진 효과가 섞여요. 받는 금액도 그대로 두어야 해요."
+      },
+      {
+        "text": "약정 지급액은 그대로 두되 원금을 돌려주는 날짜를 앞당겨요.",
+        "isCorrect": false,
+        "feedbackText": "같은 금액도 더 일찍 받게 되면 할인 기간이 달라져요. 요구수익률의 효과를 비교할 때는 지급일도 그대로 두어야 해요."
+      },
+      {
+        "text": "약정된 지급일과 각 지급일에 받는 금액을 모두 그대로 둬요.",
+        "isCorrect": true
+      },
+      {
+        "text": "시장 요구수익률은 그대로 두고 약정 이자액과 원금을 함께 바꿔요.",
+        "isCorrect": false,
+        "feedbackText": "그 경우에는 할인율의 변화 자체가 없으므로 두 변수가 반대 방향으로 움직이는지 비교할 수 없어요."
+      }
+    ],
+    "explanation": "같은 약정 지급액과 날짜로 비교해야 할인율 변화만의 효과를 볼 수 있어요. 이때 요구수익률이 오르면 같은 미래 지급액의 현재가치가 내려가요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0504-C01",
+      "S0504-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-S0504-002",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0504",
+    "assessmentConceptRef": "C1704",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "이미 발행된 가상의 채권은 1년 뒤 120,000원을 한 번 지급하기로 했어요. 같은 시점에 이 채권의 가격을 다시 계산하면서 연 요구수익률이 3%에서 5%로 높아졌어요. 지급 조건이 그대로일 때 채권가격과 1년 뒤 약정 지급액은 어떻게 되나요?",
+    "choices": [
+      {
+        "text": "가격은 올라가고, 약정 지급액은 그대로예요.",
+        "isCorrect": false,
+        "feedbackText": "약정 지급액이 그대로인 점은 맞아요. 다만 요구수익률 상승으로 같은 금액을 더 크게 할인하므로 오늘 가격은 올라가는 대신 내려가요."
+      },
+      {
+        "text": "가격은 내려가고, 약정 지급액은 그대로예요.",
+        "isCorrect": true
+      },
+      {
+        "text": "가격도 내려가고, 약정 지급액도 줄어요.",
+        "isCorrect": false,
+        "feedbackText": "가격은 낮아져도 이미 정한 1년 뒤 지급액 120,000원까지 같이 낮아지지는 않아요. 달라진 것은 현재가치에 적용한 할인율이에요."
+      },
+      {
+        "text": "가격은 그대로이고, 약정 지급액은 늘어요.",
+        "isCorrect": false,
+        "feedbackText": "요구수익률이 달라지면 고정된 지급액의 현재가치가 달라져요. 요구수익률이 오른다고 약정 지급액을 늘리는 조건은 없어요."
+      }
+    ],
+    "explanation": "연 요구수익률이 높아지면 120,000원을 더 큰 분모로 나누므로 오늘 가격은 낮아져요. 1년 뒤 120,000원을 지급한다는 약정은 그대로예요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0504-C02",
+      "S0504-C03"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R05-S0504-003",
+    "authoringVersion": 1,
+    "topicNo": 5,
+    "stageKey": "5-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0504",
+    "assessmentConceptRef": "C1704",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "약정 지급액과 지급일이 같을 때 요구수익률과 채권가격의 방향을 비교할 수 있어요. 다음 가상 지급 약속 중에서, 이 관계를 그대로 적용하기 어려운 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "1년 후에 받는 금액과 2년 후에 받는 금액을 모두 미리 정해 두었어요.",
+        "isCorrect": false,
+        "feedbackText": "앞의 지급액과 뒤의 지급액이 달라도 각각의 금액과 날짜가 확정되어 있으면 고정 지급 조건을 만족해요."
+      },
+      {
+        "text": "중간 지급 없이 2년 후에 미리 정한 원금만 돌려주기로 했어요.",
+        "isCorrect": false,
+        "feedbackText": "중간 이자가 없더라도 마지막 지급액과 지급일은 정해져 있어요. 이 한 번의 고정 지급액을 할인해 비교할 수 있어요."
+      },
+      {
+        "text": "날짜를 미리 정하고 그때마다 늘 같은 이자를 주며, 마지막에는 미리 정한 원금도 함께 주기로 했어요.",
+        "isCorrect": false,
+        "feedbackText": "지급 날짜도 금액도 미리 확정되어 있어요. 약정이 그대로라면 두 방향의 가격 관계를 비교할 수 있어요."
+      },
+      {
+        "text": "지급 날짜는 정했지만 해마다 받는 이자액은 그해의 금리가 달라지면 다시 바꾸기로 했어요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "해마다 금리에 따라 받는 이자액을 다시 정하면 미래 지급액이 고정되지 않아요. 이 경우에는 할인율이 달라지는 효과와 지급액이 달라지는 효과를 함께 고려해야 해요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0504-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  }
+]

@@ -1,0 +1,475 @@
+[
+  {
+    "authoringQuestionId": "R08-BOSS-001",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0801",
+    "assessmentConceptRef": "S0801:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "윤아는 같은 휴대전화 앱에서 두 번 값을 냈어요. 첫 번째는 은행 계좌에서 판매자 계좌로 이체했고, 두 번째는 미리 충전한 선불카드로 결제했어요. 자동 충전은 없어요. 두 거래의 지급수단과 실제로 줄어든 잔액을 비교하면 어떻게 되나요?",
+    "choices": [
+      {
+        "text": "지급수단이 다르고, 줄어든 잔액이 있던 곳도 달라요.",
+        "isCorrect": true
+      },
+      {
+        "text": "지급수단은 같고, 줄어든 잔액이 있던 곳은 달라요.",
+        "isCorrect": false,
+        "feedbackText": "줄어든 잔액이 있던 곳은 서로 달라요. 지급수단도 첫 거래는 계좌이체, 두 번째는 선불카드예요."
+      },
+      {
+        "text": "지급수단은 다르지만, 줄어든 잔액이 있던 곳은 같아요.",
+        "isCorrect": false,
+        "feedbackText": "지급수단은 달라요. 은행 계좌와 선불카드 중 거래할 때 실제로 차감된 잔액도 서로 달라요."
+      },
+      {
+        "text": "지급수단이 같고, 줄어든 잔액이 있던 곳도 같아요.",
+        "isCorrect": false,
+        "feedbackText": "앱은 두 수단의 사용 경로예요. 거래별 지급수단과 그때 줄어든 잔액은 모두 달라요."
+      }
+    ],
+    "explanation": "둘 다 같은 휴대전화 앱을 썼어요. 첫 번째 지급수단은 계좌이체이고 원래 은행 계좌의 돈을 써요. 두 번째는 선불카드에 들어 있던 돈을 써요.",
+    "difficulty": "EASY",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0801-C02",
+      "S0801-C03",
+      "S0801-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0604",
+      "bok2026-0334"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-BOSS-002",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0801",
+    "assessmentConceptRef": "S0801:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "혜원이는 자기 계좌에서 현금을 미리 찾아 지갑에 넣었어요. 이후 장터에서 그 지폐 중 일부를 판매자에게 건넸어요. 물건값을 내는 순간의 지급수단과 직접 쓴 자금은 무엇인가요?",
+    "choices": [
+      {
+        "text": "계좌이체로 냈고, 직접 쓴 자금은 은행 계좌 잔액이에요.",
+        "isCorrect": false,
+        "feedbackText": "현금을 찾을 때는 은행 계좌 잔액이 줄었지만, 판매자에게 값을 낼 때는 지폐를 건넸어요."
+      },
+      {
+        "text": "현금으로 냈고, 지급할 때 은행 계좌 잔액에서 판매자에게 직접 돈이 갔어요.",
+        "isCorrect": false,
+        "feedbackText": "지급수단이 현금이라는 점은 맞아요. 하지만 은행 잔액은 미리 인출했을 때 줄었고, 값을 낼 때는 지갑 속 돈이 줄었어요."
+      },
+      {
+        "text": "현금으로 냈고, 직접 쓴 자금은 그때 지갑에 있던 현금이에요.",
+        "isCorrect": true
+      },
+      {
+        "text": "계좌이체로 냈고, 직접 쓴 자금은 지갑에 있던 현금이에요.",
+        "isCorrect": false,
+        "feedbackText": "지갑 속 현금을 사용했다면 판매자에게 돈을 건네는 지급수단도 현금이에요. 계좌이체는 계좌 간 돈을 보내는 방식이에요."
+      }
+    ],
+    "explanation": "계좌 잔액은 앞서 현금을 찾을 때 줄었어요. 장터에서 값을 낸 순간에는 지갑에서 지폐를 꺼내 건넸으므로 지급수단은 현금이고, 직접 쓴 자금은 지갑 속 현금이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0801-C02",
+      "S0801-C03",
+      "S0801-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0604",
+      "bok2026-0334"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-BOSS-003",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0802",
+    "assessmentConceptRef": "S0802:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "두 은행 간 가상 이체에서 고객의 요청은 정상 접수됐어요. 그런데 가은행과 나은행이 서로 다른 지급액을 계산해 금액을 아직 확정하지 못했어요. 오류가 직접 막고 있는 단계와 이를 끝내기 위해 필요한 일은 무엇인가요?",
+    "choices": [
+      {
+        "text": "지급 지시가 막혔어요. 고객이 이체를 새로 요청해야 해요.",
+        "isCorrect": false,
+        "feedbackText": "고객 요청은 이미 접수됐어요. 지금 서로 다른 지급액을 맞춰야 하는 곳은 두 은행이에요."
+      },
+      {
+        "text": "청산이 막혔어요. 은행들이 내역을 대조하고 지급액을 확정해야 해요.",
+        "isCorrect": true
+      },
+      {
+        "text": "결제가 막혔어요. 두 은행의 서로 다른 금액을 각각 그대로 이체해야 해요.",
+        "isCorrect": false,
+        "feedbackText": "최종 결제는 확정된 지급액을 실제로 옮겨 이행해요. 서로 다른 금액을 그대로 이체하기 전에 액수를 확인해야 해요."
+      },
+      {
+        "text": "지급 지시가 막혔어요. 금액을 확정하기 전에 은행 간 이체부터 완료해야 해요.",
+        "isCorrect": false,
+        "feedbackText": "이미 접수된 고객 요청과 은행 사이의 최종 이체는 서로 다른 단계예요. 이 사례에서는 그 사이에 지급액을 먼저 확정해요."
+      }
+    ],
+    "explanation": "지급 지시는 이미 접수됐어요. 두 은행이 실제로 주고받을 금액을 맞춰 확정하는 단계가 청산이에요. 달리 계산한 내역을 대조해 금액을 확정해야 해당 단계를 끝낼 수 있어요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0802-C02",
+      "S0802-C03",
+      "S0802-C04",
+      "S0802-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0602",
+      "bok2026-0632",
+      "bok2026-0022"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-BOSS-004",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0802",
+    "assessmentConceptRef": "S0802:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 송금 보고서에는 '은행들이 지급액 4만 원을 확정함'이라고만 적혀 있어요. 보고서를 '은행 간 최종 결제 완료'로 바꾸려면 어떤 증거가 더 필요할까요?",
+    "choices": [
+      {
+        "text": "고객에게 처음 이체 요청을 받았다는 기록",
+        "isCorrect": false,
+        "feedbackText": "고객 요청은 거래를 시작한 기록이에요. 은행들이 확정액을 실제로 옮겼는지는 알려 주지 않아요."
+      },
+      {
+        "text": "두 은행이 산출한 지급액이 모두 4만 원이었다는 기록",
+        "isCorrect": false,
+        "feedbackText": "두 금액이 같다는 기록은 청산 결과를 뒷받침해요. 그 금액의 이체가 끝났는지도 따로 확인해야 해요."
+      },
+      {
+        "text": "은행들이 확정된 4만 원을 나중에 보내기로 했다는 기록",
+        "isCorrect": false,
+        "feedbackText": "보낼 예정이라는 기록은 지급을 약속했다는 뜻이에요. 실제로 자금이 옮겨져 의무가 끝나야 결제가 완료돼요."
+      },
+      {
+        "text": "은행 사이에 확정액 4만 원이 실제로 이체되어 지급이 끝났다는 기록",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "금액이 확정된 것은 청산이에요. 결제가 끝났다고 적으려면 확정된 4만 원이 실제로 이체되어 은행 간 지급 의무가 끝났다는 기록이 있어야 해요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0802-C02",
+      "S0802-C03",
+      "S0802-C04",
+      "S0802-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0602",
+      "bok2026-0632",
+      "bok2026-0022"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-BOSS-005",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0802",
+    "assessmentConceptRef": "S0802:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "두 은행은 A 송금은 5만 원, B 송금은 7만 원을 은행끼리 주고받기로 확정했어요. 두 건을 별도로 처리하고, 현재까지 A만 실제로 이체되어 최종 결제가 끝났어요. 확정한 금액의 합계와 최종 결제를 마친 금액의 합계는 얼마인가요?",
+    "choices": [
+      {
+        "text": "확정한 금액 12만 원, 최종 결제를 마친 금액 12만 원",
+        "isCorrect": false,
+        "feedbackText": "두 건 모두 보낼 금액은 정했어요. 그중 실제 이체가 끝난 A의 5만 원만 최종 결제액에 포함돼요."
+      },
+      {
+        "text": "확정한 금액 5만 원, 최종 결제를 마친 금액 5만 원",
+        "isCorrect": false,
+        "feedbackText": "실제 결제가 끝난 5만 원은 맞아요. 확정액을 셀 때는 이미 보낼 금액을 정한 B의 7만 원도 포함해요."
+      },
+      {
+        "text": "확정한 금액 12만 원, 최종 결제를 마친 금액 5만 원",
+        "isCorrect": true
+      },
+      {
+        "text": "확정한 금액 7만 원, 최종 결제를 마친 금액 5만 원",
+        "isCorrect": false,
+        "feedbackText": "7만 원은 확정만 되고 결제가 남은 B의 금액이에요. 이미 결제한 A의 5만 원도 확정액 합계에 들어가요."
+      }
+    ],
+    "explanation": "보낼 금액을 정한 두 건은 모두 청산됐으므로 확정액 합계는 5만 원과 7만 원을 더한 12만 원이에요. 은행 간 실제 이체를 마친 건은 A뿐이어서 최종 결제액은 5만 원이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0802-C02",
+      "S0802-C03",
+      "S0802-C04",
+      "S0802-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0602",
+      "bok2026-0632",
+      "bok2026-0022"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-BOSS-006",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0803",
+    "assessmentConceptRef": "C1005",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "은지의 가은행 예금은 25만 원에서 19만 원으로, 다온의 나은행 예금은 8만 원에서 14만 원으로 바뀌었어요. 같은 시각 가은행의 중앙은행 결제계좌는 6만 원 줄고 나은행 것은 6만 원 늘었어요. 수수료 없이 이체 한 건을 중앙은행 결제계좌로 전액 결제했다면 어떤 송금이었나요?",
+    "choices": [
+      {
+        "text": "다온이 은지에게 6만 원을 보냈어요.",
+        "isCorrect": false,
+        "feedbackText": "다온의 예금이 6만 원 늘었으므로 다온은 받은 사람이에요. 예금이 줄어든 은지가 보냈어요."
+      },
+      {
+        "text": "은지가 다온에게 6만 원을 보냈어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "은지가 다온에게 12만 원을 보냈어요.",
+        "isCorrect": false,
+        "feedbackText": "줄어든 6만 원과 늘어난 6만 원은 같은 송금액의 양쪽 기록이에요. 두 변화를 더하지 않아요."
+      },
+      {
+        "text": "다온이 은지에게 12만 원을 보냈어요.",
+        "isCorrect": false,
+        "feedbackText": "다온의 예금은 늘었으므로 받은 쪽이에요. 6만 원은 같은 거래의 송금인과 수취인 기록에 각각 나타난 금액이에요."
+      }
+    ],
+    "explanation": "고객 예금이 6만 원 줄어든 은지가 돈을 보냈고, 6만 원 늘어난 다온이 받았어요. 결제계좌에서도 가은행이 지급하고 나은행이 받았으므로 두 기록이 같은 방향을 보여요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0803-C02",
+      "S0803-C03",
+      "S0803-C04",
+      "S0803-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0402",
+      "bok2026-0607"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-BOSS-007",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0803",
+    "assessmentConceptRef": "C1005",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행의 중앙은행 결제계좌 잔액은 19만 원이에요. 가은행 고객 지민이 나은행 고객에게 7만 원을 보낸 뒤, 나은행의 다른 고객이 가은행 고객 수진에게 5만 원을 보냈어요. 두 건을 수수료 없이 건별로 전액 결제했어요. 두 건이 끝난 뒤 가은행의 결제계좌 잔액과 지민의 예금 변화를 바르게 묶은 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "가은행 결제계좌는 17만 원, 지민의 예금은 7만 원 감소",
+        "isCorrect": true
+      },
+      {
+        "text": "가은행 결제계좌는 17만 원, 지민의 예금은 2만 원 감소",
+        "isCorrect": false,
+        "feedbackText": "결제계좌에는 두 건이 다 반영돼요. 지민은 둘째 송금을 받은 수진과 다른 고객이므로 지민의 예금은 7만 원만 줄어요."
+      },
+      {
+        "text": "가은행 결제계좌는 12만 원, 지민의 예금은 7만 원 감소",
+        "isCorrect": false,
+        "feedbackText": "12만 원은 가은행이 처음 지급한 직후의 잔액이에요. 수진에게 오는 송금을 결제하면 가은행에도 5만 원이 추가돼요."
+      },
+      {
+        "text": "가은행 결제계좌는 21만 원, 지민의 예금은 5만 원 증가",
+        "isCorrect": false,
+        "feedbackText": "가은행은 먼저 7만 원을 보내고 다음에 5만 원을 받아 순수하게 2만 원 줄어요. 5만 원을 받은 고객은 수진이에요."
+      }
+    ],
+    "explanation": "가은행의 결제계좌는 첫 결제에서 7만 원 줄고 둘째에서 5만 원 늘어서 19−7+5=17만 원이에요. 둘째 송금을 받은 고객은 수진이므로 지민의 예금에는 첫 송금 7만 원만 반영돼요.",
+    "difficulty": "HARD",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0803-C02",
+      "S0803-C03",
+      "S0803-C04",
+      "S0803-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0402",
+      "bok2026-0607"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-BOSS-008",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0803",
+    "assessmentConceptRef": "C1005",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "수수료 없이 가은행 고객 한 명이 나은행 고객 한 명에게 8만 원을 보내요. 거래 전후 이 두 고객의 예금 합계와 두 은행의 중앙은행 결제계좌 잔액 합계는 각각 어떻게 변하나요? 다른 거래는 없고, 이 건을 중앙은행 결제계좌로 전액 결제해요.",
+    "choices": [
+      {
+        "text": "두 고객의 예금 합계는 8만 원 줄고, 두 은행의 결제계좌 잔액 합계는 그대로예요.",
+        "isCorrect": false,
+        "feedbackText": "보낸 고객의 예금만 세면 8만 원 줄지만 받은 고객의 예금이 같은 만큼 늘어 두 고객의 합계는 같아요."
+      },
+      {
+        "text": "두 고객의 예금 합계는 그대로이고, 두 은행의 결제계좌 잔액 합계는 8만 원 늘어요.",
+        "isCorrect": false,
+        "feedbackText": "나은행에 8만 원이 들어오는 만큼 그 돈을 보낸 가은행의 결제계좌 잔액은 줄어요. 두 잔액을 합하면 그대로예요."
+      },
+      {
+        "text": "두 고객의 예금 합계와 두 은행의 결제계좌 잔액 합계는 모두 그대로예요.",
+        "isCorrect": true
+      },
+      {
+        "text": "두 고객의 예금 합계와 두 은행의 결제계좌 잔액 합계는 모두 8만 원 줄어요.",
+        "isCorrect": false,
+        "feedbackText": "두 합계를 각각 볼 때 보낸 쪽의 감소와 받은 쪽의 증가를 함께 세어야 해요. 같은 금액이 이동하므로 두 합계는 유지돼요."
+      }
+    ],
+    "explanation": "두 고객의 예금은 보내는 쪽에서 8만 원 줄고 받는 쪽에서 8만 원 늘어서 합계가 같아요. 두 은행의 결제계좌도 한쪽에서 줄어든 8만 원이 다른 쪽에 더해지므로 합계가 같아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0803-C02",
+      "S0803-C03",
+      "S0803-C04",
+      "S0803-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0402",
+      "bok2026-0607"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-BOSS-009",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0804",
+    "assessmentConceptRef": "S0804:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행은 아침에 결제계좌에 4억 원이 있어요. 오전 10시에 나은행에서 3억 원을 받은 뒤 오후 2시에 나은행에 6억 원을 보내야 해요. 다른 거래 없이 건마다 지급 시각에 즉시 결제할 때, 가은행은 오후 지급 전에 추가 자금을 마련해야 하나요?",
+    "choices": [
+      {
+        "text": "2억 원을 더 마련해야 해요. 오후 지급액은 아침 잔액 4억 원보다 커요.",
+        "isCorrect": false,
+        "feedbackText": "오전 결제로 3억 원이 들어와 오후 지급 때의 잔액은 4억 원이 아니라 7억 원이에요."
+      },
+      {
+        "text": "3억 원을 더 마련해야 해요. 오전에 받을 돈과 오후에 보낼 돈의 차액이에요.",
+        "isCorrect": false,
+        "feedbackText": "3억 원은 두 건의 금액 차이예요. 두 건을 따로 결제하는 이 사례에서는 오후 지급 직전 계좌에 실제로 얼마가 있는지 봐요."
+      },
+      {
+        "text": "6억 원을 더 마련해야 해요. 실시간총액결제에서는 이전에 받은 돈을 쓸 수 없어요.",
+        "isCorrect": false,
+        "feedbackText": "건별로 전액 내야 하지만 계좌에 이미 들어온 결제자금도 쓸 수 있어요. 오후 지급 전 7억 원 중 6억 원을 내면 돼요."
+      },
+      {
+        "text": "추가 자금 없이 결제할 수 있어요. 오전 결제가 끝나 오후 지급 전에는 7억 원이 있어요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "가은행에는 처음의 4억 원에 오전에 실제로 받은 3억 원이 더해져 오후 지급 전에는 7억 원이 있어요. 오후에 6억 원 전액을 낼 수 있어 추가 자금은 필요하지 않아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0804-C02",
+      "S0804-C03",
+      "S0804-C04",
+      "S0804-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0639",
+      "bok2026-0494",
+      "bok2026-0477"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-BOSS-010",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0804",
+    "assessmentConceptRef": "S0804:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행은 오전 9시와 오후 4시에 나은행에 6억 원과 1억 원을 보내고, 나은행은 정오에 가은행에 9억 원을 보내도록 지급 지시가 잡혀 있어요. 다른 거래는 없어요. 건별로 바로 결제하는 방식과 세 건을 상계해 오후 6시에 결제하는 방식을 제대로 비교한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "건별 결제에서는 가은행이 오전에 6억 원을 내고, 차액결제에서는 오후 6시에 나은행이 2억 원을 내요.",
+        "isCorrect": true
+      },
+      {
+        "text": "건별 결제에서는 가은행이 오전에 6억 원을 내고, 차액결제에서도 오후 6시에 가은행이 2억 원을 내요.",
+        "isCorrect": false,
+        "feedbackText": "차액결제에서는 더 많이 보내도록 지시한 쪽이 차액을 내요. 나은행이 9억 원, 가은행이 총 7억 원을 보내므로 나은행이 2억 원을 내요."
+      },
+      {
+        "text": "건별 결제에서는 가은행이 오전에 2억 원을 내고, 차액결제에서는 오후 6시에 나은행이 2억 원을 내요.",
+        "isCorrect": false,
+        "feedbackText": "오전 9시에 건별로 결제할 때는 정오에 들어올 돈과 상계하지 않아요. 그때 가은행이 내야 하는 돈은 지시된 6억 원 전액이에요."
+      },
+      {
+        "text": "건별 결제에서는 가은행이 오전에 6억 원을 내고, 차액결제에서는 정오에 모든 결제가 끝나요.",
+        "isCorrect": false,
+        "feedbackText": "이 사례에서 차액결제 시각은 오후 6시예요. 정오에 지시가 들어와도 실제로 차액을 지급하는 오후 6시까지 최종 결제가 남아요."
+      }
+    ],
+    "explanation": "건별 즉시 결제라면 정오에 9억 원이 들어오기 전인 오전 9시에 가은행이 6억 원 전액을 마련해야 해요. 오후 6시에 상계하면 나은행에서 가은행으로 9−(6+1)=2억 원만 지급해요. 이 방식에서는 오후 6시에 실제로 지급할 때까지 결제가 남아 있어요.",
+    "difficulty": "HARD",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0804-C02",
+      "S0804-C03",
+      "S0804-C04",
+      "S0804-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0639",
+      "bok2026-0494",
+      "bok2026-0477"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "authoringQuestionId": "R08-S0801-001",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0801",
+    "assessmentConceptRef": "S0801:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "일상에서 물건값을 치르는 거래를 살펴보고 있어요. 지급수단을 가장 정확하게 설명한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "값을 치르고 나면 줄어드는 돈이 들어 있던 곳이에요.",
+        "isCorrect": false,
+        "feedbackText": "어느 계좌나 충전 잔액에서 돈을 가져왔는지는 자금 출처를 설명해요. 지급수단은 그 돈으로 값을 치르는 방법이에요."
+      },
+      {
+        "text": "현금을 건네거나 계좌이체를 하는 등 값을 치르는 방법이에요.",
+        "isCorrect": true
+      },
+      {
+        "text": "영수증에 기록된, 판매자에게 지불한 금액이에요.",
+        "isCorrect": false,
+        "feedbackText": "영수증에 적힌 것은 대금의 크기예요. 같은 금액도 현금이나 계좌이체처럼 다른 수단으로 낼 수 있어요."
+      },
+      {
+        "text": "결제를 시작할 때 사용한 휴대전화나 번호표 자체예요.",
+        "isCorrect": false,
+        "feedbackText": "휴대전화는 지급 거래에 접근하는 기기일 수 있어요. 휴대전화로 실제 계좌이체를 했는지, 충전 잔액을 썼는지까지 봐야 지급수단을 구별할 수 있어요."
+      }
+    ],
+    "explanation": "지급수단은 대금을 치르는 데 사용하는 방법이에요. 현금을 건네는 것과 계좌이체로 자금 이전을 요청하는 것은 서로 다른 지급수단이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0801-C02"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0604"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-S0801-002",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0801",
+    "assessmentConceptRef": "S0801:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "현우는 도서관 복사기에 쓸 선불카드를 집에서 자기 은행 계좌의 돈으로 미리 충전했어요. 도서관에 와서 이 카드로 값을 냈어요. 자동 충전은 없었어요. 복사 비용을 결제한 순간 현우가 가진 어떤 잔액이 줄어들었나요?",
+    "choices": [
+      {
+        "text": "충전에 이용한 은행 계좌의 잔액",
+        "isCorrect": false,
+        "feedbackText": "은행 계좌에서는 카드를 충전할 때 돈이 빠져나갔어요. 복사 비용을 결제할 때는 이미 충전한 돈을 써요."
+      },
+      {
+        "text": "은행 계좌 잔액과 선불카드 충전 잔액 모두",
+        "isCorrect": false,
+        "feedbackText": "복사할 때는 충전 잔액만 썼고 자동 충전도 없었어요. 이번 결제가 은행 계좌에서도 동시에 청구되는 상황은 아니에요."
+      },
+      {
+        "text": "은행 계좌 잔액과 선불카드 충전 잔액 모두 그대로예요.",
+        "isCorrect": false,
+        "feedbackText": "미리 돈을 충전했더라도 쓸 수 있는 잔액은 결제할 때 줄어요. 복사 비용만큼 충전 잔액이 차감돼요."
+      },
+      {
+        "text": "선불카드에 미리 충전해 둔 잔액",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "선불카드는 결제하기 전에 사용할 돈을 충전해 두는 수단이에요. 이 사례에서는 복사기에 값을 치를 때 선불카드 충전 잔액에서 복사 비용만큼 차감돼요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0801-C03"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0334"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-S0801-003",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0801",
+    "assessmentConceptRef": "S0801:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "수빈이는 책 모임 회비를 내려고 은행 앱에서 자신의 예금계좌를 출금 계좌로 선택했어요. 모임 계좌 번호를 입력하고 송금을 마쳤어요. 지급수단과 자금 출처의 연결이 옳은 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "지급수단: 계좌이체\n자금 출처: 수빈이의 은행 예금 잔액",
+        "isCorrect": true
+      },
+      {
+        "text": "지급수단: 수빈이의 은행 예금 잔액\n자금 출처: 계좌이체",
+        "isCorrect": false,
+        "feedbackText": "지급수단과 자금 출처가 서로 바뀌었어요. 계좌이체가 보내는 방법이고, 송금액이 차감된 예금 잔액이 돈의 출처예요."
+      },
+      {
+        "text": "지급수단: 계좌이체\n자금 출처: 모임의 은행 예금 잔액",
+        "isCorrect": false,
+        "feedbackText": "모임 계좌에는 돈이 들어와요. 회비를 지급하는 데 쓰인 돈은 보낸 사람인 수빈이의 계좌에서 나와요."
+      },
+      {
+        "text": "지급수단: 선불 결제\n자금 출처: 앱에 미리 충전한 잔액",
+        "isCorrect": false,
+        "feedbackText": "앱을 썼다는 사실만으로 선불 결제가 되지는 않아요. 사례에서는 충전금 없이 은행 예금에서 돈을 옮기는 지시가 실행됐어요."
+      }
+    ],
+    "explanation": "계좌이체는 은행을 통해 돈을 옮기는 지급수단이에요. 이 거래에서는 이체액이 수빈이의 은행 예금에서 빠져나갔으므로 자금 출처는 수빈이의 예금 잔액이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0801-C03",
+      "S0801-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0604"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-S0802-001",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0802",
+    "assessmentConceptRef": "S0802:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "은행 앱을 통해 다른 은행의 계좌로 송금하는 절차를 가상으로 나눴어요.\nㄱ. 고객이 돈을 보내 달라고 요청했어요.\nㄴ. 은행 사이에 주고받을 금액을 계산해 확정했어요.\nㄷ. 확정된 금액을 실제로 옮겨 은행 사이의 거래를 끝냈어요.\n각 장면을 순서대로 바르게 분류한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "ㄱ: 청산, ㄴ: 지급 지시, ㄷ: 결제",
+        "isCorrect": false,
+        "feedbackText": "고객이 송금을 요청한 ㄱ이 지급 지시예요. 은행 간 지급액을 계산하고 확정하는 ㄴ은 청산이에요."
+      },
+      {
+        "text": "ㄱ: 지급 지시, ㄴ: 결제, ㄷ: 청산",
+        "isCorrect": false,
+        "feedbackText": "금액을 계산해 확정하는 ㄴ이 청산이에요. 확정액을 실제로 옮기는 ㄷ이 결제예요."
+      },
+      {
+        "text": "ㄱ: 지급 지시, ㄴ: 청산, ㄷ: 결제",
+        "isCorrect": true
+      },
+      {
+        "text": "ㄱ: 결제, ㄴ: 청산, ㄷ: 지급 지시",
+        "isCorrect": false,
+        "feedbackText": "요청을 보내는 ㄱ에서는 은행 간 자금 이동이 일어나지 않았어요. 실제로 돈을 옮긴 ㄷ이 최종 결제에 해당해요."
+      }
+    ],
+    "explanation": "고객이 송금을 요청하는 지급 지시, 은행 간에 줄 금액을 계산하고 확정하는 청산, 확정액을 실제로 지급하는 결제를 순서대로 구별할 수 있어요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0802-C02",
+      "S0802-C03",
+      "S0802-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0602",
+      "bok2026-0632",
+      "bok2026-0022"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-S0802-002",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0802",
+    "assessmentConceptRef": "S0802:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행과 나은행은 송금 내역을 대조해 가은행이 나은행에 보낼 금액을 확정했어요. 이 확정액은 아직 은행 간 계좌에서 이동하지 않았어요. 은행들이 금액을 계산하고 확정한 장면은 어느 단계인가요?",
+    "choices": [
+      {
+        "text": "청산",
+        "isCorrect": true
+      },
+      {
+        "text": "고객의 지급 지시",
+        "isCorrect": false,
+        "feedbackText": "고객의 지급 지시는 송금을 요청하는 행동이에요. 은행들이 요청 이후 서로 줄 금액을 확정한 장면은 청산이에요."
+      },
+      {
+        "text": "은행 사이의 최종 결제",
+        "isCorrect": false,
+        "feedbackText": "결제에서는 확정된 금액이 실제로 이동해요. 이 장면에서는 아직 금액을 계산하고 확정했을 뿐이에요."
+      },
+      {
+        "text": "수취 고객의 예금 인출",
+        "isCorrect": false,
+        "feedbackText": "사례에는 받는 사람이 예금을 찾는 장면이 없어요. 두 은행이 서로 줄 금액을 확정하는 절차를 묻고 있어요."
+      }
+    ],
+    "explanation": "청산은 거래 내역을 확인해 은행 사이에 주고받을 금액을 계산하고 확정하는 단계예요. 확정액을 실제로 지급하는 결제와 구별해요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0802-C03"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0632"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-S0802-003",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0802",
+    "assessmentConceptRef": "S0802:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "다음은 한 송금의 은행 간 처리 기록이에요. 이 사례에서 고객 요청만 들어온 시점과 은행 간 최종 결제가 끝난 시점은 언제인가요?\n오전 9시: 송금 요청이 접수됨\n오전 10시: 은행끼리 지급할 금액을 확정함\n오전 11시: 확정액이 은행 간 계좌에서 이체되어 처리가 끝남",
+    "choices": [
+      {
+        "text": "요청만 접수: 오전 9시\n최종 결제 완료: 오전 10시",
+        "isCorrect": false,
+        "feedbackText": "오전 10시에는 송금 의무의 금액을 확정했어요. 확정액이 실제로 이체되어 결제가 끝난 때는 오전 11시예요."
+      },
+      {
+        "text": "요청만 접수: 오전 10시\n최종 결제 완료: 오전 11시",
+        "isCorrect": false,
+        "feedbackText": "최종 결제는 오전 11시가 맞아요. 오전 10시는 새 요청을 받은 때가 아니라 은행 간 금액을 확정한 때예요."
+      },
+      {
+        "text": "요청만 접수: 오전 11시\n최종 결제 완료: 오전 9시",
+        "isCorrect": false,
+        "feedbackText": "요청이 들어온 오전 9시에는 돈을 보내 달라는 지시만 있었어요. 오전 11시에는 은행 간에 금액이 이체되어 이미 거래가 끝났어요."
+      },
+      {
+        "text": "요청만 접수: 오전 9시\n최종 결제 완료: 오전 11시",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "오전 9시에는 고객의 송금 지시가 접수됐어요. 은행 사이의 지급액을 오전 10시에 확정했고, 실제로 확정액을 옮겨 결제를 마친 것은 오전 11시예요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0802-C02",
+      "S0802-C04",
+      "S0802-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0602",
+      "bok2026-0632",
+      "bok2026-0022"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-S0803-001",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0803",
+    "assessmentConceptRef": "C1005",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행 고객이 나은행 고객에게 송금했어요. 두 은행은 중앙은행을 통해 이 거래를 다른 건과 상계하지 않고 결제하기로 했어요. 두 은행 사이의 결제에 쓰이는 자금은 어느 계좌의 잔액인가요?",
+    "choices": [
+      {
+        "text": "송금한 고객이 가은행에 가진 예금계좌 잔액",
+        "isCorrect": false,
+        "feedbackText": "보낸 고객의 가은행 예금이 줄어도 이는 고객과 가은행 사이의 변화예요. 두 은행 사이의 지급은 중앙은행 결제계좌에서 이뤄져요."
+      },
+      {
+        "text": "수취 고객이 나은행에 가진 예금계좌 잔액",
+        "isCorrect": false,
+        "feedbackText": "받는 고객의 나은행 예금은 이 송금으로 늘어나는 잔액이에요. 가은행이 나은행에 지급하는 결제자금은 은행의 결제계좌에 있어요."
+      },
+      {
+        "text": "가은행이 송금 고객에게 빌려주어 나중에 받을 대출금 잔액",
+        "isCorrect": false,
+        "feedbackText": "돌려받을 대출금과 지금 이체할 결제자금은 달라요. 사례에서 실제 쓴 자금은 가은행의 중앙은행 결제계좌에 있는 돈이에요."
+      },
+      {
+        "text": "가은행이 중앙은행에 가진 결제계좌 잔액",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "고객의 예금계좌와 은행의 중앙은행 결제계좌는 계좌 주체가 달라요. 가은행은 자기 중앙은행 결제계좌의 잔액으로 나은행에 지급해요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0803-C03"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0402",
+      "bok2026-0607"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-S0803-002",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0803",
+    "assessmentConceptRef": "C1005",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "도은이는 다은행 계좌에서 라은행에 계좌가 있는 동료에게 7만 원을 보냈어요. 다은행과 라은행은 다른 거래와 수수료 없이 중앙은행 결제계좌로 이 건을 결제했어요. 결제 후 어느 은행의 중앙은행 결제계좌 잔액이 7만 원 줄었나요?",
+    "choices": [
+      {
+        "text": "라은행",
+        "isCorrect": false,
+        "feedbackText": "라은행은 송금을 받는 쪽이에요. 두 은행의 결제계좌만 보면 받는 라은행의 잔액은 7만 원 늘어요."
+      },
+      {
+        "text": "다은행",
+        "isCorrect": true
+      },
+      {
+        "text": "다은행과 라은행 모두",
+        "isCorrect": false,
+        "feedbackText": "한쪽에서 다른 쪽으로 7만 원을 옮기는 거래라 양쪽 잔액이 함께 줄지 않아요. 지급하는 다은행의 잔액은 줄고 라은행의 잔액은 늘어요."
+      },
+      {
+        "text": "두 은행 모두 잔액이 줄지 않아요.",
+        "isCorrect": false,
+        "feedbackText": "은행 간에도 건별로 실제 돈을 옮긴다는 가정이에요. 고객 예금 잔액 외에 지급 은행의 결제계좌 잔액도 줄어요."
+      }
+    ],
+    "explanation": "송금 고객의 거래은행인 다은행에서 수취 고객의 거래은행인 라은행으로 결제자금이 이동해요. 따라서 다은행의 중앙은행 결제계좌 잔액이 7만 원 줄어요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0803-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0402",
+      "bok2026-0607"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-S0803-003",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0803",
+    "assessmentConceptRef": "C1005",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "민지는 가은행에 가진 예금에서 나은행 계좌를 쓰는 연우에게 2만 원을 보냈어요. 별도 거래나 수수료가 없고 두 은행은 중앙은행 결제계좌로 이 건을 결제했어요. 송금과 결제가 끝난 뒤 늘어난 두 잔액은 무엇인가요?",
+    "choices": [
+      {
+        "text": "연우의 나은행 예금 잔액과 나은행의 중앙은행 결제계좌 잔액",
+        "isCorrect": true
+      },
+      {
+        "text": "민지의 가은행 예금 잔액과 가은행의 중앙은행 결제계좌 잔액",
+        "isCorrect": false,
+        "feedbackText": "민지와 가은행은 보내는 쪽이에요. 민지의 예금과 가은행의 결제계좌 잔액은 각각 2만 원 줄어요."
+      },
+      {
+        "text": "연우의 나은행 예금 잔액과 가은행의 중앙은행 결제계좌 잔액",
+        "isCorrect": false,
+        "feedbackText": "연우의 예금은 받는 쪽이니 늘지만, 가은행은 은행 간 지급을 하는 쪽이에요. 늘어나는 은행 결제계좌는 나은행의 것이에요."
+      },
+      {
+        "text": "민지의 가은행 예금 잔액과 나은행의 중앙은행 결제계좌 잔액",
+        "isCorrect": false,
+        "feedbackText": "나은행 결제계좌는 늘어나지만, 민지는 송금에 자신의 예금을 썼으므로 민지 예금이 줄어요. 고객 쪽에서 늘어나는 것은 연우 예금이에요."
+      }
+    ],
+    "explanation": "고객 예금에서는 송금을 받은 연우의 계좌가 2만 원 늘어요. 은행 간 결제에서는 지급을 받은 나은행의 중앙은행 결제계좌가 2만 원 늘어요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0803-C02",
+      "S0803-C03",
+      "S0803-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0402",
+      "bok2026-0607"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-S0804-001",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0804",
+    "assessmentConceptRef": "S0804:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행은 오전에 나은행에 6억 원을 보내야 해요. 나은행에서 들어올 4억 원은 오후에만 받을 수 있어요. 건마다 즉시 결제하는 방식에서 가은행 담당자가 '오전에 바로 쓸 돈 6억 원을 어떻게 마련하죠?'라고 물었어요. 담당자가 말한 문제는 무엇인가요?",
+    "choices": [
+      {
+        "text": "미결제 노출: 지급 지시를 내린 뒤 최종 결제를 기다리는 문제",
+        "isCorrect": false,
+        "feedbackText": "담당자는 지급 지시 이후의 대기 시간을 묻지 않았어요. 정해진 오전 시점에 쓸 수 있는 자금을 어떻게 마련할지 묻고 있어요."
+      },
+      {
+        "text": "결제유동성 부담: 오전 지급 시점까지 6억 원을 마련해야 하는 문제",
+        "isCorrect": true
+      },
+      {
+        "text": "결제 완료: 오후에 4억 원이 들어오므로 오전 6억 원은 이미 지급된 상태",
+        "isCorrect": false,
+        "feedbackText": "오후에 받을 돈은 오전 지급에 제때 쓸 수 없어요. 나중에 받을 돈이 있다는 사실이 오전 결제 완료를 뜻하지 않아요."
+      },
+      {
+        "text": "차액 확정: 오후에 들어오는 금액과 상계해 오전에 2억 원만 보내는 문제",
+        "isCorrect": false,
+        "feedbackText": "건마다 즉시 결제하는 방식이라는 조건에 주목하세요. 상계하지 않으므로 오전에는 해당 거래의 6억 원 전부가 필요해요."
+      }
+    ],
+    "explanation": "정해진 결제 시점에 마련해야 하는 자금의 크기는 결제유동성 부담이에요. 이 사례에서 가은행은 오후 수취액을 기다릴 수 없어 오전에 6억 원을 마련해야 해요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0804-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0639",
+      "bok2026-0477"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-S0804-002",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0804",
+    "assessmentConceptRef": "S0804:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행은 나은행에 9억 원, 나은행은 가은행에 7억 원을 지급해야 해요. 두 지시를 모아 상계한 뒤 오후 5시에 결제하며 다른 거래는 없어요. 가은행이 실제로 지급할 금액과 그때까지의 상태를 바르게 설명한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "가은행이 오후 5시에 9억 원을 지급하며, 그때까지 최종 결제가 남아 있어요.",
+        "isCorrect": false,
+        "feedbackText": "결제 시점은 맞지만 이연차액결제는 두 금액을 상계해요. 가은행이 보낼 금액은 9억 원 전부가 아니라 2억 원이에요."
+      },
+      {
+        "text": "나은행이 오후 5시에 2억 원을 지급하며, 그때까지 최종 결제가 남아 있어요.",
+        "isCorrect": false,
+        "feedbackText": "차액은 2억 원이 맞아요. 더 많이 보내야 하는 쪽이 가은행이므로 가은행에서 나은행으로 지급해요."
+      },
+      {
+        "text": "가은행이 오후 5시에 2억 원을 지급하며, 그때까지 최종 결제가 남아 있어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "가은행이 지시 접수 즉시 2억 원을 지급하므로 오후 5시까지 미결제 노출은 없어요.",
+        "isCorrect": false,
+        "feedbackText": "차액을 계산했다고 그 돈이 바로 이동하지는 않아요. 오후 5시 결제 전에는 차액에 대한 지급이 남아 있어요."
+      }
+    ],
+    "explanation": "9억 원에서 7억 원을 빼면 가은행이 나은행에 보낼 차액은 2억 원이에요. 오후 5시에 이 돈을 옮기는 조건이므로 그 전에 결제가 끝난 것이 아니에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0804-C03",
+      "S0804-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0494",
+      "bok2026-0020"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R08-S0804-003",
+    "authoringVersion": 1,
+    "topicNo": 8,
+    "stageKey": "8-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0804",
+    "assessmentConceptRef": "S0804:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "나은행이 받을 결제자금이 예정 시각에 들어오지 않았어요. 해당 결제는 미완료 상태이며 최종 지급 여부와 손실액은 알려지지 않았어요. 이 사실만으로 판단할 수 있는 내용은 무엇인가요?",
+    "choices": [
+      {
+        "text": "예정 시각을 넘겼으므로 받을 금액 전부가 이미 손실로 확정됐어요.",
+        "isCorrect": false,
+        "feedbackText": "미결제 상태에서는 손실 가능성이 있지만 나중에 지급될 수도 있어요. 지급 지연만으로 전액 손실을 확정할 수 없어요."
+      },
+      {
+        "text": "지급이 늦으면 실제 자금이 움직이기 전이라 위험은 생기지 않아요.",
+        "isCorrect": false,
+        "feedbackText": "상대가 제때 이행하지 않으면 받을 자금을 계획대로 쓸 수 없어요. 최종 결제까지 위험이 남을 수 있어요."
+      },
+      {
+        "text": "최종 지급 여부를 몰라도 계좌에 지급 지시가 등록되면 결제가 완료된 것으로 봐요.",
+        "isCorrect": false,
+        "feedbackText": "지급 지시 등록과 실제 결제는 달라요. 문제에서 아직 미완료라고 했으므로 완료됐다고 볼 수 없어요."
+      },
+      {
+        "text": "미결제 노출은 있지만 실제 손실이 발생했는지는 아직 판단할 수 없어요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "예정 시각까지 지급되지 않았으므로 미결제 상태가 남아 있어요. 나중에 지급될 수도 있으므로 지연만으로 실제 손실이나 손실액을 알 수 없어요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0804-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0020",
+      "bok2026-0477"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  }
+]

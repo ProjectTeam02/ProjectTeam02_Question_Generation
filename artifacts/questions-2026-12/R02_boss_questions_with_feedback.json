@@ -1,0 +1,465 @@
+[
+  {
+    "authoringQuestionId": "R02-BOSS-001",
+    "authoringVersion": 1,
+    "topicNo": 2,
+    "stageKey": "2-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0201",
+    "assessmentConceptRef": "C0701",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "한 가구가 매달 동네신문 2부와 버스 승차권 1장으로 같은 구매 묶음을 꾸려요. 신문 한 부는 1,000원에서 1,100원으로, 승차권 한 장은 3,000원에서 2,800원으로 바뀌었어요. 이 구매 묶음의 전체 비용은 어떻게 됐나요?",
+    "choices": [
+      {
+        "text": "5,000원으로 그대로예요.",
+        "isCorrect": true
+      },
+      {
+        "text": "신문 한 부의 가격이 오른 만큼 100원 늘었어요.",
+        "isCorrect": false,
+        "feedbackText": "신문 한 부의 가격 변화는 전체 비용의 일부예요. 신문을 두 부 산다는 점과 승차권 가격의 변화도 포함하세요."
+      },
+      {
+        "text": "신문 두 부에 더 쓰는 비용만큼 200원 늘었어요.",
+        "isCorrect": false,
+        "feedbackText": "신문 두 부에 200원 더 쓰지만 승차권에 200원 덜 써요. 늘고 준 비용을 합쳐야 해요."
+      },
+      {
+        "text": "승차권에 덜 쓰는 비용만큼 200원 줄었어요.",
+        "isCorrect": false,
+        "feedbackText": "승차권 비용은 줄었지만 신문에 드는 비용은 늘었어요. 묶음에 든 모든 품목을 계산하세요."
+      }
+    ],
+    "explanation": "처음에는 신문 2부 2,000원과 승차권 3,000원, 이후에는 신문 2부 2,200원과 승차권 2,800원이에요. 일부 가격은 달라졌지만 두 시점에 이 묶음의 비용은 모두 5,000원이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0201-C01",
+      "S0201-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0243",
+      "bok2026-0347"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R02-BOSS-002",
+    "authoringVersion": 1,
+    "topicNo": 2,
+    "stageKey": "2-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0201",
+    "assessmentConceptRef": "C0702",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가 지역과 나 지역은 각 지역의 같은 기준연도 소비자물가지수를 100으로 정했어요. 몇 년 뒤 같은 해 지수는 가 지역 120, 나 지역 108이에요. 두 지역의 기준연도 물건값은 알려지지 않았어요. 지수로 비교할 수 있는 내용은 무엇인가요?",
+    "choices": [
+      {
+        "text": "비교하는 해에 가 지역의 물건과 서비스가 나 지역보다 비쌌어요.",
+        "isCorrect": false,
+        "feedbackText": "각 지역의 지수는 그 지역의 기준연도에서 얼마나 변했는지 보여줘요. 실제 가격을 비교하려면 두 지역의 가격 자료가 필요해요."
+      },
+      {
+        "text": "가 지역의 지수 120은 비교하는 해 한 해 동안 물가가 20% 올랐다는 뜻이에요.",
+        "isCorrect": false,
+        "feedbackText": "120은 기준연도 100에 대한 값이에요. 한 해 동안의 변화율을 구하려면 전년도 지수와 비교해야 해요."
+      },
+      {
+        "text": "두 지역의 기준연도 지수가 100으로 같으므로 그해 실제 물가수준도 같았어요.",
+        "isCorrect": false,
+        "feedbackText": "100은 변화를 재기 위해 정한 출발점이에요. 두 곳의 물건값이 같았다는 자료가 아니에요."
+      },
+      {
+        "text": "각 지역의 기준연도와 비교하면 가 지역의 물가가 더 큰 비율로 올랐어요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "가 지역은 자체 기준연도와 비교해 20%, 나 지역은 8% 올랐어요. 각 지역에서 출발점 대비 얼마나 올랐는지는 비교할 수 있지만, 어느 지역이 실제로 더 비싼지는 알 수 없어요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0201-C02",
+      "S0201-C03",
+      "S0201-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0347",
+      "bok2026-0243",
+      "SUP_R02_KOSIS_CPI_REGIONAL_202407"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R02-BOSS-003",
+    "authoringVersion": 1,
+    "topicNo": 2,
+    "stageKey": "2-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0201",
+    "assessmentConceptRef": "C0702",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "같은 품목을 같은 수량만큼 사는 가상의 구매 묶음이 있어요. 기준연도 비용은 40,000원이고 지수는 100이에요. 이후 이 묶음에서 교통 요금만 25% 올라 지수가 105가 됐어요. 기준연도에 교통 요금으로 쓴 금액은 얼마였나요?",
+    "choices": [
+      {
+        "text": "2,000원",
+        "isCorrect": false,
+        "feedbackText": "2,000원은 묶음 전체에서 실제로 늘어난 금액이에요. 이 증가분에 해당하는 기준연도 교통비의 25%를 거꾸로 계산해요."
+      },
+      {
+        "text": "8,000원",
+        "isCorrect": true
+      },
+      {
+        "text": "10,000원",
+        "isCorrect": false,
+        "feedbackText": "10,000원은 교통 요금이 오른 뒤의 지출액이에요. 문제는 인상 전인 기준연도 금액을 물어요."
+      },
+      {
+        "text": "16,000원",
+        "isCorrect": false,
+        "feedbackText": "교통비가 16,000원이었다면 25%인 4,000원이 늘어나 묶음의 지수는 110이 돼요."
+      }
+    ],
+    "explanation": "지수 105는 묶음의 비용이 5% 늘었다는 뜻이에요. 40,000원×0.05=2,000원은 교통 요금 인상으로 늘어난 비용이에요. 기준연도 교통비의 25%가 2,000원이므로, 기준연도 교통비는 2,000원÷0.25=8,000원이에요.",
+    "difficulty": "HARD",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0201-C02",
+      "S0201-C03",
+      "S0201-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0347",
+      "bok2026-0243",
+      "SUP_R02_KOSIS_CPI_REGIONAL_202407"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R02-BOSS-004",
+    "authoringVersion": 1,
+    "topicNo": 2,
+    "stageKey": "2-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0202",
+    "assessmentConceptRef": "C0703",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 지역 가와 나의 지수는 각각 같은 기준으로 이어서 작성돼요. 같은 두 시점 사이에 가의 지수는 104에서 117로, 나의 지수는 120에서 135로 올랐어요. 각 지역의 처음 시점과 비교한 물가상승률은 어떤 관계인가요?",
+    "choices": [
+      {
+        "text": "나가 2%p 더 높아요.",
+        "isCorrect": false,
+        "feedbackText": "두 지역의 지수 상승 폭은 2포인트 차이예요. 상승률의 차이를 구하려면 각 지역에서 상승 폭을 처음 지수로 나눠야 해요."
+      },
+      {
+        "text": "가가 더 높아요. 더 작은 지수에서 출발했기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "출발 지수가 낮아도 상승 폭이 다르면 상승률의 크기를 바로 비교할 수 없어요. 가는 13÷104, 나는 15÷120을 비교해요."
+      },
+      {
+        "text": "두 지역 모두 12.5%로 같아요.",
+        "isCorrect": true
+      },
+      {
+        "text": "나는 15%, 가는 13% 올랐어요.",
+        "isCorrect": false,
+        "feedbackText": "15와 13은 지수가 오른 포인트예요. 퍼센트 변화율은 각각의 출발 지수에 대한 비율로 구해요."
+      }
+    ],
+    "explanation": "가는 (117−104)÷104×100=12.5%이고 나는 (135−120)÷120×100=12.5%예요. 지수가 오른 폭은 달라도 각자 처음 수준 대비 상승률은 같아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0202-C01",
+      "S0202-C02"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0347",
+      "bok2026-0209"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R02-BOSS-005",
+    "authoringVersion": 1,
+    "topicNo": 2,
+    "stageKey": "2-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0202",
+    "assessmentConceptRef": "C0704",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "한 지역의 같은 기준으로 작성한 연간 소비자물가지수가 4년간 차례로 111, 108, 105, 102였어요. 100은 네 시점보다 앞선 기준연도의 지수예요. 해당 4년간의 물가 흐름에 맞는 설명은 무엇인가요?",
+    "choices": [
+      {
+        "text": "기준연도보다 물가가 높았지만 제시된 시점 사이에는 물가가 계속 내려갔어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "네 해 모두 기준연도보다 지수가 높아 인플레이션이 이어졌어요.",
+        "isCorrect": false,
+        "feedbackText": "지수 100은 기준연도의 수준이에요. 이 기간에 물가가 올랐는지는 각 해의 지수를 직전 해와 비교해 판단해요."
+      },
+      {
+        "text": "해마다 같은 폭으로 떨어져 매년 물가상승률도 −3%로 같았어요.",
+        "isCorrect": false,
+        "feedbackText": "지수는 3포인트씩 낮아졌어요. 몇 퍼센트인지 구하려면 해마다 다른 직전 해의 지수로 변동 폭을 나눠요."
+      },
+      {
+        "text": "마지막 해 지수가 102이므로 직전 해보다 물가가 2% 올랐어요.",
+        "isCorrect": false,
+        "feedbackText": "102는 기준연도 대비 2% 높다는 뜻이에요. 마지막 해에는 직전 해의 105보다 낮아졌어요."
+      }
+    ],
+    "explanation": "네 지수가 모두 100보다 크므로 그동안 물가수준은 기준연도보다 높았어요. 동시에 111→108→105→102로 해마다 물가가 내려가, 관측된 기간에는 물가의 지속적인 하락 흐름을 보여줘요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0202-C03",
+      "S0202-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0209",
+      "bok2026-0504",
+      "bok2026-0211"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R02-BOSS-006",
+    "authoringVersion": 1,
+    "topicNo": 2,
+    "stageKey": "2-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0202",
+    "assessmentConceptRef": "C0703",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "한 지역의 물가지수가 어느 해에 125였어요. 다음 해에 전년보다 20% 올랐고, 그다음 해에는 전년보다 20% 내렸어요. 같은 기준으로 잰 최종 지수는 시작 지수와 비교해 어떻게 됐나요?",
+    "choices": [
+      {
+        "text": "125로 같아요.",
+        "isCorrect": false,
+        "feedbackText": "두 변화율을 계산하는 기준이 달라요. 첫 상승은 125를 기준으로, 다음 하락은 상승한 뒤의 지수를 기준으로 계산해요."
+      },
+      {
+        "text": "130이 되어 4% 높아요.",
+        "isCorrect": false,
+        "feedbackText": "지수가 높아진 뒤 20%를 내리면 처음 20%를 올릴 때보다 더 큰 폭으로 내려가요. 처음보다 높아지지 않아요."
+      },
+      {
+        "text": "100이 되어 20% 낮아요.",
+        "isCorrect": false,
+        "feedbackText": "100은 시작 지수 125를 바로 20% 내렸을 때예요. 두 번째 변화율의 기준은 바로 전해의 지수 150이에요."
+      },
+      {
+        "text": "120이 되어 4% 낮아요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "125에서 20% 오르면 150이에요. 이어서 150에서 20% 내리면 120이에요. 처음의 125에 비해 5포인트 낮아서 시작 지수 대비 5÷125×100=4% 내렸어요.",
+    "difficulty": "HARD",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0202-C01",
+      "S0202-C02"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0347",
+      "bok2026-0209"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R02-BOSS-007",
+    "authoringVersion": 1,
+    "topicNo": 2,
+    "stageKey": "2-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0203",
+    "assessmentConceptRef": "C0705",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "도현이가 낱장으로 파는 가상 공연표에 쓸 수 있는 돈이 10,000원에서 9,000원으로 줄었어요. 같은 기간 공연표 한 장은 2,500원에서 1,500원으로 내렸어요. 할인이나 수수료가 따로 없을 때, 도현이가 공연표를 살 수 있는 능력은 어떻게 변했나요?",
+    "choices": [
+      {
+        "text": "쓸 수 있는 돈이 줄어 공연표를 살 수 있는 능력도 줄었어요.",
+        "isCorrect": false,
+        "feedbackText": "공연표 가격도 함께 내렸어요. 각 시점의 돈을 그 시점의 한 장 가격으로 나누어 봐요."
+      },
+      {
+        "text": "살 수 있는 표가 4장에서 6장으로 늘었어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "돈과 가격이 모두 내려서 살 수 있는 표 수는 그대로예요.",
+        "isCorrect": false,
+        "feedbackText": "돈과 가격이 같은 방향으로 변해도 변한 비율은 다를 수 있어요. 얼마나 많이 살 수 있는지 직접 비교해요."
+      },
+      {
+        "text": "가격 하락 폭과 돈 감소 폭이 같아 살 수 있는 표가 1장 늘었어요.",
+        "isCorrect": false,
+        "feedbackText": "두 변화의 원 단위 차이는 같지만 출발 금액이 서로 달라요. 바뀐 뒤의 금액과 표 가격을 나누면 6장이 나와요."
+      }
+    ],
+    "explanation": "처음에는 10,000÷2,500=4장, 다음에는 9,000÷1,500=6장이에요. 가진 돈의 액수는 줄었지만 이 공연표에 대한 구매력은 높아졌어요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0203-C02",
+      "S0203-C03",
+      "S0203-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0405",
+      "kdi_dic_2907"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R02-BOSS-008",
+    "authoringVersion": 1,
+    "topicNo": 2,
+    "stageKey": "2-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0203",
+    "assessmentConceptRef": "C0705",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "동아리는 매번 쿠폰을 낱장으로 사요. 전에는 14,400원의 예산으로 한 장에 2,400원인 쿠폰을 샀어요. 지금 한 장 가격이 3,000원이 됐어요. 다른 조건이 같을 때, 살 수 있는 쿠폰의 최대 장수를 이전보다 늘리는 데 필요한 최소 예산은 얼마인가요?",
+    "choices": [
+      {
+        "text": "18,000원",
+        "isCorrect": false,
+        "feedbackText": "18,000원으로는 6장을 사요. 예전에도 6장을 살 수 있었으므로 장수가 늘지 않아요."
+      },
+      {
+        "text": "19,000원",
+        "isCorrect": false,
+        "feedbackText": "19,000원으로 6장을 사고 남는 1,000원으로는 쿠폰 한 장을 더 살 수 없어요."
+      },
+      {
+        "text": "21,000원",
+        "isCorrect": true
+      },
+      {
+        "text": "24,000원",
+        "isCorrect": false,
+        "feedbackText": "24,000원으로 8장을 살 수 있어요. 장수를 늘리는 데 필요한 최소 금액이라면 7장 값부터 확인해요."
+      }
+    ],
+    "explanation": "예전에는 14,400÷2,400=6장을 살 수 있었어요. 이전보다 늘리려면 적어도 7장을 사야 하므로 최소 예산은 3,000×7=21,000원이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0203-C02",
+      "S0203-C03",
+      "S0203-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0405",
+      "kdi_dic_2907"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R02-BOSS-009",
+    "authoringVersion": 1,
+    "topicNo": 2,
+    "stageKey": "2-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0204",
+    "assessmentConceptRef": "C0706",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "두 가상 지역에서 여러 업종의 가격이 몇 달째 오르고 있어요. 가 지역은 공급량이 대부분 그대로였지만 주문이 꾸준히 늘었고, 동시에 원자재비가 올라 판매가격에 그대로 반영됐어요. 나 지역은 공급량과 생산비가 안정적이었으나 주문이 꾸준히 늘었어요. 주어진 단서로 어느 경로를 뒷받침할 수 있나요?",
+    "choices": [
+      {
+        "text": "가 지역은 두 경로 모두, 나 지역은 수요 확대를 뒷받침해요.",
+        "isCorrect": true
+      },
+      {
+        "text": "가 지역과 나 지역 모두 생산비 상승만 뒷받침해요.",
+        "isCorrect": false,
+        "feedbackText": "두 지역 모두 공급이 크게 늘지 않은 가운데 주문이 늘었어요. 생산비 상승을 뒷받침하는 단서는 가 지역에 있어요."
+      },
+      {
+        "text": "가 지역과 나 지역 모두 수요 확대만 뒷받침해요.",
+        "isCorrect": false,
+        "feedbackText": "주문 증가는 두 곳에서 수요 확대를 뒷받침해요. 가 지역에서는 원자재비 상승도 가격에 반영됐으므로 두 경로를 함께 고려해요."
+      },
+      {
+        "text": "가 지역은 생산비 상승만, 나 지역은 두 경로 모두를 뒷받침해요.",
+        "isCorrect": false,
+        "feedbackText": "가에서는 공급이 거의 그대로인 가운데 주문도 늘었어요. 나에서는 생산비가 안정적이므로, 생산비 상승을 뒷받침하는 단서는 제시되지 않았어요."
+      }
+    ],
+    "explanation": "가 지역에서는 공급이 거의 그대로인데 주문이 늘었고 원자재비 상승도 판매가격에 반영됐어요. 한곳에서 두 경로가 함께 작용할 수 있어요. 나 지역에서는 공급과 생산비가 안정적인 가운데 주문이 늘어 수요 확대 경로를 뒷받침해요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0204-C02",
+      "S0204-C03",
+      "S0204-C04",
+      "S0204-C05"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_1309",
+      "bok2026-0353",
+      "bok2026-0298"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R02-BOSS-010",
+    "authoringVersion": 1,
+    "topicNo": 2,
+    "stageKey": "2-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0204",
+    "assessmentConceptRef": "C0706",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "어느 가상 도시에서 여러 업종의 판매가격이 몇 달째 오르고 있어요. 한 사람은 “임금이 올랐으니 생산비 상승 때문이야”라고 말해요. 같은 기간 작업 효율이 높아져 제품 하나를 만드는 데 든 총비용은 그대로였고, 같은 생산량에 주문은 꾸준히 늘었어요. 이 단서가 더 직접적으로 지지하는 설명은 무엇인가요?",
+    "choices": [
+      {
+        "text": "임금이 오르면 제품 하나에 드는 총비용도 반드시 늘어나요.",
+        "isCorrect": false,
+        "feedbackText": "효율이 높아지면 한 제품을 만드는 데 필요한 시간이 줄 수 있어요. 이 사례에서는 임금이 올라도 단위당 총비용은 그대로였어요."
+      },
+      {
+        "text": "판매가격이 올랐으므로 원재료비도 함께 올랐다고 볼 수 있어요.",
+        "isCorrect": false,
+        "feedbackText": "가격이 오르는 현상은 수요 확대에서도 나타날 수 있어요. 가격 변화만으로 특정 비용이 올랐다고 판단할 수 없어요."
+      },
+      {
+        "text": "제품 하나를 만드는 비용이 그대로라면 물가가 지속적으로 오를 수 없어요.",
+        "isCorrect": false,
+        "feedbackText": "생산비가 그대로여도 공급에 비해 사려는 수요가 크게 늘면 가격이 오를 수 있어요."
+      },
+      {
+        "text": "생산량이 늘지 않은 상황에서 주문이 증가한 수요 확대 경로를 지지해요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "생산량과 제품 하나를 만드는 비용이 그대로인데 주문이 늘었어요. 주어진 단서는 기업이 비용 증가를 가격에 반영했다는 설명보다 사려는 수요가 커져 가격이 올랐다는 설명을 더 직접적으로 뒷받침해요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0204-C02",
+      "S0204-C03",
+      "S0204-C04",
+      "S0204-C05"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_1309",
+      "bok2026-0353",
+      "bok2026-0298"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  }
+]

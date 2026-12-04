@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "stage-plan-1",
+  "stageCode": "1-2",
+  "title": "선택의 진짜 비용",
+  "stageType": "NORMAL",
+  "slots": [
+    {
+      "slotId": "1-2-Q01",
+      "conceptCode": "EXP_ECO_OPPORTUNITY",
+      "supportingConceptCodes": [],
+      "objective": "선택으로 포기한 대안 중 최선의 가치를 기회비용으로 구분한다.",
+      "questionCategory": "CONCEPT",
+      "difficulty": "EASY",
+      "correctChoiceNo": 4,
+      "guidance": "포기한 모든 대안의 합이 아니라 최선의 대안이라는 점을 묻는다."
+    },
+    {
+      "slotId": "1-2-Q02",
+      "conceptCode": "EXP_ECO_OPPORTUNITY",
+      "supportingConceptCodes": [],
+      "objective": "생활 사례에서 시간과 비금전적 이익을 포함한 기회비용을 판단한다.",
+      "questionCategory": "SCENARIO",
+      "difficulty": "EASY",
+      "correctChoiceNo": 1,
+      "guidance": "선호 순서와 상호 배타적인 대안이 명확한 생활 사례에서 비금전적 기회비용을 묻는다."
+    },
+    {
+      "slotId": "1-2-Q03",
+      "conceptCode": "EXP_ECO_SUNK",
+      "supportingConceptCodes": [],
+      "objective": "회수할 수 없는 과거 지출과 앞으로 달라지는 비용을 구분한다.",
+      "questionCategory": "COMPARISON",
+      "difficulty": "EASY",
+      "correctChoiceNo": 2,
+      "guidance": "환불 불가능한 과거 지출과 환불 가능한 금액·앞으로 추가되는 비용을 비교한다."
+    }
+  ]
+}

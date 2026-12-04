@@ -1,0 +1,460 @@
+[
+  {
+    "authoringQuestionId": "R04-BOSS-001",
+    "authoringVersion": 1,
+    "topicNo": 4,
+    "stageKey": "4-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0401",
+    "assessmentConceptRef": "C1301",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 예금은 3년 동안 해마다 처음 맡긴 돈에 같은 금리를 적용해 이자를 계산해요. 해마다 생긴 이자는 별도로 기록해 두었다가 3년 뒤 원금과 함께 지급해요. 이 약정을 어떻게 설명할 수 있나요?",
+    "choices": [
+      {
+        "text": "복리예요. 이자와 원금을 같은 날에 받기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "원금과 이자를 함께 받는 날은 지급 시점이에요. 단리와 복리는 이자가 계산되는 기준 금액으로 구분해요."
+      },
+      {
+        "text": "단리예요. 매년 처음 맡긴 돈에 이자가 붙기 때문이에요.",
+        "isCorrect": true
+      },
+      {
+        "text": "복리예요. 이자를 1년 넘게 예금에 그대로 두기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "이자를 오래 보관해도 계산 원금에 합쳐야 그 이자에 다시 이자가 붙어요. 이 예금은 이자를 별도로 기록해요."
+      },
+      {
+        "text": "마지막에 받는 총액을 알아야 단리인지 판단할 수 있어요.",
+        "isCorrect": false,
+        "feedbackText": "약정에 해마다 처음 원금에만 이율을 적용한다고 나와요. 계산 기준을 알면 이자 방식을 판단할 수 있어요."
+      }
+    ],
+    "explanation": "해마다 처음 맡긴 원금에 이율을 적용하는 방식은 단리예요. 지급할 이자를 따로 기록하면 그 이자가 다음 해 이자 계산에 들어가지 않아요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0401-C02",
+      "S0401-C05"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_847"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R04-BOSS-002",
+    "authoringVersion": 1,
+    "topicNo": 4,
+    "stageKey": "4-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0401",
+    "assessmentConceptRef": "C1302",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 예금에서 3년 동안 연 금리 6%가 그대로였어요. 이자는 매년 말 잔액에 더해지고, 추가 납입과 인출은 없어요. 이때 셋째 해에 새로 붙는 이자가 둘째 해보다 많은 이유는 무엇인가요?",
+    "choices": [
+      {
+        "text": "같은 금리라도 시간이 지나면 6% 자체가 커지기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "연 금리 6%는 3년 동안 같아요. 6%를 곱하는 금액이 해마다 커지는지 살펴봐요."
+      },
+      {
+        "text": "셋째 해에 첫해와 둘째 해 이자를 다시 한꺼번에 받기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "첫해와 둘째 해의 이자는 해당 연도 말에 이미 더해졌어요. 셋째 해 이자는 그 잔액에 6%를 적용해 새로 생기는 금액이에요."
+      },
+      {
+        "text": "셋째 해에 이자를 계산하는 기간이 1년보다 길기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "둘째 해와 셋째 해는 각각 한 해 분량의 이자를 계산해요. 두 해의 시작 잔액을 비교해요."
+      },
+      {
+        "text": "둘째 해 이자가 잔액에 합쳐져 셋째 해에 이자가 붙을 금액이 커졌기 때문이에요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "둘째 해 말에 잔액에 이자가 더해져요. 셋째 해 시작 잔액이 둘째 해 시작 잔액보다 크므로 같은 6%를 곱해도 셋째 해 이자가 더 많아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0401-C03",
+      "S0401-C04",
+      "S0401-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0179",
+      "kdi_dic_1220"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R04-BOSS-003",
+    "authoringVersion": 1,
+    "topicNo": 4,
+    "stageKey": "4-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0401",
+    "assessmentConceptRef": "C1301",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "두 가상 예금에 각각 100만 원을 한 번 넣어요. A는 연 10% 단리, B는 연 9.8%에 매년 말 합산하는 복리예요. 중간 납입이나 인출, 세금과 수수료는 없어요. 1년 뒤와 2년 뒤에 원금과 그때까지 생긴 이자를 더한 금액이 더 큰 쪽은 각각 어디인가요?",
+    "choices": [
+      {
+        "text": "1년 뒤 A, 2년 뒤 B",
+        "isCorrect": true
+      },
+      {
+        "text": "1년 뒤 A, 2년 뒤 A",
+        "isCorrect": false,
+        "feedbackText": "A는 2년 동안 해마다 원금의 10%씩 더해져 120만 원이에요. B는 둘째 해에도 첫해 이자가 합쳐진 잔액에 9.8%가 붙어요."
+      },
+      {
+        "text": "1년 뒤 B, 2년 뒤 A",
+        "isCorrect": false,
+        "feedbackText": "첫해에는 두 예금 모두 처음 원금에 금리를 적용해 A가 앞서요. 둘째 해에 B의 이자 계산 기준이 커져 순서가 바뀌어요."
+      },
+      {
+        "text": "1년 뒤 B, 2년 뒤 B",
+        "isCorrect": false,
+        "feedbackText": "B의 복리 효과는 첫해 말에 더해진 이자에 다시 이자가 붙을 때 나타나요. 첫해 말에는 10%를 적용한 A가 더 커요."
+      }
+    ],
+    "explanation": "1년 뒤에는 A가 110만 원, B가 109만 8천 원이에요. 2년 뒤 A는 100만 원에 10만 원씩 두 번 더해 120만 원이에요. B는 100만 원 × 1.098 × 1.098 = 1,205,604원이라 2년 뒤에는 B가 더 커요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0401-C02",
+      "S0401-C05"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_847"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R04-BOSS-004",
+    "authoringVersion": 1,
+    "topicNo": 4,
+    "stageKey": "4-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0402",
+    "assessmentConceptRef": "C1306",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "이자를 원금에 합치는 주기가 다른 두 가상 예금이 있어요. 한 예금의 안내에는 표시 연이율만, 다른 예금의 안내에는 연 실효이율만 보여요. 세금과 수수료 없이 1년 동안 실제 잔액이 얼마나 빠르게 느는지 비교하려면 어떤 수치를 한 쌍으로 놓아야 하나요?",
+    "choices": [
+      {
+        "text": "두 예금의 표시 연이율",
+        "isCorrect": false,
+        "feedbackText": "표시 연이율을 함께 놓아도 이자를 합치는 주기가 다르면 실제 1년 증가율이 다를 수 있어요."
+      },
+      {
+        "text": "각 예금에서 이자를 한 번 더할 때 적용하는 금리",
+        "isCorrect": false,
+        "feedbackText": "한 번이 나타내는 기간이 서로 달라요. 비교할 때는 두 증가율이 모두 1년을 나타내게 맞춰요."
+      },
+      {
+        "text": "두 예금의 연 실효이율",
+        "isCorrect": true
+      },
+      {
+        "text": "두 예금이 1년 동안 이자를 합치는 횟수",
+        "isCorrect": false,
+        "feedbackText": "횟수로는 각 기간에 얼마의 이율이 적용되는지 알 수 없어요. 두 효과를 함께 반영한 1년 증가율을 비교해요."
+      }
+    ],
+    "explanation": "연 실효이율은 각 복리 주기에 이자를 합친 결과까지 반영한 실제 1년 증가율이에요. 두 예금 모두 연 실효이율로 맞추면 같은 기간과 기준으로 비교할 수 있어요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0402-C02",
+      "S0402-C03",
+      "S0402-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+      "bok2026-0179"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R04-BOSS-005",
+    "authoringVersion": 1,
+    "topicNo": 4,
+    "stageKey": "4-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0402",
+    "assessmentConceptRef": "C1306",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 예금에 60만 원을 넣어 두려고 해요. 표시 연이율은 12%이며, 약정대로 1년의 복리 횟수로 나눈 금리를 3개월마다 적용해 그때의 이자를 잔액에 더해요. 세금과 수수료가 없고 다른 입출금도 없을 때, 9개월 뒤 금액을 구하는 식은 무엇인가요?",
+    "choices": [
+      {
+        "text": "600,000원 × 1.04 × 1.04 × 1.04",
+        "isCorrect": false,
+        "feedbackText": "9개월에는 3개월 구간이 세 번 있어요. 연이율을 나눌 때는 예금 기간의 횟수 대신 1년 동안의 횟수 네 번을 써요."
+      },
+      {
+        "text": "600,000원 × 1.03 × 1.03 × 1.03",
+        "isCorrect": true
+      },
+      {
+        "text": "600,000원 × 1.03 × 1.03 × 1.03 × 1.03",
+        "isCorrect": false,
+        "feedbackText": "3개월 금리 3%는 맞아요. 네 번을 적용하면 12개월 뒤 금액이므로, 9개월 동안의 횟수로 바꿔요."
+      },
+      {
+        "text": "600,000원 × (1 + 0.03 × 3)",
+        "isCorrect": false,
+        "feedbackText": "매번 처음 원금에만 이자를 붙이는 식이에요. 복리에서는 구간마다 그때까지 늘어난 잔액에 1.03을 곱해요."
+      }
+    ],
+    "explanation": "1년에 3개월 구간이 네 번이라 1회 금리는 12% ÷ 4 = 3%예요. 9개월에는 이자를 세 번 더하므로, 60만 원에 1.03을 세 번 곱해요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0402-C02",
+      "S0402-C03",
+      "S0402-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+      "bok2026-0179"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R04-BOSS-006",
+    "authoringVersion": 1,
+    "topicNo": 4,
+    "stageKey": "4-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0402",
+    "assessmentConceptRef": "C1306",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 예금 A와 B는 표시 연이율이 모두 12%예요. 약정상 A는 3개월마다 3%, B는 6개월마다 6%를 잔액에 적용하고 이자를 원금에 더해요. 같은 원금을 1년 두고 다른 입출금과 비용이 없다면, 1년 뒤 금액을 바르게 비교한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "B가 커요. 한 번 적용하는 금리가 더 높기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "B의 한 번은 6개월이고 A의 한 번은 3개월이에요. 반년을 기준으로 A의 두 번과 B의 한 번을 비교해요."
+      },
+      {
+        "text": "금액이 같아요. 두 예금의 표시 연이율이 같기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "같은 표시 연이율도 이자를 잔액에 합하는 주기가 다르면 실제 잔액 증가율이 달라질 수 있어요."
+      },
+      {
+        "text": "B가 커요. 반년을 비교하면 A는 B보다 이자가 늦게 붙기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "A는 3개월 말에 이자가 한 번 먼저 붙어요. 그 이자를 합친 잔액에 다음 3개월의 이자가 붙어요."
+      },
+      {
+        "text": "A가 커요. 반년마다 A는 1.03 × 1.03배, B는 1.06배가 되기 때문이에요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "A는 6개월마다 1.03 × 1.03 = 1.0609배, B는 1.06배가 돼요. A의 반년 증가 배율이 더 크고 두 예금은 그 과정을 반년 더 반복하므로 1년 뒤에도 A가 더 커요.",
+    "difficulty": "HARD",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0402-C02",
+      "S0402-C03",
+      "S0402-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+      "bok2026-0179"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R04-BOSS-007",
+    "authoringVersion": 1,
+    "topicNo": 4,
+    "stageKey": "4-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0403",
+    "assessmentConceptRef": "C1303",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "같은 날에 찾을 가상 예금 두 개가 있어요. A에 2년 전에 20만 원을 넣었고 연 10%를 매년 복리로 적용해요. B에는 1년 전에 20만 원을 넣었고 1년 금리는 21%예요. 추가 입출금과 세금, 수수료가 없을 때 찾는 날의 두 금액을 비교하면 어떤가요?",
+    "choices": [
+      {
+        "text": "A와 B 모두 242,000원이에요.",
+        "isCorrect": true
+      },
+      {
+        "text": "B가 2,000원 더 많아요.",
+        "isCorrect": false,
+        "feedbackText": "A에 매년 10%를 처음 원금에만 적용하면 240,000원이에요. 둘째 해에는 첫해 말에 합쳐진 220,000원에 10%가 붙어요."
+      },
+      {
+        "text": "A가 22,000원 더 많아요.",
+        "isCorrect": false,
+        "feedbackText": "B에 A와 같은 10%를 적용하면 B를 220,000원으로 잘못 계산해요. B에 정해진 21%를 한 번 적용해야 해요."
+      },
+      {
+        "text": "B가 22,000원 더 많아요.",
+        "isCorrect": false,
+        "feedbackText": "A에서 10%를 한 번만 적용하면 220,000원이에요. A는 두 번째 해의 이자도 찾는 날의 잔액에 더해요."
+      }
+    ],
+    "explanation": "A는 20만 원에 1.10을 두 번 곱해 242,000원이에요. B는 같은 원금에 1.21을 한 번 곱해 242,000원이에요. 오늘 찾는 두 금액이 같아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0403-C02",
+      "S0403-C03",
+      "S0403-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0179",
+      "kdi_dic_1220"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R04-BOSS-008",
+    "authoringVersion": 1,
+    "topicNo": 4,
+    "stageKey": "4-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0403",
+    "assessmentConceptRef": "C1303",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "오늘 가상 예금에 20만 원을 한 번 맡겨 25만 원이 모이면 찾으려고 해요. 연 금리는 10%이고 매년 정확히 한 해가 끝날 때 이자가 잔액에 더해져요. 추가 입출금, 세금, 수수료가 없어요. 잔액이 처음으로 25만 원 이상이 되는 때는 언제인가요?",
+    "choices": [
+      {
+        "text": "첫해 말",
+        "isCorrect": false,
+        "feedbackText": "첫해 말에는 20만 원 × 1.10 = 22만 원이에요. 목표보다 3만 원 적어요."
+      },
+      {
+        "text": "둘째 해 말",
+        "isCorrect": false,
+        "feedbackText": "둘째 해 말의 잔액은 22만 원 × 1.10 = 242,000원이에요. 목표액을 채우려면 이자가 더 붙어야 해요."
+      },
+      {
+        "text": "셋째 해 말",
+        "isCorrect": true
+      },
+      {
+        "text": "넷째 해 말",
+        "isCorrect": false,
+        "feedbackText": "넷째 해에도 목표를 넘지만 셋째 해 말에 이미 266,200원이 돼요. 처음 목표를 넘은 시점을 골라요."
+      }
+    ],
+    "explanation": "첫해 말에는 22만 원, 둘째 해 말에는 242,000원, 셋째 해 말에는 266,200원이에요. 25만 원을 처음 넘기는 때는 셋째 해 말이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0403-C02",
+      "S0403-C03",
+      "S0403-C04"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0179",
+      "kdi_dic_1220"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R04-BOSS-009",
+    "authoringVersion": 1,
+    "topicNo": 4,
+    "stageKey": "4-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0404",
+    "assessmentConceptRef": "C1304",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "동아리가 가상 지원금 두 가지 중 하나를 골라요. A는 1년 뒤 11만 원, B는 2년 뒤 119,790원을 한 번 받아요. 연 할인율은 두 경우 모두 10%이며, 미래 금액을 1년 당길 때마다 1.10으로 나눠요. 비용이 없다면 오늘 가치가 더 큰 것은 어느 지원금인가요?",
+    "choices": [
+      {
+        "text": "B예요. 받는 금액이 더 크기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "B가 받는 금액은 더 크지만 지급이 1년 더 늦어요. 두 금액을 각 지급 시점에서 오늘로 옮겨 비교해요."
+      },
+      {
+        "text": "A예요. 오늘 가치가 A는 10만 원, B는 9만 9천 원이에요.",
+        "isCorrect": true
+      },
+      {
+        "text": "B예요. 오늘 가치가 A는 10만 원, B는 108,900원이에요.",
+        "isCorrect": false,
+        "feedbackText": "B를 1.10으로 한 번만 나눈 108,900원은 1년 뒤 가치예요. 오늘 가치로 바꾸려면 한 번 더 나눠요."
+      },
+      {
+        "text": "두 가치가 같아요. 연 할인율을 똑같이 적용하기 때문이에요.",
+        "isCorrect": false,
+        "feedbackText": "같은 할인율이라도 A는 1년, B는 2년을 거슬러 올라와요. 나누는 횟수와 처음 금액 모두 비교에 영향을 줘요."
+      }
+    ],
+    "explanation": "A의 현재가치는 110,000원 ÷ 1.10 = 100,000원이에요. B는 119,790원 ÷ 1.10 ÷ 1.10 = 99,000원이에요. 오늘 기준으로 A의 가치가 1,000원 더 커요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0404-C02",
+      "S0404-C03",
+      "S0404-C04",
+      "S0404-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+      "bok2026-0179"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R04-BOSS-010",
+    "authoringVersion": 1,
+    "topicNo": 4,
+    "stageKey": "4-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0404",
+    "assessmentConceptRef": "C1304",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상 지급안 A는 오늘 80만 원, B는 1년 뒤 84만 원을 받아요. 비용은 없고, B의 현재가치는 84만 원을 ‘1 + 연 할인율’로 나눠 구해요. 연 할인율을 0% 이상으로 가정하면, 어느 조건에서 A의 현재가치가 B보다 큰가요?",
+    "choices": [
+      {
+        "text": "연 할인율이 5% 미만일 때",
+        "isCorrect": false,
+        "feedbackText": "5%보다 낮으면 B의 금액을 1.05보다 작은 수로 나눠요. 그러면 B의 현재가치가 80만 원보다 커져요."
+      },
+      {
+        "text": "연 할인율이 정확히 5%일 때",
+        "isCorrect": false,
+        "feedbackText": "연 5%라면 84만 원 ÷ 1.05 = 80만 원이에요. 이때는 두 지급안의 현재가치가 같아요."
+      },
+      {
+        "text": "연 할인율이 5% 이상일 때",
+        "isCorrect": false,
+        "feedbackText": "5%를 넘으면 A의 현재가치가 더 커요. 이 범위에는 두 금액이 같은 경계값 5%도 들어 있어요."
+      },
+      {
+        "text": "연 할인율이 5%를 넘을 때",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "84만 원을 1.05로 나누면 80만 원이므로 할인율 5%에서 두 가치는 같아요. 할인율이 5%를 넘으면 분모가 1.05보다 커져 B의 현재가치가 80만 원보다 작아져요.",
+    "difficulty": "HARD",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0404-C02",
+      "S0404-C03",
+      "S0404-C04",
+      "S0404-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+      "bok2026-0179"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  }
+]

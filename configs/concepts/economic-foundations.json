@@ -1,0 +1,217 @@
+{
+  "scope": "EXPERIMENT_ONLY",
+  "concepts": [
+    {
+      "code": "EXP_ECO_MODEL",
+      "version": 1,
+      "name": "경제학과 모형",
+      "sourceIds": [
+        "EXP_SRC_OPENSTAX_MODELS"
+      ],
+      "objectives": [
+        "경제 모형이 가정 아래 현실의 핵심 관계를 단순화한다는 점을 설명한다."
+      ],
+      "misconceptions": [
+        {
+          "code": "EXP_MODEL_ALL_DETAILS",
+          "description": "모형이 현실의 모든 세부사항을 빠짐없이 그대로 복제해야 한다고 생각한다."
+        },
+        {
+          "code": "EXP_MODEL_NO_ASSUMPTIONS",
+          "description": "경제 모형에는 가정이나 적용 조건이 필요 없다고 생각한다."
+        },
+        {
+          "code": "EXP_MODEL_GUARANTEE",
+          "description": "모형의 결론이 조건과 무관하게 모든 현실 상황에서 반드시 성립한다고 생각한다."
+        },
+        {
+          "code": "EXP_MODEL_ANSWER_FIRST",
+          "description": "이미 정한 답을 꾸미는 것이 경제 모형의 주된 목적이라고 생각한다."
+        }
+      ]
+    },
+    {
+      "code": "EXP_ECO_SCARCITY",
+      "version": 1,
+      "name": "희소성",
+      "sourceIds": [
+        "bok2026-0161"
+      ],
+      "objectives": [
+        "희소성이 원하는 모든 용도를 동시에 충족하기에는 자원이 제한된 상태임을 구분한다.",
+        "시간과 자원이 제한된 생활 사례에서 선택이 필요한 이유를 판단한다."
+      ],
+      "misconceptions": [
+        {
+          "code": "EXP_SCARCITY_RARE_ONLY",
+          "description": "희소성을 욕구와 자원의 관계가 아니라 단순히 보기 드문 성질로만 이해한다."
+        },
+        {
+          "code": "EXP_SCARCITY_MONEY_ONLY",
+          "description": "돈이 직접 지출되는 선택에만 자원 제약이 있다고 생각한다."
+        },
+        {
+          "code": "EXP_SCARCITY_ALL_WANTS",
+          "description": "제한된 자원으로 원하는 모든 용도를 동시에 충족할 수 있다고 생각한다."
+        },
+        {
+          "code": "EXP_SCARCITY_NO_TRADEOFF",
+          "description": "자원 제약이 있어도 대안을 포기할 필요가 없다고 생각한다."
+        }
+      ]
+    },
+    {
+      "code": "EXP_ECO_OPPORTUNITY",
+      "version": 1,
+      "name": "기회비용",
+      "sourceIds": [
+        "bok2026-0161",
+        "kdi_dic_733"
+      ],
+      "objectives": [
+        "선택으로 포기한 대안 중 최선의 가치를 기회비용으로 구분한다.",
+        "생활 사례에서 시간과 비금전적 이익을 포함한 기회비용을 판단한다."
+      ],
+      "misconceptions": [
+        {
+          "code": "EXP_OPPORTUNITY_SUM_ALL",
+          "description": "포기한 모든 대안의 가치를 더한 값을 기회비용이라고 생각한다."
+        },
+        {
+          "code": "EXP_OPPORTUNITY_CASH_ONLY",
+          "description": "실제 지출한 현금만 기회비용에 포함된다고 생각한다."
+        },
+        {
+          "code": "EXP_OPPORTUNITY_CHOSEN_BENEFIT",
+          "description": "선택한 대안에서 얻은 편익을 포기한 대안의 가치와 혼동한다."
+        },
+        {
+          "code": "EXP_OPPORTUNITY_IGNORE_TIME",
+          "description": "시간을 사용하면서 포기한 이익은 기회비용이 아니라고 생각한다."
+        }
+      ]
+    },
+    {
+      "code": "EXP_ECO_SUNK",
+      "version": 1,
+      "name": "매몰비용",
+      "sourceIds": [
+        "bok2026-0228",
+        "kdi_dic_1018"
+      ],
+      "objectives": [
+        "회수할 수 없는 과거 지출과 앞으로 달라지는 비용을 구분한다.",
+        "회수할 수 없는 과거 비용보다 앞으로의 편익과 비용으로 선택을 판단한다."
+      ],
+      "misconceptions": [
+        {
+          "code": "EXP_SUNK_PAST_JUSTIFIES",
+          "description": "이미 지출한 돈이 아깝다는 이유만으로 불리한 선택을 계속해야 한다고 생각한다."
+        },
+        {
+          "code": "EXP_SUNK_RECOVERABLE",
+          "description": "환불하거나 회수할 수 있는 금액도 매몰비용으로 분류한다."
+        },
+        {
+          "code": "EXP_SUNK_IGNORE_FUTURE",
+          "description": "매몰비용을 제외한다는 말을 앞으로 추가로 발생할 비용도 무시하라는 뜻으로 이해한다."
+        },
+        {
+          "code": "EXP_SUNK_TOTAL_SPENT",
+          "description": "과거에 지출한 금액의 크기만으로 앞으로의 최선 대안을 결정한다."
+        }
+      ]
+    },
+    {
+      "code": "EXP_ECO_RATIONAL",
+      "version": 1,
+      "name": "합리적 선택",
+      "sourceIds": [
+        "kdi_dic_3033"
+      ],
+      "objectives": [
+        "주어진 목적과 제약에서 편익과 비용을 함께 비교하는 합리적 선택을 구분한다."
+      ],
+      "misconceptions": [
+        {
+          "code": "EXP_RATIONAL_COST_ONLY",
+          "description": "편익을 고려하지 않고 비용이 가장 적은 선택이 항상 합리적이라고 생각한다."
+        },
+        {
+          "code": "EXP_RATIONAL_BENEFIT_ONLY",
+          "description": "비용이나 제약과 무관하게 편익이 가장 큰 선택이 항상 합리적이라고 생각한다."
+        },
+        {
+          "code": "EXP_RATIONAL_SAME_FOR_ALL",
+          "description": "개인의 목적이나 선호가 달라도 누구에게나 같은 대안만 합리적이라고 생각한다."
+        },
+        {
+          "code": "EXP_RATIONAL_IGNORE_CONSTRAINT",
+          "description": "실현 가능한 제약을 무시한 선택도 합리적 대안 비교에 그대로 포함한다."
+        }
+      ]
+    },
+    {
+      "code": "EXP_ECO_MARGINAL",
+      "version": 1,
+      "name": "한계적 사고",
+      "sourceIds": [
+        "EXP_SRC_OPENSTAX_MARGINAL",
+        "kdi_dic_2816",
+        "kdi_dic_2817"
+      ],
+      "objectives": [
+        "전체나 평균이 아니라 추가 선택에 따른 편익과 비용을 비교하는 한계적 사고를 구분한다.",
+        "추가 행동의 편익과 비용이 제시된 생활 사례에서 그 행동의 타당성을 판단한다."
+      ],
+      "misconceptions": [
+        {
+          "code": "EXP_MARGINAL_TOTAL_ONLY",
+          "description": "추가 선택의 효과가 아니라 기존 활동 전체의 편익이나 비용만으로 판단한다."
+        },
+        {
+          "code": "EXP_MARGINAL_AVERAGE_ONLY",
+          "description": "추가로 달라지는 비용과 편익을 평균값과 동일하다고 생각한다."
+        },
+        {
+          "code": "EXP_MARGINAL_PAST_AS_EXTRA",
+          "description": "회수할 수 없는 과거 비용을 추가 행동 때문에 새로 발생하는 비용처럼 포함한다."
+        },
+        {
+          "code": "EXP_MARGINAL_BENEFIT_ONLY",
+          "description": "추가 편익만 보고 그 행동에 따른 추가 비용을 고려하지 않는다."
+        }
+      ]
+    },
+    {
+      "code": "EXP_ECO_INCENTIVE",
+      "version": 1,
+      "name": "유인",
+      "sourceIds": [
+        "EXP_SRC_STLOUIS_INCENTIVES"
+      ],
+      "objectives": [
+        "보상이나 불이익이 행동의 편익과 비용을 바꾸는 유인을 구분한다.",
+        "조건이 명시된 사례에서 유인이 장려하거나 억제하려는 행동을 판단한다."
+      ],
+      "misconceptions": [
+        {
+          "code": "EXP_INCENTIVE_MONEY_ONLY",
+          "description": "현금으로 주는 보상만 유인이 될 수 있다고 생각한다."
+        },
+        {
+          "code": "EXP_INCENTIVE_REWARD_ONLY",
+          "description": "행동에 따른 불이익이나 비용 변화는 유인이 아니라고 생각한다."
+        },
+        {
+          "code": "EXP_INCENTIVE_CERTAIN_RESPONSE",
+          "description": "같은 유인이 모든 사람의 행동을 반드시 똑같이 바꾼다고 생각한다."
+        },
+        {
+          "code": "EXP_INCENTIVE_NO_BEHAVIOR",
+          "description": "유인을 행동의 조건 변화와 무관한 단순한 사후 결과로만 이해한다."
+        }
+      ]
+    }
+  ]
+}

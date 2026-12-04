@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "stage-plan-1",
+  "stageCode": "1-1",
+  "title": "선택은 왜 필요할까?",
+  "stageType": "NORMAL",
+  "slots": [
+    {
+      "slotId": "1-1-Q01",
+      "conceptCode": "EXP_ECO_MODEL",
+      "supportingConceptCodes": [],
+      "objective": "경제 모형이 가정 아래 현실의 핵심 관계를 단순화한다는 점을 설명한다.",
+      "questionCategory": "CONCEPT",
+      "difficulty": "EASY",
+      "correctChoiceNo": 1,
+      "guidance": "모형이 현실을 단순화하는 이유와 가정의 역할을 묻는다. 전문 그래프나 순환모형은 출제하지 않는다."
+    },
+    {
+      "slotId": "1-1-Q02",
+      "conceptCode": "EXP_ECO_SCARCITY",
+      "supportingConceptCodes": [],
+      "objective": "희소성이 원하는 모든 용도를 동시에 충족하기에는 자원이 제한된 상태임을 구분한다.",
+      "questionCategory": "CONCEPT",
+      "difficulty": "EASY",
+      "correctChoiceNo": 2,
+      "guidance": "희귀함과 희소성을 구분하는 정의 확인 문제를 만든다."
+    },
+    {
+      "slotId": "1-1-Q03",
+      "conceptCode": "EXP_ECO_SCARCITY",
+      "supportingConceptCodes": [],
+      "objective": "시간과 자원이 제한된 생활 사례에서 선택이 필요한 이유를 판단한다.",
+      "questionCategory": "SCENARIO",
+      "difficulty": "EASY",
+      "correctChoiceNo": 3,
+      "guidance": "여가와 공부처럼 동시에 충족할 수 없는 용도를 제시하고 선택이 필요한 이유를 묻는다."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leren-question-generator"
+version = "0.1.0"
+description = "Leren question generation and independent validation workflow"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "langgraph==1.2.24",
+  "pydantic>=2.11,<3",
+  "httpx>=0.28,<1",
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.34,<1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2", "pytest-asyncio==0.26.0", "ruff==0.17.6"]
+
+[project.scripts]
+leren-generate = "question_generation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["question_generation*", "schemas*"]
+
+[tool.setuptools.package-data]
+"question_generation.workflow" = ["prompt_texts/*.txt"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "stage-plan-1",
+  "stageCode": "1-4",
+  "title": "행동을 바꾸는 조건",
+  "stageType": "NORMAL",
+  "slots": [
+    {
+      "slotId": "1-4-Q01",
+      "conceptCode": "EXP_ECO_INCENTIVE",
+      "supportingConceptCodes": [],
+      "objective": "보상이나 불이익이 행동의 편익과 비용을 바꾸는 유인을 구분한다.",
+      "questionCategory": "CONCEPT",
+      "difficulty": "EASY",
+      "correctChoiceNo": 2,
+      "guidance": "유인이 행동의 편익·비용을 바꾸는 조건임을 확인한다."
+    },
+    {
+      "slotId": "1-4-Q02",
+      "conceptCode": "EXP_ECO_INCENTIVE",
+      "supportingConceptCodes": [],
+      "objective": "조건이 명시된 사례에서 유인이 장려하거나 억제하려는 행동을 판단한다.",
+      "questionCategory": "SCENARIO",
+      "difficulty": "EASY",
+      "correctChoiceNo": 3,
+      "guidance": "도서관 반납이나 자원봉사처럼 생활 속 보상·불이익이 장려하거나 억제하려는 행동을 묻는다."
+    },
+    {
+      "slotId": "1-4-Q03",
+      "conceptCode": "EXP_ECO_INCENTIVE",
+      "supportingConceptCodes": [],
+      "objective": "보상이나 불이익이 행동의 편익과 비용을 바꾸는 유인을 구분한다.",
+      "questionCategory": "COMPARISON",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 4,
+      "guidance": "현금 보상과 비금전적 보상 또는 벌칙을 비교한다. 모든 사람이 반드시 같은 반응을 보인다고 단정하지 않는다."
+    }
+  ]
+}

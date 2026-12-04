@@ -1,0 +1,550 @@
+[
+  {
+    "authoringQuestionId": "R09-S0901-001",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0901",
+    "assessmentConceptRef": "C1004",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행의 회계 담당자가 은행의 대차대조표에 적을 항목을 확인하고 있어요. 다음 중 가은행의 자산으로 분류할 권리는 무엇인가요?",
+    "choices": [
+      {
+        "text": "가은행이 고객에게 빌려주고 아직 돌려받지 않은 대출 원금",
+        "isCorrect": true
+      },
+      {
+        "text": "예금주가 요구하면 가은행이 돌려줘야 하는 예금",
+        "isCorrect": false,
+        "feedbackText": "가은행이 고객에게 지급할 의무이므로 가은행의 부채예요. 고객에게는 이 예금이 돈을 받을 권리지만 기준이 되는 장부가 달라요."
+      },
+      {
+        "text": "가은행이 중앙은행에서 빌려 만기에 갚아야 하는 돈",
+        "isCorrect": false,
+        "feedbackText": "가은행이 빌려 준 것이 아니라 빌린 돈이에요. 중앙은행에 갚을 의무이므로 가은행의 부채예요."
+      },
+      {
+        "text": "나은행이 중앙은행에 예치해 자기 결제에 쓰는 준비금",
+        "isCorrect": false,
+        "feedbackText": "이는 준비금을 보유한 나은행의 자산이에요. 대차대조표를 작성하는 가은행의 자산에는 가은행이 가진 권리와 자원만 적어요."
+      }
+    ],
+    "explanation": "은행 관점에서 고객에게 빌려준 돈은 앞으로 돌려받을 권리예요. 따라서 아직 돌려받지 않은 대출 원금은 가은행의 자산이에요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0901-C03"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0435",
+      "bok2026-0607",
+      "kdi_dic_887"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-S0901-002",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0901",
+    "assessmentConceptRef": "C1004",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "라은행에 예금주가 맡긴 돈 45만 원이 남아 있어요. 예금주가 지급을 요구하면 라은행이 이 금액을 돌려줘야 해요. 이 45만 원은 라은행의 대차대조표에서 무엇으로 분류하나요?",
+    "choices": [
+      {
+        "text": "라은행의 자산",
+        "isCorrect": false,
+        "feedbackText": "고객이 은행에서 돈을 돌려받을 권리는 고객의 자산이에요. 문제는 고객이 아니라 돈을 돌려줘야 할 라은행의 장부를 묻고 있어요."
+      },
+      {
+        "text": "라은행의 자본",
+        "isCorrect": false,
+        "feedbackText": "고객이 맡긴 예금은 요구에 따라 반환해야 하는 돈이에요. 은행에 남는 자본과 달라요."
+      },
+      {
+        "text": "라은행이 중앙은행에 가진 준비금 자산",
+        "isCorrect": false,
+        "feedbackText": "고객 예금은 고객이 라은행에 맡긴 돈이에요. 라은행이 중앙은행에 가진 결제계좌 자금은 이 고객 예금과 별도예요."
+      },
+      {
+        "text": "라은행의 부채",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "라은행은 예금주가 요구하면 45만 원을 돌려줘야 해요. 따라서 고객에게 지급할 의무인 이 예금은 은행 장부의 부채에 적어요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0901-C01",
+      "S0901-C03",
+      "S0901-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0607",
+      "kdi_dic_887"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-S0901-003",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-1",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0901",
+    "assessmentConceptRef": "C1004",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "별도 항목이 없는 마은행의 가상 장부예요. 앞으로 고객에게 받을 대출금이 90만 원, 은행이 보유한 준비금이 30만 원, 고객에게 돌려줄 예금이 100만 원이에요. 자본은 20만 원이에요. 대출금과 준비금을 은행 장부에 어떻게 적어야 하나요?",
+    "choices": [
+      {
+        "text": "대출금은 자산, 준비금은 부채에 적어요.",
+        "isCorrect": false,
+        "feedbackText": "준비금은 고객에게 따로 돌려줘야 할 돈을 가리키지 않아요. 마은행이 보유한 유동자산이므로 대출금과 함께 자산에 적어요."
+      },
+      {
+        "text": "대출금과 준비금 모두 자산에 적어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "대출금은 부채, 준비금은 자산에 적어요.",
+        "isCorrect": false,
+        "feedbackText": "대출금을 갚을 의무는 차입자의 부채예요. 이 장부의 주체인 마은행에게 대출금은 앞으로 돌려받을 자산이에요."
+      },
+      {
+        "text": "대출금과 준비금 모두 부채에 적어요.",
+        "isCorrect": false,
+        "feedbackText": "마은행이 앞으로 받을 대출금과 지금 보유한 준비금은 모두 은행의 자산이에요. 고객에게 갚을 예금이 은행 부채에 들어가요."
+      }
+    ],
+    "explanation": "대출금은 은행이 고객에게 받을 권리이고 준비금은 은행이 보유한 돈이에요. 둘을 합한 자산 120만 원은 고객 예금인 부채 100만 원과 자본 20만 원을 더한 금액과 같아요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0901-C03"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0435",
+      "bok2026-0607",
+      "kdi_dic_887"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-S0902-001",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0902",
+    "assessmentConceptRef": "C1006",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행이 민석에게 대출을 실행하고 대출금 전액을 민석의 같은 가은행 계좌에 넣었어요. 수수료와 다른 거래는 없어요. 방금 이 대출로 늘어난 가은행의 장부 항목 두 가지는 무엇인가요?",
+    "choices": [
+      {
+        "text": "대출자산과 은행 자본",
+        "isCorrect": false,
+        "feedbackText": "대출자산은 늘지만 은행은 같은 금액을 민석에게 지급할 의무도 얻어요. 다른 거래가 없는 이 시점에 늘어난 항목은 자본이 아니라 고객 예금부채예요."
+      },
+      {
+        "text": "중앙은행 준비금과 고객 예금부채",
+        "isCorrect": false,
+        "feedbackText": "민석의 예금은 늘어요. 은행이 대출금으로 갖게 된 것은 민석에게 돈을 받을 권리이며, 이 거래로 중앙은행 준비금이 늘어난 것은 아니에요."
+      },
+      {
+        "text": "대출자산과 고객 예금부채",
+        "isCorrect": true
+      },
+      {
+        "text": "중앙은행 준비금과 은행 자본",
+        "isCorrect": false,
+        "feedbackText": "대출금을 돌려받을 권리는 대출자산이고, 새로 기입한 민석의 잔액은 예금부채예요. 이 대출 실행만으로 준비금과 자본은 늘지 않아요."
+      }
+    ],
+    "explanation": "가은행은 민석에게 빌려준 돈을 회수할 권리를 자산에 적어요. 동시에 민석 계좌에 입금된 돈은 은행이 민석에게 지급할 의무이므로 예금부채에 적어요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0902-C02",
+      "S0902-C03"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-S0902-002",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0902",
+    "assessmentConceptRef": "C1006",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "다은행이 가영에게 10만 원을 대출하고 가영의 같은 다은행 계좌에 전액 입금했어요. 타행 송금, 수수료, 대손충당금, 그 밖의 거래는 없어요. 대출 실행 직후 다은행의 네 항목이 각각 얼마만큼 달라졌나요?",
+    "choices": [
+      {
+        "text": "대출자산 +10만 원, 고객 예금부채 +10만 원, 준비금 −10만 원, 자본 변화 없음",
+        "isCorrect": false,
+        "feedbackText": "대출자산과 예금부채는 각각 10만 원 늘어요. 그러나 여기에는 타행 결제가 없으므로 중앙은행 결제계좌에서 준비금이 빠져나가지 않아요."
+      },
+      {
+        "text": "대출자산 +10만 원, 고객 예금부채 +10만 원, 준비금 변화 없음, 자본 변화 없음",
+        "isCorrect": true
+      },
+      {
+        "text": "대출자산 +10만 원, 고객 예금부채 변화 없음, 준비금 변화 없음, 자본 +10만 원",
+        "isCorrect": false,
+        "feedbackText": "가영의 예금 잔액이 10만 원 늘었으므로 고객 예금부채도 10만 원 늘어요. 빌려준 돈 전액을 은행 자본에 더하지 않아요."
+      },
+      {
+        "text": "대출자산 변화 없음, 고객 예금부채 +10만 원, 준비금 +10만 원, 자본 변화 없음",
+        "isCorrect": false,
+        "feedbackText": "가영이 갚을 10만 원은 다은행의 대출자산이에요. 같은 은행 내 입금은 중앙은행에 둔 준비금을 늘리는 거래가 아니에요."
+      }
+    ],
+    "explanation": "같은 은행 안에서 10만 원을 대출하고 차입자 예금에 입금하면 대출자산과 예금부채가 모두 10만 원 늘어요. 다른 거래는 생략했으므로 준비금과 자본에는 변화가 없어요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0902-C02",
+      "S0902-C03"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT",
+      "bok2026-0607"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-S0902-003",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-2",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0902",
+    "assessmentConceptRef": "C1006",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "마은행에서 대출을 받아 같은 은행 계좌에 입금한 일이 오전에 있었어요. 오후에는 차입자가 그 예금 일부를 다른 은행 고객에게 보내고 두 은행이 중앙은행 결제계좌에서 건별로 결제했어요. 별도 수수료와 다른 거래가 없을 때 두 거래의 차이를 옳게 설명한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "오전 입금 때 마은행의 준비금이 줄었고, 오후 송금은 그 장부에 영향을 주지 않아요.",
+        "isCorrect": false,
+        "feedbackText": "같은 은행 계좌로의 오전 입금은 대출자산과 예금부채를 늘리는 거래예요. 중앙은행 결제계좌에서 자금이 옮겨간 때는 오후예요."
+      },
+      {
+        "text": "오전 입금은 장부에 기록하지 않고, 오후에야 대출자산과 고객 예금부채가 생겨요.",
+        "isCorrect": false,
+        "feedbackText": "대출을 실행해 같은 은행 계좌에 넣은 오전에 대출자산과 고객 예금부채를 기록해요. 오후에는 이미 있던 예금 일부를 보내요."
+      },
+      {
+        "text": "대출자산은 오전에 늘었다가 오후 송금액만큼 줄어요.",
+        "isCorrect": false,
+        "feedbackText": "차입자 계좌의 예금은 줄지만, 다른 사람에게 돈을 보내는 행동이 대출 원금을 갚는 것은 아니에요. 대출자산은 송금 때문에 줄지 않아요."
+      },
+      {
+        "text": "오전에는 대출자산과 고객 예금부채가 함께 늘고, 오후 결제에서는 마은행의 예금부채와 준비금이 송금액만큼 줄어요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "오전 대출 실행과 오후의 타행 결제는 별개의 거래예요. 대출을 실행할 때는 대출자산과 예금부채가 함께 늘어요. 타행 결제 때는 보낸 예금이 줄고, 그만큼 송금 은행의 결제계좌 자금이 다른 은행으로 이동해요.",
+    "difficulty": "HARD",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0902-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT",
+      "bok2026-0607"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-S0903-001",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0903",
+    "assessmentConceptRef": "S0903:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "은행이 추가 대출을 얼마나 할 수 있는지 판단하는 가상 회의예요. 이때 ‘추가 대출의 제약’을 가장 잘 설명한 내용은 무엇인가요?",
+    "choices": [
+      {
+        "text": "결제계좌에 자금이 들어오면 그 금액만으로 결정되는 대출 한도예요.",
+        "isCorrect": false,
+        "feedbackText": "결제에 쓸 자금은 대출 여건 중 하나예요. 은행 자본, 신용 있는 차입자의 수요와 상환 가능성도 고려해야 해요."
+      },
+      {
+        "text": "자본, 결제에 쓸 자금, 대출 수요 등의 여건이 추가 대출을 제한할 수 있다는 뜻이에요.",
+        "isCorrect": true
+      },
+      {
+        "text": "대출 수요가 있으면 은행의 자본과 여유 자금에 관계없이 대출을 해야 한다는 뜻이에요.",
+        "isCorrect": false,
+        "feedbackText": "빌리려는 사람의 수요는 필요하지만 은행도 대출 손실과 결제에 대응해야 해요. 대출 신청이 승인 의무를 뜻하지는 않아요."
+      },
+      {
+        "text": "이미 빌려준 돈을 차입자에게 회수하는 일정만을 말해요.",
+        "isCorrect": false,
+        "feedbackText": "상환 일정은 기존 대출 조건이에요. 문항은 은행이 지금 추가로 대출을 실행할 수 있는지에 영향을 주는 여건을 묻고 있어요."
+      }
+    ],
+    "explanation": "추가 대출에는 돈을 빌리려는 고객과 이를 승인할 은행이 모두 필요해요. 은행이 손실에 대비할 자본이나 인출·결제 자금이 부족할 때도 대출이 제한될 수 있어요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0903-C01",
+      "S0903-C02",
+      "S0903-C03",
+      "S0903-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LENDING_CONSTRAINTS"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-S0903-002",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0903",
+    "assessmentConceptRef": "S0903:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행에는 결제에 쓸 자금과 손실을 감당할 자본이 충분해요. 그러나 상환 능력이 있는 고객들은 새 대출이 필요하지 않다고 했고, 다른 고객의 신청도 없었어요. 이 사례에서 새 대출이 늘지 않는 이유는 무엇인가요?",
+    "choices": [
+      {
+        "text": "대출을 실제로 받으려는 고객의 수요가 없어서",
+        "isCorrect": true
+      },
+      {
+        "text": "은행이 손실을 감당할 자본이 부족해서",
+        "isCorrect": false,
+        "feedbackText": "문제에서 손실에 대비할 은행 자본이 충분하다고 했어요. 바뀐 것은 돈을 빌리려는 고객의 수요예요."
+      },
+      {
+        "text": "지금 지급할 결제자금이 부족해서",
+        "isCorrect": false,
+        "feedbackText": "결제에 쓸 돈이 충분하므로 결제유동성이 제약인 상황은 아니에요."
+      },
+      {
+        "text": "대출을 신청한 고객들이 갚을 능력이 없어서",
+        "isCorrect": false,
+        "feedbackText": "은행이 신청자의 상환 능력을 심사해 거절한 상황이 아니에요. 상환할 능력이 있는 고객도 이번에는 새 대출을 원하지 않았어요."
+      }
+    ],
+    "explanation": "대출을 내줄 가은행의 여건은 충분하지만, 실제로 새 대출을 받으려는 고객이 없어요. 이 사례에서 대출을 제한하는 조건은 차입 수요예요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0903-C04"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LENDING_CONSTRAINTS"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-S0903-003",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-3",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0903",
+    "assessmentConceptRef": "S0903:core:1",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "나은행의 중앙은행 결제계좌에 있는 준비금이 늘었어요. 추가 대출 여건을 살펴보니 은행의 자본 여유와 대출 신청자의 수 및 상환 가능성은 전과 같아요. 이 변화만으로 나은행의 추가 대출을 어떻게 판단할 수 있나요?",
+    "choices": [
+      {
+        "text": "쓸 수 있는 준비금이 늘었으므로 그 금액만큼 추가 대출이 반드시 늘어요.",
+        "isCorrect": false,
+        "feedbackText": "준비금 증가는 결제 자금 여건을 개선할 수 있지만, 그 금액이 그대로 신규 대출로 이어진다는 규칙은 없어요."
+      },
+      {
+        "text": "대출을 원하는 고객의 수가 전과 같으므로 추가 대출은 반드시 그대로예요.",
+        "isCorrect": false,
+        "feedbackText": "준비금 부족 때문에 보류한 신청이 있었다면 같은 신청자 수에서도 승인 여부가 달라질 수 있어요. 주어진 조건만으로 규모를 확정할 수 없어요."
+      },
+      {
+        "text": "결제자금 여유가 생길 수 있지만, 자본과 차입 여건까지 살펴야 대출 변화를 판단할 수 있어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "준비금이 늘면 손실을 감당할 자본이 같은 금액만큼 늘어 추가 대출이 가능해져요.",
+        "isCorrect": false,
+        "feedbackText": "은행이 가진 결제자금과 손실을 흡수할 자본은 다른 항목이에요. 문제에서도 자본 여유는 바뀌지 않았다고 했어요."
+      }
+    ],
+    "explanation": "준비금이 늘어난 것은 결제유동성 여건의 변화예요. 자본이나 대출 수요가 제약일 수 있고, 종전 어느 조건이 모자랐는지 알 수 없으므로 준비금만 보고 대출 증가를 확정할 수 없어요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0903-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LENDING_CONSTRAINTS"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-S0904-001",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 1,
+    "assessmentStageId": "S0904",
+    "assessmentConceptRef": "C2803",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "은행이 제때 돈을 지급할 수 있는지를 살펴보는 가상 상황이에요. 다음 중 은행의 단기 유동성 위험을 가장 잘 설명한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "전체 자산 가치가 전체 부채보다 적어 장부상 부채가 자산을 초과한 상태",
+        "isCorrect": false,
+        "feedbackText": "이는 장부상 부채초과를 판단하는 기준이에요. 유동성 위험은 예정된 시각에 지급에 쓸 돈을 마련할 수 있는지에 초점을 둬요."
+      },
+      {
+        "text": "오늘 안에 팔 수 있는 자산이 적어도 오늘 지급할 돈을 전부 확보한 상태",
+        "isCorrect": false,
+        "feedbackText": "이 조건에서는 당장 지급할 자금이 충분해요. 빨리 팔 수 있는 자산이 적다는 사실만으로 이번 지급을 못 할 위험을 확정할 수 없어요."
+      },
+      {
+        "text": "채무 만기가 오지 않았어도 자산의 시장 가격이 내려간 상태",
+        "isCorrect": false,
+        "feedbackText": "자산 가격의 하락과 지급 시점에 쓸 자금의 부족은 구별해야 해요. 지급액과 즉시 마련할 수 있는 자금을 비교해요."
+      },
+      {
+        "text": "자산이 있어도 지급 시각까지 필요한 자금을 마련하지 못할 가능성",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "유동성 위험은 정해진 시점에 내야 할 돈을 일시적인 자금 부족으로 제때 지급하지 못할 가능성이에요. 전체 자산의 규모와 별도로 지급 시각에 동원할 돈을 확인해요.",
+    "difficulty": "EASY",
+    "questionCategory": "CONCEPT",
+    "evidenceCardIds": [
+      "S0904-C02"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0477",
+      "SUP_R09_FED_LIQUIDITY"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-S0904-002",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 2,
+    "assessmentStageId": "S0904",
+    "assessmentConceptRef": "C2803",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가은행의 총자산 가치는 150억 원, 총부채는 120억 원이에요. 오늘 오후까지 25억 원을 지급해야 하지만, 오늘 즉시 쓸 수 있는 돈은 18억 원이고 나머지는 지급 시각까지 조달할 수 없어요. 두 비교 결과를 바르게 해석한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "자본이 30억 원으로 양수이므로 오늘 지급할 25억 원도 모두 마련돼 있어요.",
+        "isCorrect": false,
+        "feedbackText": "총자산에서 총부채를 뺀 자본 30억 원이 지금 당장 지불할 돈이라는 뜻은 아니에요. 지급 시각에 쓸 수 있는 돈은 18억 원이에요."
+      },
+      {
+        "text": "오늘 7억 원이 부족하므로 전체 부채가 전체 자산을 7억 원 초과해요.",
+        "isCorrect": false,
+        "feedbackText": "오늘 쓸 돈이 부족한 금액은 유동성 차이예요. 총자산 150억 원은 총부채 120억 원보다 오히려 30억 원 많아요."
+      },
+      {
+        "text": "자본은 30억 원으로 양수이고, 오늘 필요한 유동자금은 7억 원 부족해요.",
+        "isCorrect": true
+      },
+      {
+        "text": "자본은 30억 원으로 양수이고, 오늘 필요한 유동자금은 18억 원 부족해요.",
+        "isCorrect": false,
+        "feedbackText": "18억 원은 이미 쓸 수 있는 돈이에요. 지급할 25억 원에서 이를 빼면 부족한 금액은 7억 원이에요."
+      }
+    ],
+    "explanation": "총자산 150억 원에서 총부채 120억 원을 빼면 자본은 30억 원이에요. 당일 지급액 25억 원 중 즉시 쓸 수 있는 돈이 18억 원이므로, 지금 문제는 7억 원의 단기 유동성 부족이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0904-C01",
+      "S0904-C02",
+      "S0904-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0477",
+      "SUP_R09_FED_LIQUIDITY"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R09-S0904-003",
+    "authoringVersion": 1,
+    "topicNo": 9,
+    "stageKey": "9-4",
+    "target": "NORMAL_SLOT",
+    "normalSlot": 3,
+    "assessmentStageId": "S0904",
+    "assessmentConceptRef": "C2803",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "나은행의 총자산 가치는 처음 140억 원이었어요. 자산 손실 30억 원을 장부에 반영한 뒤에도 총부채는 125억 원으로 같아요. 오늘 지급할 돈은 이미 마련해 뒀어요. 손실을 반영한 나은행의 장부 상태는 무엇인가요?",
+    "choices": [
+      {
+        "text": "총자산이 110억 원으로 줄고 총부채가 125억 원이므로 15억 원의 장부상 부채초과 상태예요.",
+        "isCorrect": true
+      },
+      {
+        "text": "오늘 지급할 돈이 있으므로 총자산이 총부채보다 많아 장부가 건전해요.",
+        "isCorrect": false,
+        "feedbackText": "당일 지급할 자금이 있다는 사실은 전체 자산 가치가 부채보다 많다는 뜻은 아니에요. 손실을 차감한 총자산과 총부채를 따로 비교해야 해요."
+      },
+      {
+        "text": "총자산 140억 원에서 총부채 125억 원을 빼면 차이가 15억 원이므로 손실 반영 뒤에도 자본이 양수예요.",
+        "isCorrect": false,
+        "feedbackText": "140억 원은 손실 반영 전의 자산 가치예요. 30억 원을 차감한 뒤에는 총자산이 110억 원이어서 부채보다 적어요."
+      },
+      {
+        "text": "자산 손실 30억 원과 같은 금액이 오늘 필요한 결제자금에서 부족한 상태예요.",
+        "isCorrect": false,
+        "feedbackText": "자산의 평가손실과 오늘 지급에 쓸 자금의 부족은 같은 값이 아니에요. 이 사례에는 오늘 지급할 자금이 있다고 했어요."
+      }
+    ],
+    "explanation": "손실 반영 후 자산 가치는 140억 원에서 30억 원을 뺀 110억 원이에요. 부채 125억 원이 자산보다 15억 원 크므로 장부상 부채초과예요. 오늘 지급할 돈이 있는지는 이 비교와 별개예요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0904-C03",
+      "S0904-C04",
+      "S0904-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R09_FED_LIQUIDITY"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  }
+]

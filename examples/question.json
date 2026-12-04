@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "3.0",
+  "conceptCode": "TVM_COMPOUND_FUTURE_VALUE",
+  "conceptVersion": 1,
+  "questionType": "MULTIPLE_CHOICE",
+  "questionCategory": "APPLICATION",
+  "question": "원금 100만 원을 연 5%로 2년간 예금합니다. 매년 말 이자를 원금에 합산하고 세금·수수료는 없을 때 만기 원리금은 얼마인가요?",
+  "choices": [
+    {"choiceNo": 1, "text": "1,100,000원", "feedbackText": "매년 처음 원금에만 이자를 적용한 단리 계산입니다.", "misconceptionType": "COMPOUND_AS_SIMPLE"},
+    {"choiceNo": 2, "text": "1,102,500원", "feedbackText": "첫해 이자를 포함한 금액에 둘째 해 이율을 적용한 결과입니다.", "misconceptionType": null},
+    {"choiceNo": 3, "text": "1,050,000원", "feedbackText": "1년 후 금액입니다. 2년을 모두 적용해야 합니다.", "misconceptionType": "ONE_PERIOD_ONLY"},
+    {"choiceNo": 4, "text": "102,500원", "feedbackText": "이자만 구했습니다. 만기 원리금은 원금을 포함합니다.", "misconceptionType": "INTEREST_ONLY"}
+  ],
+  "correctChoiceNo": 2,
+  "explanation": "1,000,000 × 1.05² = 1,102,500원입니다.",
+  "keyPoint": "복리는 이전 기간의 이자도 다음 기간의 이자 계산에 포함합니다.",
+  "learningObjective": "주어진 조건으로 복리 미래가치를 계산한다.",
+  "sourceIds": ["SRC_EXAMPLE_01"]
+}

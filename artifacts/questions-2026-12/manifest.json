@@ -1,0 +1,118 @@
+{
+  "status": "AUTHORING_EXPORT",
+  "counts": {
+    "BOSS_CANDIDATE": 90,
+    "NORMAL_SLOT": 108
+  },
+  "topics": 9,
+  "files": [
+    {
+      "file": "R01_boss_questions_with_feedback.json",
+      "target": "BOSS_CANDIDATE",
+      "count": 10,
+      "sha256": "9377740410915b5c15893885b6c0d04646a9f4caa685b7bbac43f7ac01b52fbd"
+    },
+    {
+      "file": "R01_questions_with_feedback.json",
+      "target": "NORMAL_SLOT",
+      "count": 12,
+      "sha256": "c75d84b99cc9d10c8d07049e2753137e400bcf6a1ef572bf136683a91bd3d4be"
+    },
+    {
+      "file": "R02_boss_questions_with_feedback.json",
+      "target": "BOSS_CANDIDATE",
+      "count": 10,
+      "sha256": "159b79b247e60eb43925b9508e28807310bc153f6418b95ee9e5fc82a72f99dc"
+    },
+    {
+      "file": "R02_questions_with_feedback.json",
+      "target": "NORMAL_SLOT",
+      "count": 12,
+      "sha256": "a1c72e789d8b7a077aeecb2c2f406eebc44a7d626ac85c317c739253ee51aad0"
+    },
+    {
+      "file": "R03_boss_questions_with_feedback.json",
+      "target": "BOSS_CANDIDATE",
+      "count": 10,
+      "sha256": "dafe1cf58e3ba98c9f68a49c593613d11db3af4319e772e053c3c2d0993d8907"
+    },
+    {
+      "file": "R03_questions_with_feedback.json",
+      "target": "NORMAL_SLOT",
+      "count": 12,
+      "sha256": "6a431119269776bb3773792713fc4ce91d681ae0ef2e0fb4cc283327cfd11b54"
+    },
+    {
+      "file": "R04_boss_questions_with_feedback.json",
+      "target": "BOSS_CANDIDATE",
+      "count": 10,
+      "sha256": "6ff3d74f4c07af0ed9110d7a72891b07b2805a0f43a2787d4feb1b3dbf27112b"
+    },
+    {
+      "file": "R04_questions_with_feedback.json",
+      "target": "NORMAL_SLOT",
+      "count": 12,
+      "sha256": "d67293abedd20ff3b3deec582ebe6720f72f765f58185c9ef5ac870e59a38923"
+    },
+    {
+      "file": "R05_boss_questions_with_feedback.json",
+      "target": "BOSS_CANDIDATE",
+      "count": 10,
+      "sha256": "bda17648687a3e7ebcf4b34067da99ea8a739c52599693975b2198117fdf93f3"
+    },
+    {
+      "file": "R05_questions_with_feedback.json",
+      "target": "NORMAL_SLOT",
+      "count": 12,
+      "sha256": "76b706e36d774c27f1868a1931cf2b40bb3e5de885edd741934188a34fb92cc8"
+    },
+    {
+      "file": "R06_boss_questions_with_feedback.json",
+      "target": "BOSS_CANDIDATE",
+      "count": 10,
+      "sha256": "87821c1464f869cb099ebc516c962c72ddb8d8f63f322de2c9554967868ea70d"
+    },
+    {
+      "file": "R06_questions_with_feedback.json",
+      "target": "NORMAL_SLOT",
+      "count": 12,
+      "sha256": "4abad77d49c148eeb877c71893681def5d253644e97b19cf2e472d8500235d91"
+    },
+    {
+      "file": "R07_boss_questions_with_feedback.json",
+      "target": "BOSS_CANDIDATE",
+      "count": 10,
+      "sha256": "4f0aca88a408cc8b467588e1ea3f0ef8a2eaffc94a973a9ed1f95c0d82d858f2"
+    },
+    {
+      "file": "R07_questions_with_feedback.json",
+      "target": "NORMAL_SLOT",
+      "count": 12,
+      "sha256": "e1686a01f51f62117cfdc234874bcd299da4aaa3bdc718d712e1fb0c4b9166c6"
+    },
+    {
+      "file": "R08_boss_questions_with_feedback.json",
+      "target": "BOSS_CANDIDATE",
+      "count": 10,
+      "sha256": "3c1e7d1d01671cc680d536edd30a7b8f64cf30e9b97742d2b9a6c9c602b0980f"
+    },
+    {
+      "file": "R08_questions_with_feedback.json",
+      "target": "NORMAL_SLOT",
+      "count": 12,
+      "sha256": "0e5502496871092db39f05a17a64d7bbfb1dd876075436c50c612e5885c1474b"
+    },
+    {
+      "file": "R09_boss_questions_with_feedback.json",
+      "target": "BOSS_CANDIDATE",
+      "count": 10,
+      "sha256": "890ab55ce443990dbd4ca1ab35d64d351d7153b3712981b2254234dfe4f39e9b"
+    },
+    {
+      "file": "R09_questions_with_feedback.json",
+      "target": "NORMAL_SLOT",
+      "count": 12,
+      "sha256": "aaf2a50374f675de9d48d76dd3bf33b000a591d93bc7227b02aa7482663449e9"
+    }
+  ]
+}

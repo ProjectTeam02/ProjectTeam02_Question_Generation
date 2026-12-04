@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "stage-plan-2",
+  "stageCode": "1-5",
+  "title": "주말 계획 세우기",
+  "stageType": "BOSS",
+  "slots": [
+    {
+      "slotId": "1-5-Q01",
+      "conceptCode": "EXP_ECO_SCARCITY",
+      "supportingConceptCodes": [
+        "EXP_ECO_MODEL"
+      ],
+      "objective": "시간과 자원이 제한된 생활 사례에서 선택이 필요한 이유를 판단한다.",
+      "questionCategory": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 1,
+      "guidance": "주말에 여러 활동을 원하지만 동시에 할 수 없는 상황에서 자원 제약과 모형의 단순화된 가정을 구분한다. 가정은 명시한다."
+    },
+    {
+      "slotId": "1-5-Q02",
+      "conceptCode": "EXP_ECO_OPPORTUNITY",
+      "supportingConceptCodes": [
+        "EXP_ECO_SUNK"
+      ],
+      "objective": "생활 사례에서 시간과 비금전적 이익을 포함한 기회비용을 판단한다.",
+      "questionCategory": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 2,
+      "guidance": "환불 불가능한 기존 예약과 선호 순서가 명확한 대안을 제시한다. 선택에 따라 포기하는 최선의 대안을 묻는다."
+    },
+    {
+      "slotId": "1-5-Q03",
+      "conceptCode": "EXP_ECO_MARGINAL",
+      "supportingConceptCodes": [
+        "EXP_ECO_RATIONAL",
+        "EXP_ECO_SUNK"
+      ],
+      "objective": "추가 행동의 편익과 비용이 제시된 생활 사례에서 그 행동의 타당성을 판단한다.",
+      "questionCategory": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 3,
+      "guidance": "주말 계획에 추가 활동을 넣는 상황이다. 이미 지출한 금액과 앞으로 달라지는 편익·비용을 구분하고 추가 순편익의 방향을 명시한다."
+    },
+    {
+      "slotId": "1-5-Q04",
+      "conceptCode": "EXP_ECO_INCENTIVE",
+      "supportingConceptCodes": [
+        "EXP_ECO_RATIONAL"
+      ],
+      "objective": "조건이 명시된 사례에서 유인이 장려하거나 억제하려는 행동을 판단한다.",
+      "questionCategory": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 4,
+      "guidance": "주말 활동의 참여 조건에 비금전적 보상이나 불이익을 더한 상황에서 어떤 행동을 유도하는지 묻는다. 개인 선호를 무시한 확정적 예측은 피한다."
+    },
+    {
+      "slotId": "1-5-Q05",
+      "conceptCode": "EXP_ECO_SUNK",
+      "supportingConceptCodes": [
+        "EXP_ECO_OPPORTUNITY",
+        "EXP_ECO_RATIONAL"
+      ],
+      "objective": "회수할 수 없는 과거 비용보다 앞으로의 편익과 비용으로 선택을 판단한다.",
+      "questionCategory": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 1,
+      "guidance": "회수할 수 없는 주말 예약 비용과 앞으로 선택 가능한 대안의 선호를 명시한다. 과거 지출에 집착하지 않고 앞으로의 편익·비용을 판단하는 이유를 묻는다."
+    },
+    {
+      "slotId": "1-5-Q06",
+      "conceptCode": "EXP_ECO_RATIONAL",
+      "supportingConceptCodes": [
+        "EXP_ECO_SCARCITY",
+        "EXP_ECO_OPPORTUNITY"
+      ],
+      "objective": "주어진 목적과 제약에서 편익과 비용을 함께 비교하는 합리적 선택을 구분한다.",
+      "questionCategory": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 2,
+      "guidance": "주말 활동을 선택하는 상황에서 개인의 목적과 참여 가능한 조건을 명시한다. 기대 편익이 커 보여도 실제 제약 때문에 선택할 수 없는 대안과 실행 가능한 대안들을 구분하게 한다. 실행 가능한 대안 사이의 편익·비용 관계를 금액이나 수식 없이 충분히 제시해 목적과 제약 아래 순편익을 비교하는 판단을 평가한다. 기존의 가장 싼 대안과 만족이 큰 대안 비교를 반복하지 않는다. 비용만 보는 판단, 편익만 보는 판단, 실행 가능 제약을 무시하는 판단을 각각 오답의 오개념·피드백과 맞춘다. 문제에 없는 비용이나 선호를 해설에서 추가하지 않는다. 선택지의 길이와 구체성을 맞추고 정답만 길게 설명하지 않는다. 선택지에 숫자 영이나 아라비아 숫자를 넣지 않는다."
+    },
+    {
+      "slotId": "1-5-Q07",
+      "conceptCode": "EXP_ECO_INCENTIVE",
+      "supportingConceptCodes": [
+        "EXP_ECO_RATIONAL",
+        "EXP_ECO_OPPORTUNITY"
+      ],
+      "objective": "조건이 명시된 사례에서 유인이 장려하거나 억제하려는 행동을 판단한다.",
+      "questionCategory": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "correctChoiceNo": 3,
+      "guidance": "주말 프로그램의 신청·참여 조건이 바뀌는 상황을 제시한다. 기존의 우선권 보상 사례와 구분해 연락 없이 불참할 때 생기는 비금전적 불이익을 사전에 공지한 경우를 다룬다. 조건 변경 전후 개인의 선호와 다른 조건은 같다고 명시하고 어떤 행동의 비용이 바뀌어 어떤 행동을 장려·억제하는지 판단하게 한다. 불이익이 적용되는 정확한 행동을 문제·정답·해설에서 일치시킨다. 연락 없는 불참에 적용되는 규칙을 모든 취소나 불참으로 넓히지 않는다. 유인이 모든 사람의 행동을 반드시 바꾼다고 단정하지 않는다. 오답은 현금 보상만 유인이라는 생각, 보상만 유인이라는 생각, 같은 반응을 보장한다는 생각 중 서로 다른 오개념으로 구성한다. 길이·구체성을 비슷하게 하고 조건을 정답에만 상세히 나열하지 않는다. 숫자·금액·기간·수식은 사용하지 않는다."
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+[
+  {
+    "authoringQuestionId": "R01-BOSS-001",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0101",
+    "assessmentConceptRef": "C0102",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "두 모둠은 각각 그림을 말릴 선반 칸을 6개씩 쓸 수 있어요. 가 모둠은 그림 5장, 나 모둠은 그림 8장을 동시에 말리려 해요. 한 칸에 한 장만 놓을 수 있을 때, 두 모둠의 선반 칸에 대한 설명으로 알맞은 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "두 모둠 모두 칸이 6개뿐이어서 희소성 문제를 겪어요.",
+        "isCorrect": false,
+        "feedbackText": "칸이 6개라는 사실만으로는 부족한지 알 수 없어요. 동시에 말리려는 그림 수와 비교해요."
+      },
+      {
+        "text": "나 모둠은 원하는 그림을 모두 말릴 칸이 부족해요.",
+        "isCorrect": true
+      },
+      {
+        "text": "가 모둠은 가진 칸을 모두 쓰지 않으므로 희소성 문제를 겪어요.",
+        "isCorrect": false,
+        "feedbackText": "가 모둠은 그림 5장을 모두 올리고도 한 칸이 남아요. 쓰고 남는 칸은 원하는 그림을 말릴 수 있다는 단서예요."
+      },
+      {
+        "text": "두 모둠이 가진 칸 수가 같으므로 그림을 고를 필요가 없어요.",
+        "isCorrect": false,
+        "feedbackText": "가진 칸 수는 같지만 놓으려는 그림 수는 달라요. 나 모둠은 어느 그림을 먼저 말릴지 골라야 해요."
+      }
+    ],
+    "explanation": "희소성은 자원의 양과 원하는 사용량을 비교해 판단해요. 나 모둠은 6칸으로 그림 8장을 동시에 말릴 수 없어 우선순위를 정해야 해요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0101-C01",
+      "S0101-C02"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0161"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-BOSS-002",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0101",
+    "assessmentConceptRef": "C0103",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "동아리는 남은 시간에 낭독회, 합주, 사진 촬영 중 하나에만 참여할 수 있어요. 각 활동의 가치를 낭독회 10점, 합주 8점, 사진 촬영 5점으로 봐요. 낭독회를 고른 뒤, 합주는 인원 제한으로 애초에 참여할 수 없었다는 걸 알았어요. 낭독회를 고른 기회비용은 어떻게 다시 판단해야 하나요?",
+    "choices": [
+      {
+        "text": "사진 촬영이 실제로 가능한 최선의 대안이어서 5점이에요.",
+        "isCorrect": true
+      },
+      {
+        "text": "합주가 포기한 활동 중 가장 높은 점수여서 8점이에요.",
+        "isCorrect": false,
+        "feedbackText": "참여할 자격이 없었던 합주는 낭독회를 고르지 않았어도 할 수 없어요. 실제 선택 가능성부터 확인해요."
+      },
+      {
+        "text": "합주와 사진 촬영을 모두 놓쳤으므로 13점이에요.",
+        "isCorrect": false,
+        "feedbackText": "실제로 고를 수 있었던 대안만 남기고 그중 하나의 가치를 봐요. 목록의 점수를 모두 더하지 않아요."
+      },
+      {
+        "text": "낭독회가 선택한 활동 중 가장 높은 점수여서 10점이에요.",
+        "isCorrect": false,
+        "feedbackText": "10점은 낭독회를 골라 얻은 가치예요. 기회비용은 고른 활동 때문에 포기한 대안에서 찾아요."
+      }
+    ],
+    "explanation": "기회비용을 계산할 때는 실제로 가능했던 대안만 비교해요. 합주는 선택할 수 없었으므로, 낭독회를 고르면서 포기한 최선의 대안은 5점인 사진 촬영이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0101-C03",
+      "S0101-C04",
+      "S0101-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0161",
+      "kdi_dic_733"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-BOSS-003",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0101",
+    "assessmentConceptRef": "C0102",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "마을 작업장에 세 팀이 한꺼번에 작업하려 해요. 팀마다 작업대 2개와 도구 세트 3개가 필요하고, 서로 나눠 쓸 수는 없어요. 지금은 작업대 5개와 도구 세트 9개가 있어요. 세 팀이 모두 작업하도록 하려면 어디에 자원을 더 보태야 하나요?",
+    "choices": [
+      {
+        "text": "작업대는 그대로 두고 도구 세트를 1개 더 마련해요.",
+        "isCorrect": false,
+        "feedbackText": "도구 세트는 세 팀이 쓸 9개가 이미 있어요. 도구를 보태도 작업대 한 곳은 여전히 부족해요."
+      },
+      {
+        "text": "작업대와 도구 세트를 각각 1개씩 꼭 더 마련해요.",
+        "isCorrect": false,
+        "feedbackText": "필요한 자원마다 필요한 양과 가진 양을 따로 비교해요. 도구 세트의 수량은 이미 조건을 충족해요."
+      },
+      {
+        "text": "도구 세트는 그대로 두고 작업대를 1개 더 마련해요.",
+        "isCorrect": true
+      },
+      {
+        "text": "도구 세트 9개면 세 팀 몫이 되므로 지금 바로 시작해요.",
+        "isCorrect": false,
+        "feedbackText": "팀마다 작업대 2개도 필요해요. 세 팀이 동시에 일하려면 6개가 있어야 해요."
+      }
+    ],
+    "explanation": "세 팀이 함께 일하는 데 작업대 6개, 도구 세트 9개가 필요해요. 현재 도구는 충분하고 작업대만 1개 부족하므로 작업대를 추가하면 돼요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0101-C01",
+      "S0101-C02"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0161"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-BOSS-004",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0102",
+    "assessmentConceptRef": "C0104",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "동아리가 전시 장소를 고르고 있어요. 편익과 비용은 같은 점수 단위이며, 아래에 나온 항목만 고려해요. 세 장소 가운데 한 곳을 정할 때 어느 장소를 고르는 것이 합리적인가요?\n가: 편익 19점, 비용 13점\n나: 편익 15점, 비용 8점\n다: 편익 11점, 비용 5점",
+    "choices": [
+      {
+        "text": "편익이 가장 큰 가예요.",
+        "isCorrect": false,
+        "feedbackText": "가는 가장 큰 편익과 함께 가장 큰 비용도 있어요. 비용까지 빼서 다른 장소와 비교해요."
+      },
+      {
+        "text": "비용이 가장 작은 다예요.",
+        "isCorrect": false,
+        "feedbackText": "다의 비용은 가장 작지만 편익도 가장 작아요. 두 값을 함께 고려하면 순편익은 6점이에요."
+      },
+      {
+        "text": "가와 다의 순편익이 같으므로 둘 중 어느 곳이든 좋아요.",
+        "isCorrect": false,
+        "feedbackText": "가와 다의 순편익은 둘 다 6점이에요. 같은 두 값만 보지 말고 나의 순편익도 계산해요."
+      },
+      {
+        "text": "편익에서 비용을 뺀 값이 가장 큰 나예요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "편익에서 비용을 빼면 가는 6점, 나는 7점, 다는 6점이에요. 순편익이 가장 큰 나를 선택해요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0102-C01",
+      "S0102-C02"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_3033"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-BOSS-005",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0102",
+    "assessmentConceptRef": "C0105",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "작업장에 이미 안내대를 설치해 편익 18점과 비용 11점이 생겼어요. 안내물 하나를 더 둘 수 있어요. 지도판을 추가하면 총편익 24점·총비용 14점, 전자 안내판을 추가하면 총편익 29점·총비용 21점이에요. 다른 차이가 없다면 순편익이 가장 많이 늘어나는 선택과 증가량은 무엇인가요?",
+    "choices": [
+      {
+        "text": "지도판을 더하면 순편익이 3점 늘어나요.",
+        "isCorrect": true
+      },
+      {
+        "text": "지도판을 더하면 순편익이 10점 늘어나요.",
+        "isCorrect": false,
+        "feedbackText": "10점은 지도판을 더한 뒤의 전체 순편익이에요. 이미 얻는 순편익 7점을 제외해야 추가로 얻는 변화가 나와요."
+      },
+      {
+        "text": "전자 안내판을 더하면 순편익이 11점 늘어나요.",
+        "isCorrect": false,
+        "feedbackText": "11점은 전자 안내판을 더할 때 늘어나는 편익이에요. 함께 늘어나는 비용 10점을 빼야 해요."
+      },
+      {
+        "text": "전자 안내판을 더하면 순편익이 1점 늘어나요.",
+        "isCorrect": false,
+        "feedbackText": "전자 안내판을 더하면 순편익이 1점 늘어나는 것은 맞아요. 하지만 지도판을 더하면 3점 늘므로, 더 큰 증가량을 주는 쪽은 지도판이에요."
+      }
+    ],
+    "explanation": "현재 순편익은 18−11=7점이에요. 지도판을 더한 순편익은 24−14=10점이어서 3점 늘고, 전자 안내판은 29−21=8점이어서 1점 늘어요. 지도판의 추가 순편익이 더 커요.",
+    "difficulty": "HARD",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0102-C03",
+      "S0102-C04",
+      "S0102-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0712",
+      "bok2026-0710",
+      "kdi_dic_3033"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-BOSS-006",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0102",
+    "assessmentConceptRef": "C0105",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "전시장이 현재 제공하는 체험의 총편익은 21점이에요. 체험 시간을 한 차례 늘리면 총편익이 28점이 되고 추가 비용이 생겨요. 다른 조건은 같고, 순편익이 늘거나 그대로라면 시간을 늘리기로 했어요. 이 기준을 충족하는 추가 비용의 최댓값은 얼마인가요?",
+    "choices": [
+      {
+        "text": "0점",
+        "isCorrect": false,
+        "feedbackText": "시간을 더 제공하면 편익도 늘어요. 비용이 생겨도 그 비용을 추가 편익이 감당하면 기준을 충족해요."
+      },
+      {
+        "text": "7점",
+        "isCorrect": true
+      },
+      {
+        "text": "21점",
+        "isCorrect": false,
+        "feedbackText": "21점은 지금 제공하는 체험에서 이미 얻는 편익이에요. 시간 연장으로 새로 얻는 편익을 계산해요."
+      },
+      {
+        "text": "28점",
+        "isCorrect": false,
+        "feedbackText": "28점은 연장한 뒤 체험 전체의 편익이에요. 그 가운데 기존 체험의 21점은 연장하지 않아도 얻어요."
+      }
+    ],
+    "explanation": "시간 연장으로 생기는 추가 편익은 28−21=7점이에요. 비용이 7점이면 순편익 변화는 0점이므로, 늘리기로 한 기준을 충족하는 최대 추가 비용은 7점이에요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0102-C03",
+      "S0102-C04",
+      "S0102-C05"
+    ],
+    "sourceDocumentIds": [
+      "bok2026-0712",
+      "bok2026-0710",
+      "kdi_dic_3033"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-BOSS-007",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0103",
+    "assessmentConceptRef": "C0203",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "두 가상 장터에서 같은 가격에 물건이 각각 7개씩 거래됐어요. 가 장터에서는 11개를 사려 했고 7개를 팔려 했어요. 나 장터에서는 7개를 사려 했고 11개를 팔려 했어요. 이 가격에서 두 장터의 수요량과 공급량을 바르게 설명한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "실제 거래량이 같으므로 두 장터 다 균형이에요.",
+        "isCorrect": false,
+        "feedbackText": "균형을 판단할 때는 실제 판매량끼리 비교하지 않아요. 장터마다 사려는 양과 팔려는 양을 비교해요."
+      },
+      {
+        "text": "가 장터에서는 물건이 남고 나 장터에서는 모자라요.",
+        "isCorrect": false,
+        "feedbackText": "가 장터는 사려는 양이 더 많고, 나 장터는 팔려는 양이 더 많아요. 두 장터의 수요량과 공급량을 서로 바꾸어 읽었어요."
+      },
+      {
+        "text": "실제 거래량보다 계획 수량이 크므로 두 장터 다 물건이 남아요.",
+        "isCorrect": false,
+        "feedbackText": "가 장터에서 실제 거래량을 넘는 것은 사려는 양이에요. 사려는 물건을 다 사지 못한 상황이에요."
+      },
+      {
+        "text": "가 장터에서는 물건이 모자라고 나 장터에서는 남아요.",
+        "isCorrect": true
+      }
+    ],
+    "explanation": "가 장터는 수요량 11개가 공급량 7개보다 커서 물건이 모자라요. 나 장터는 공급량 11개가 수요량 7개보다 커서 4개가 남아요. 실제 거래량이 같아도 두 시장의 상태는 달라요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0103-C03",
+      "S0103-C04"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_1618",
+      "kdi_dic_609"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-BOSS-008",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0103",
+    "assessmentConceptRef": "C0203",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "가상의 장터에 새 판매팀이 합류했어요. 아래 숫자는 각 가격에서의 수요량, 기존 공급량, 새 팀 공급량 순서예요. 새 팀을 포함한 뒤 균형가격과 균형거래량은 얼마인가요?\n1,000원: 18개, 6개, 2개\n1,500원: 14개, 8개, 6개\n2,000원: 10개, 12개, 8개",
+    "choices": [
+      {
+        "text": "1,000원에 8개",
+        "isCorrect": false,
+        "feedbackText": "1,000원의 공급량은 8개지만, 수요량이 18개여서 두 수량이 일치하지 않아요."
+      },
+      {
+        "text": "1,500원에 8개",
+        "isCorrect": false,
+        "feedbackText": "8개는 1,500원에서 기존 판매자들만 팔려는 양이에요. 새 팀의 6개까지 합해야 해요."
+      },
+      {
+        "text": "1,500원에 14개",
+        "isCorrect": true
+      },
+      {
+        "text": "2,000원에 20개",
+        "isCorrect": false,
+        "feedbackText": "2,000원의 공급량은 20개지만 수요량은 10개예요. 공급량 자체가 가장 큰 가격을 고르는 문제가 아니에요."
+      }
+    ],
+    "explanation": "같은 가격에서 기존 판매팀과 새 판매팀의 공급량을 더해요. 1,500원에서 합계 8+6=14개가 수요량 14개와 같아서 균형가격은 1,500원, 균형거래량은 14개예요.",
+    "difficulty": "HARD",
+    "questionCategory": "APPLICATION",
+    "evidenceCardIds": [
+      "S0103-C03",
+      "S0103-C04"
+    ],
+    "sourceDocumentIds": [
+      "kdi_dic_1618",
+      "kdi_dic_609"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-BOSS-009",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0104",
+    "assessmentConceptRef": "C1001",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "축제에서 나는 비누를 가지고 있고 도자기를 사고 싶어요. 도자기 판매자는 비누가 필요 없지만 현금은 받아요. 이 경우 현금을 교환의 매개로 쓰면 물물교환보다 거래하기 쉬운 이유는 무엇인가요?",
+    "choices": [
+      {
+        "text": "판매자가 내 비누를 원하지 않아도 현금으로 도자기 값을 치를 수 있어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "두 물건의 가격이 같은 원 단위로 표시되면 맞교환할 수 있어요.",
+        "isCorrect": false,
+        "feedbackText": "가격을 같은 단위로 표시하면 비교에 도움이 돼요. 하지만 판매자가 비누를 원하지 않으므로 가격을 표시하는 것만으로 맞교환이 이루어지지는 않아요."
+      },
+      {
+        "text": "내 비누를 가지고 있으면 그 비누로 다음에도 도자기를 살 수 있어요.",
+        "isCorrect": false,
+        "feedbackText": "비누를 보관하더라도 판매자가 비누를 필요로 하는 것은 아니에요. 판매자가 받아 주는 현금이 거래를 가능하게 해요."
+      },
+      {
+        "text": "현금을 쓰려면 두 사람이 상대방의 물건을 서로 원해야 해요.",
+        "isCorrect": false,
+        "feedbackText": "상대방의 물건을 서로 원하는 조건은 직접 물물교환에서 중요해요. 현금으로 대가를 받으면 판매자는 비누를 받을 필요가 없어요."
+      }
+    ],
+    "explanation": "돈을 교환의 매개로 쓰면 상대가 내가 내놓은 물건을 원하지 않아도 값을 치러 내가 원하는 물건을 살 수 있어요.",
+    "difficulty": "EASY",
+    "questionCategory": "SCENARIO",
+    "evidenceCardIds": [
+      "S0104-C02",
+      "S0104-C03",
+      "S0104-C04",
+      "S0104-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R01_FED_MONEY"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  },
+  {
+    "authoringQuestionId": "R01-BOSS-010",
+    "authoringVersion": 1,
+    "topicNo": 1,
+    "stageKey": "1-BOSS",
+    "target": "BOSS_CANDIDATE",
+    "assessmentStageId": "S0104",
+    "assessmentConceptRef": "C1001",
+    "questionType": "MULTIPLE_CHOICE",
+    "questionText": "해나는 장갑을 사려고 받은 10,000원을 다음 달까지 보관했어요. 다음 달 장갑 가격이 10,000원에서 11,000원으로 올라, 보관한 돈만으로는 살 수 없었어요. 돈을 보관한 행동에서 드러난 화폐 기능을 바르게 설명한 것은 무엇인가요?",
+    "choices": [
+      {
+        "text": "교환의 매개예요. 돈을 보관하는 순간 장갑 거래가 이루어졌어요.",
+        "isCorrect": false,
+        "feedbackText": "거래할 때 실제로 값을 치르는 행동이 교환의 매개예요. 해나는 아직 돈을 보관하는 중이에요."
+      },
+      {
+        "text": "가치의 저장이에요. 나중에 쓸 돈을 보관해도 그 돈으로 살 수 있는 양은 달라질 수 있어요.",
+        "isCorrect": true
+      },
+      {
+        "text": "가치의 척도예요. 해나가 넣어 둔 돈이 장갑의 새 가격을 정했어요.",
+        "isCorrect": false,
+        "feedbackText": "가치의 척도는 가격을 원 같은 공통 단위로 나타낼 때 드러나요. 돈을 따로 보관한다고 판매가격이 정해지지는 않아요."
+      },
+      {
+        "text": "가치의 저장 기능이 사라졌어요. 같은 장갑을 살 수 있을 때만 가치를 저장한 거예요.",
+        "isCorrect": false,
+        "feedbackText": "가격이 오르면 보관한 돈으로 살 수 있는 양은 줄어요. 돈을 나중에 쓸 수 있도록 보관하는 기능은 여전히 있어요."
+      }
+    ],
+    "explanation": "돈을 나중에 쓰려고 보관하는 것은 가치의 저장이에요. 그 돈의 액수는 유지되어도 장갑 가격처럼 물건값이 달라지면 구매할 수 있는 양은 바뀔 수 있어요.",
+    "difficulty": "MEDIUM",
+    "questionCategory": "COMPARISON",
+    "evidenceCardIds": [
+      "S0104-C02",
+      "S0104-C03",
+      "S0104-C04",
+      "S0104-C05"
+    ],
+    "sourceDocumentIds": [
+      "SUP_R01_FED_MONEY"
+    ],
+    "reviewStatus": "NOT_APPROVED",
+    "licenseReviewStatus": "PENDING"
+  }
+]

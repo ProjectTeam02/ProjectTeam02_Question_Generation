@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "topic-plan-1",
+  "scope": "EXPERIMENT_ONLY",
+  "topicCode": "topic-01",
+  "title": "경제 기초",
+  "conceptRegistry": "../concepts/economic-foundations.json",
+  "supplementalSources": "../evidence/economic-foundations-supplement.json",
+  "bankSeed": "../../plans/experiment-bank-seed-2026-11-25.json",
+  "stageFiles": [
+    "../stages/1-1.json",
+    "../stages/1-2.json",
+    "../stages/1-3.json",
+    "../stages/1-4.json",
+    "../stages/1-5-seven.json"
+  ],
+  "maxExtraAttempts": 3
+}

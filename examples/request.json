@@ -1,0 +1,31 @@
+{
+  "conceptCode": "TVM_COMPOUND_FUTURE_VALUE",
+  "conceptVersion": 1,
+  "topic": "복리와 시간가치",
+  "difficulty": "EASY",
+  "questionCount": 1,
+  "learningObjectives": ["주어진 조건으로 복리 미래가치를 계산한다."],
+  "allowedSourceIds": ["SRC_EXAMPLE_01"],
+  "sourceDocuments": [
+    {
+      "sourceId": "SRC_EXAMPLE_01",
+      "documentId": "TEST_COMPOUND_DEFINITION",
+      "documentVersion": "test-1",
+      "text": "테스트용 학습자료: 복리는 매 기간 발생한 이자를 원금에 합산하고 다음 기간의 이자를 계산하는 방식이다. 매년 말 이자를 합산하고 원금 P, 연 이율 r, 기간 n년이 일정하면 만기 원리금은 P × (1 + r)^n이다. 세금과 수수료가 없다는 가정에서 이 식을 사용한다. 단리는 초기 원금에 대해서만 매 기간 이자를 계산한다.",
+      "approved": true
+    }
+  ],
+  "misconceptionDefinitions": [
+    {"code": "COMPOUND_AS_SIMPLE", "description": "복리 조건에서 초기 원금에만 매년 이율을 적용하여 단리로 계산함."},
+    {"code": "ONE_PERIOD_ONLY", "description": "전체 기간 중 첫 한 기간만 적용하고 계산을 끝냄."},
+    {"code": "INTEREST_ONLY", "description": "원리금을 묻는 문제에서 원금을 제외하고 발생한 이자만 계산함."}
+  ],
+  "bankSnapshot": {"complete": true, "questions": []},
+  "calculationContext": {
+    "kind": "COMPOUND_FUTURE_VALUE",
+    "expectedQuestion": "원금 100만 원을 연 5%로 2년간 예금합니다. 매년 말 이자를 원금에 합산하고 세금·수수료는 없을 때 만기 원리금은 얼마인가요?",
+    "principal": 1000000,
+    "annualRate": "0.05",
+    "years": 2
+  }
+}
