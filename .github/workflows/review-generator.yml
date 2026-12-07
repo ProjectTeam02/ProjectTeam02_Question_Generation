@@ -26,7 +26,7 @@ jobs:
         run: |
           docker run -d --name review-generator-ci -p 127.0.0.1:8000:8000 leren-review-generator:ci
           trap 'docker logs review-generator-ci; docker rm -f review-generator-ci' EXIT
-          curl --fail --retry 12 --retry-connrefused --retry-delay 1 http://127.0.0.1:8000/health
+          curl --fail --retry 12 --retry-all-errors --retry-delay 1 --max-time 3 http://127.0.0.1:8000/health
 
   publish:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.AWS_DEPLOY_ROLE_ARN != ''
