@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+from copy import deepcopy
 import json
 import math
 from dataclasses import dataclass
@@ -72,6 +73,7 @@ class JsonCompletionClient:
         max_output_tokens: int = 8000,
         temperature: float | None = 0.0,
         use_json_mode: bool = True,
+        response_schema: dict[str, Any] | None = None,
     ) -> None:
         if not isinstance(base_url, str):
             raise ValueError("base_url must be a valid HTTP(S) API base")
@@ -129,6 +131,7 @@ class JsonCompletionClient:
         self.max_output_tokens = max_output_tokens
         self.temperature = temperature
         self.use_json_mode = use_json_mode
+        self.response_schema = response_schema
         self.records: list[ModelCallRecord] = []
 
     def _record(
@@ -216,7 +219,11 @@ class JsonCompletionClient:
         }
         if self.temperature is not None:
             body["temperature"] = self.temperature
-        if self.use_json_mode:
+        if self.response_schema is not None:
+            body["response_format"] = {"type": "json_schema", "json_schema": {
+                "name": self.role, "schema": self._schema_for(user_payload), "strict": True,
+            }}
+        elif self.use_json_mode:
             body["response_format"] = {"type": "json_object"}
         headers = {"Authorization": f"Bearer {self._api_key}"}
 
@@ -291,6 +298,25 @@ class JsonCompletionClient:
                 raise failure from None
 
         raise ModelCallError("MODEL_INVALID_RESPONSE", "Model call did not return a result.")
+
+    def _schema_for(self, payload: dict[str, Any]) -> dict[str, Any]:
+        assert self.response_schema is not None
+        if self.role != "generator":
+            return self.response_schema
+        schema = deepcopy(self.response_schema)
+        generation = payload["generationInput"]
+        props = schema["$defs"]["Question"]["properties"]
+        for name in ("conceptCode", "conceptVersion"):
+            props[name] = {"const": generation[name]}
+        props["learningObjective"] = {"type": "string", "enum": generation["learningObjectives"]}
+        props["sourceIds"]["items"]["enum"] = payload["allowedSourceIds"]
+        choice = schema["$defs"]["Choice"]["properties"]
+        choice["misconceptionType"] = {"enum": [None, *(d["code"] for d in payload["misconceptionDefinitions"])]}
+        constraints = payload.get("generationConstraints")
+        if constraints:
+            props["questionCategory"] = {"const": constraints["questionCategory"]}
+            props["correctChoiceNo"] = {"const": constraints["correctChoiceNo"]}
+        return schema
 
     @staticmethod
     def _parse_response(body: Any) -> dict[str, Any]:

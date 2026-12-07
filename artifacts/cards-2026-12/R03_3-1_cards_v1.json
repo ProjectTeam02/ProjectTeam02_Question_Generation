@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R03",
+  "stageKey": "3-1",
+  "stageTitle": "원금·이자·금리",
+  "assessmentStageId": "S0301",
+  "assessmentConceptRefs": [
+    "C1101"
+  ],
+  "learningObjective": "원금과 기간이 주어졌을 때 한 기간의 이자액과 금리를 대응시킨다.",
+  "cards": [
+    {
+      "authoringCardId": "S0301-AI-C1101",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C1101",
+      "conceptName": "이자와 명목금리",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "금리와 실제 이자는 어떻게 다를까요?",
+          "body": "예금 안내에 ‘연 몇 %’라고 쓰여 있어요. 이 금리만 보고 받을 돈을 바로 알 수 있을까요? 이자액을 구하려면 처음 맡긴 돈과 금리를 적용할 기간도 함께 확인해야 해요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_C1101",
+              "quote": "원금은 처음 빌리거나 맡긴 금액이고, 이자는 약정에 따라 원금 외에 추가로 내거나 받는 금액이다. 한 기간에 적용되는 금리는 그 기간의 이자를 기준 원금으로 나눈 비율이다. 같은 개념을 계산할 때에는 금리가 표시된 기간과 이자가 붙는 기간을 맞춘다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "원금은 돈의 크기, 금리는 비율",
+          "body": "원금은 처음 맡기거나 빌린 돈이고, 이자는 그 돈을 맡겨 받거나 빌려 낼 대가예요. 금리는 정해진 기간에 원금 대비 이자가 얼마나 붙는지를 나타내요. 물가 변화를 반영하지 않고 약정에 표시한 금리는 명목금리예요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_C1101",
+              "quote": "원금은 처음 빌리거나 맡긴 금액이고, 이자는 약정에 따라 원금 외에 추가로 내거나 받는 금액이다. 한 기간에 적용되는 금리는 그 기간의 이자를 기준 원금으로 나눈 비율이다. 같은 개념을 계산할 때에는 금리가 표시된 기간과 이자가 붙는 기간을 맞춘다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 · 20만 원의 1년 이자",
+          "body": "20만 원을 연 5%에 1년 맡기고, 이자를 한 번 받는다고 가정해요. 세금과 수수료가 없으면 1년 이자는 20만 원 × 0.05 = 1만 원이에요. 반대로 이자가 1만 원이면 원금으로 나누어 1만 원 ÷ 20만 원 = 5%라는 1년 금리를 얻어요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_C1101",
+              "quote": "원금 70만 원을 1년간 연 3%로 두고 세금과 비용이 없다면 이자는 21,000원이다. 1년간 같은 21,000원을 받더라도 다른 거래의 원금이 35만 원이라면 그 거래의 연 금리는 6%다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "금리와 기간의 단위를 먼저 맞춰요",
+          "body": "원금에 해당 기간의 금리를 곱하면 그 기간에 붙는 이자액을 구할 수 있어요. 반대로 이자액을 원금으로 나누면 같은 기간의 이자율을 얻어요. ‘연 5%’는 1년 기준이라는 점을 기억해요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_C1101",
+              "quote": "원금은 처음 빌리거나 맡긴 금액이고, 이자는 약정에 따라 원금 외에 추가로 내거나 받는 금액이다. 한 기간에 적용되는 금리는 그 기간의 이자를 기준 원금으로 나눈 비율이다. 같은 개념을 계산할 때에는 금리가 표시된 기간과 이자가 붙는 기간을 맞춘다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R03_LEREN_C1101"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R03_LEREN_C1101",
+      "documentId": "SUP_R03_LEREN_C1101",
+      "title": "원금·이자·기간별 금리",
+      "documentVersion": "sha256:ad02293047500094758e218194b74cf5013725844acef122dc585307b43a8c65",
+      "references": []
+    }
+  ]
+}

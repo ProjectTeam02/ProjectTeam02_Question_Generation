@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R07",
+  "stageKey": "7-2",
+  "stageTitle": "예금과 적금",
+  "assessmentStageId": "S0702",
+  "assessmentConceptRefs": [
+    "S0702:core:1"
+  ],
+  "learningObjective": "납입 시점과 인출 조건에 맞춰 예금·적금 사례를 분류한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0702-AI-S0702-CORE-1",
+      "authoringVersion": 1,
+      "assessmentConceptRef": "S0702:core:1",
+      "conceptName": "예금·적금의 납입 및 인출 조건",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "지금 있는 돈과 앞으로 모을 돈",
+          "body": "이번 주 생활비는 필요할 때 꺼내 쓰고 싶고, 여행비는 몇 달 뒤 쓰려고 모으고 싶어요. 지금 돈을 한꺼번에 맡길 수 있는지, 앞으로 나누어 넣을 것인지, 언제 돈을 찾을지부터 생각해 봐요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_LEREN_DEPOSIT_TYPES",
+              "quote": "언제 납입하는지, 언제 사용할 돈인지, 중간에 인출해야 하는지에 따라 구별하게 한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "언제 넣고 언제 찾는지 비교",
+          "body": "보통예금은 수시로 넣고 찾는 데 쓰는 예금이에요. 정기예금은 목돈을 한 번에 맡겨 정한 기간 동안 두는 방식이에요. 정기적금은 정한 기간 동안 돈을 여러 번 나누어 납입하는 방식이에요. 만기 전에 돈이 필요하면 인출이나 해지가 가능한지 약정에서 확인해요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_LEREN_DEPOSIT_TYPES",
+              "quote": "보통예금은 일상적인 입출금과 자금 보관에 쓰이는 예금이다."
+            },
+            {
+              "sourceId": "SUP_R07_LEREN_DEPOSIT_TYPES",
+              "quote": "정기예금은 한 번에 금액을 맡기고 정해진 기간 동안 예치하는 방식이다. 정기적금은 일정 기간에 걸쳐 금액을 여러 번 나누어 납입하는 방식이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 · 용돈을 맡기는 세 방식",
+          "body": "민서는 가상의 조건을 비교해요. 오늘 넣은 돈을 다음 주에 수시로 꺼낼 수 있는 방식은 보통예금이에요. 여행 예산 6만 원을 한 번에 넣고 3개월 뒤 찾기로 한 방식은 정기예금이에요. 3개월 동안 매달 2만 원씩 납입하고 만기에 찾기로 한 방식은 정기적금이에요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
+              "quote": "요구불예금은 예금자가 필요할 때 자금을 찾을 수 있는 예금이며, 보통예금은 그 사례다."
+            },
+            {
+              "sourceId": "SUP_R07_LEREN_DEPOSIT_TYPES",
+              "quote": "정기예금은 한 번에 금액을 맡기고 정해진 기간 동안 예치하는 방식이다. 정기적금은 일정 기간에 걸쳐 금액을 여러 번 나누어 납입하는 방식이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "분류의 기준은 납입과 인출",
+          "body": "일상적으로 꺼낼 돈인지 보세요. 기간을 정한 경우에는 목돈을 한 번 맡기는지, 여러 차례 나누어 넣는지 확인하세요. 돈이 필요한 날이 만기보다 이르면 인출과 해지 조건도 살펴보세요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_LEREN_DEPOSIT_TYPES",
+              "quote": "언제 납입하는지, 언제 사용할 돈인지, 중간에 인출해야 하는지에 따라 구별하게 한다."
+            },
+            {
+              "sourceId": "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
+              "quote": "실제 중도해지 가능 여부와 이율은 약정에 따라 달라진다. 지출일까지 해지 없이 필요한 금액을 확보하는지와 해지를 통해 확보하는지를 구별한다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R07_LEREN_DEPOSIT_TYPES",
+        "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R07_LEREN_DEPOSIT_TYPES",
+      "documentId": "SUP_R07_LEREN_DEPOSIT_TYPES",
+      "title": "보통예금·정기예금·정기적금 비교 기준",
+      "documentVersion": "sha256:33a09486bec517a5d9a7aaf6ca962ae75a02eff00f278233c76514d946c4c8b5",
+      "references": [
+        {
+          "publisher": "금융위원회",
+          "url": "https://www.fsc.go.kr/no040101?cnId=2259",
+          "locator": "금융생활Talk 1, 예금·적금 설명",
+          "purpose": "HUMAN_REVIEW_ONLY",
+          "policyUrl": "https://fsc.go.kr/ut020104"
+        }
+      ]
+    },
+    {
+      "sourceId": "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
+      "documentId": "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
+      "title": "요구불예금·정기예금·정기적금과 만기 전 자금 사용",
+      "documentVersion": "sha256:77d606a1de198c5238c10a4213d8f9764b7d5d57fd1587523d521ab24b1808ff",
+      "references": [
+        {
+          "publisher": "서울특별시",
+          "title": "서울특별시_금융기관 예금 대출 및 어음 통계",
+          "url": "https://www.data.go.kr/data/15085324/fileData.do",
+          "locator": "공공데이터포털 항목의 용어 설명: 요구불예금·정기예금·정기적금",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+          "license": {
+            "id": "KOGL-TYPE-1",
+            "label": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "attribution": "서울특별시, 서울특별시_금융기관 예금 대출 및 어음 통계, 공공누리 제1유형",
+            "changes": "공개 용어 설명을 한국어 학습용으로 재서술하고 계약 조건은 Leren에서 가상으로 작성했다."
+          }
+        },
+        {
+          "publisher": "금융감독원",
+          "title": "은행업감독업무시행세칙",
+          "url": "https://www.law.go.kr/admRulLsInfoP.do?admRulId=2041117&efYd=0",
+          "locator": "제70조, 약정이율·중도해지이율·만기해지이율 등 공시 항목",
+          "purpose": "HUMAN_REVIEW_ONLY"
+        }
+      ]
+    }
+  ]
+}

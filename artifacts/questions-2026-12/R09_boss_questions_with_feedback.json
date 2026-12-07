@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R09-BOSS-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 9,
     "stageKey": "9-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -40,16 +40,14 @@
       "S0901-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0607",
-      "kdi_dic_887",
-      "bok2026-0435"
+      "SUP_R09_LEREN_C1004"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R09-BOSS-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 9,
     "stageKey": "9-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -88,9 +86,7 @@
       "S0901-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0607",
-      "kdi_dic_887",
-      "bok2026-0435"
+      "SUP_R09_LEREN_C1004"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
@@ -327,7 +323,7 @@
   },
   {
     "authoringQuestionId": "R09-BOSS-008",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 9,
     "stageKey": "9-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -366,16 +362,14 @@
       "S0904-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0477",
-      "SUP_R09_FED_LIQUIDITY",
-      "bok2026-0476"
+      "SUP_R09_FED_LIQUIDITY"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R09-BOSS-009",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 9,
     "stageKey": "9-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -414,16 +408,14 @@
       "S0904-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0477",
-      "SUP_R09_FED_LIQUIDITY",
-      "bok2026-0476"
+      "SUP_R09_FED_LIQUIDITY"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R09-BOSS-010",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 9,
     "stageKey": "9-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -462,9 +454,7 @@
       "S0904-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0477",
-      "SUP_R09_FED_LIQUIDITY",
-      "bok2026-0476"
+      "SUP_R09_FED_LIQUIDITY"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"

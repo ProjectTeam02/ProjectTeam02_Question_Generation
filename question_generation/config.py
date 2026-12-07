@@ -6,6 +6,12 @@ from question_generation.evidence import InlineEvidenceProvider, SnapshotQuestio
 from question_generation.llm import JsonCompletionClient
 from question_generation.service import QuestionGenerationService
 from question_generation.workflow.ports import WorkflowDependencies, WorkflowPolicy
+from schemas.question_generation import BlindResult, ContentResult, GeneratorOutput, Question
+from pydantic import Field
+
+
+class StructuredGeneratorOutput(GeneratorOutput):
+    questions: list[Question] = Field(max_length=10)
 
 
 def _number(name, default, converter):
@@ -26,12 +32,14 @@ def service_from_environment() -> QuestionGenerationService:
         "timeout_seconds": _number("LLM_TIMEOUT_SECONDS", "120", float),
         "max_retries": _number("LLM_MAX_RETRIES", "0", int),
     }
+    structured = os.getenv("LLM_USE_JSON_SCHEMA", "").lower() == "true"
     clients = [
-        JsonCompletionClient(model=os.environ[key], role=role, **arguments)
-        for key, role in (
-            ("QG_MODEL", "generator"),
-            ("QV1_MODEL", "blind"),
-            ("QV2_MODEL", "content"),
+        JsonCompletionClient(model=os.environ[key], role=role, **arguments,
+                             response_schema=shape.model_json_schema() if structured else None)
+        for key, role, shape in (
+            ("QG_MODEL", "generator", StructuredGeneratorOutput),
+            ("QV1_MODEL", "blind", BlindResult),
+            ("QV2_MODEL", "content", ContentResult),
         )
     ]
     return QuestionGenerationService(

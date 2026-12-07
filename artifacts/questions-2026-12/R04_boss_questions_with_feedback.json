@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R04-BOSS-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -38,14 +38,14 @@
       "S0401-C05"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_847"
+      "SUP_R04_LEREN_C1301"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-BOSS-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -83,15 +83,14 @@
       "S0401-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0179",
-      "kdi_dic_1220"
+      "SUP_R04_LEREN_C1302"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-BOSS-003",
-    "authoringVersion": 1,
+    "authoringVersion": 3,
     "topicNo": 4,
     "stageKey": "4-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -128,14 +127,15 @@
       "S0401-C05"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_847"
+      "SUP_R04_LEREN_C1301",
+      "SUP_R04_LEREN_C1302"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-BOSS-004",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -173,15 +173,15 @@
       "S0402-C04"
     ],
     "sourceDocumentIds": [
-      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
-      "bok2026-0179"
+      "SUP_R04_LEREN_C1306",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-BOSS-005",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -219,15 +219,15 @@
       "S0402-C04"
     ],
     "sourceDocumentIds": [
-      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
-      "bok2026-0179"
+      "SUP_R04_LEREN_C1306",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-BOSS-006",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -265,15 +265,15 @@
       "S0402-C04"
     ],
     "sourceDocumentIds": [
-      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
-      "bok2026-0179"
+      "SUP_R04_LEREN_C1306",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-BOSS-007",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -302,7 +302,7 @@
         "feedbackText": "A에서 10%를 한 번만 적용하면 220,000원이에요. A는 두 번째 해의 이자도 찾는 날의 잔액에 더해요."
       }
     ],
-    "explanation": "A는 20만 원에 1.10을 두 번 곱해 242,000원이에요. B는 같은 원금에 1.21을 한 번 곱해 242,000원이에요. 오늘 찾는 두 금액이 같아요.",
+    "explanation": "찾는 날 A의 잔액은 20만 원×1.10×1.10=242,000원이에요. B는 20만 원×1.21=242,000원이므로 두 잔액이 같아요.",
     "difficulty": "MEDIUM",
     "questionCategory": "COMPARISON",
     "evidenceCardIds": [
@@ -311,15 +311,14 @@
       "S0403-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0179",
-      "kdi_dic_1220"
+      "SUP_R04_LEREN_C1303"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-BOSS-008",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -357,15 +356,14 @@
       "S0403-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0179",
-      "kdi_dic_1220"
+      "SUP_R04_LEREN_C1303"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-BOSS-009",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -404,15 +402,15 @@
       "S0404-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
-      "bok2026-0179"
+      "SUP_R04_LEREN_C1304",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-BOSS-010",
-    "authoringVersion": 1,
+    "authoringVersion": 3,
     "topicNo": 4,
     "stageKey": "4-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -434,7 +432,7 @@
       {
         "text": "연 할인율이 5% 이상일 때",
         "isCorrect": false,
-        "feedbackText": "5%를 넘으면 A의 현재가치가 더 커요. 이 범위에는 두 금액이 같은 경계값 5%도 들어 있어요."
+        "feedbackText": "5%에서는 두 지급안의 가치가 같아요. A가 더 크려면 경계값 5%를 빼고, 5%를 초과해야 해요."
       },
       {
         "text": "연 할인율이 5%를 넘을 때",
@@ -451,8 +449,8 @@
       "S0404-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
-      "bok2026-0179"
+      "SUP_R04_LEREN_C1304",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"

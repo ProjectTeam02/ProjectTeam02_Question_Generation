@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R06",
+  "stageKey": "6-3",
+  "stageTitle": "수정 듀레이션",
+  "assessmentStageId": "S0603",
+  "assessmentConceptRefs": [
+    "C1706"
+  ],
+  "learningObjective": "연 1회 복리 채권에서 맥컬리 값을 작은 수익률 변화의 가격 민감도로 바꾼다.",
+  "cards": [
+    {
+      "authoringCardId": "S0603-AI-C1706",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C1706",
+      "conceptName": "수정듀레이션",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "회수 시점에서 가격 민감도로",
+          "body": "맥컬리 듀레이션이 4년을 조금 넘는 채권을 떠올려 보세요. 이 숫자는 평균 회수 시점을 설명해요. 수익률이 변할 때 가격이 얼마나 민감하게 움직이는지 보려면 수익률에 맞춰 그 값을 바꿔요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+              "quote": "수정 듀레이션은 작은 수익률 변화에 따른 가격 민감도를 읽는 데 사용한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "연 1회 복리라면 1 + 연 수익률로 나눠요",
+          "body": "수정 듀레이션은 작은 수익률 변화에 대한 가격의 민감도를 나타내요. 연 1회 복리 채권에서는 맥컬리 듀레이션을 (1 + 연 수익률)로 나눠요. 여기서 연 수익률은 채권 현금흐름을 할인하는 데 쓰는 수익률이고, 백분율로 주어지면 소수로 바꿔 입력해요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+              "quote": "별도의 연 1회 복리 가상 채권에서 맥컬리 듀레이션이 4.2년이고 연 수익률이 5%이면 수정 듀레이션은 4.2 ÷ 1.05 = 4.0이다."
+            },
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_EXAMPLE",
+              "quote": "수정 듀레이션은 작은 수익률 변화에 대한 채권 가격 변화율을 1차로 근사하는 데 쓸 수 있다. 수정 듀레이션이 3이고 같은 기준의 수익률이 0.2%p 상승하는 가상 조건에서 가격 변화율은 −3 × 0.002 = −0.006, 즉 약 −0.6%다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시: 맥컬리 값 4.2년을 바꾸기",
+          "body": "연 1회 복리 채권의 맥컬리 듀레이션이 4.2년, 연 수익률이 5%라고 해 볼게요. 5%를 0.05로 바꿔 4.2 ÷ (1 + 0.05)를 계산하면 수정 듀레이션은 4.0이에요. 이 4.0은 새 만기일을 뜻하지 않고, 작은 수익률 변화에 대한 가격 반응을 구할 때 쓰는 계수예요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+              "quote": "별도의 연 1회 복리 가상 채권에서 맥컬리 듀레이션이 4.2년이고 연 수익률이 5%이면 수정 듀레이션은 4.2 ÷ 1.05 = 4.0이다."
+            },
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+              "quote": "수정 듀레이션은 작은 수익률 변화에 따른 가격 민감도를 읽는 데 사용한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "회수 시점과 민감도의 역할",
+          "body": "맥컬리 듀레이션은 평균 회수 시점을, 수정 듀레이션은 가격 민감도를 말해요. 연 1회 복리 조건에서 맥컬리 값을 가격 민감도로 바꿀 때는 연 수익률을 소수로 써서 (1 + 연 수익률)로 나눠요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+              "quote": "별도의 연 1회 복리 가상 채권에서 맥컬리 듀레이션이 4.2년이고 연 수익률이 5%이면 수정 듀레이션은 4.2 ÷ 1.05 = 4.0이다."
+            },
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+              "quote": "수정 듀레이션은 작은 수익률 변화에 따른 가격 민감도를 읽는 데 사용한다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+        "SUP_R06_LEREN_DURATION_EXAMPLE"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R06_LEREN_DURATION_EXAMPLE",
+      "documentId": "SUP_R06_LEREN_DURATION_EXAMPLE",
+      "title": "수정 듀레이션과 가격 변화의 1차 근사",
+      "documentVersion": "sha256:d8f1f1da4c06fe0a91ce0a7594059062f7c4db1ac84f72073cd74f4f296a802a",
+      "references": [
+        {
+          "publisher": "MIT OpenCourseWare",
+          "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/df418b972d36cd53ae5c375b8af61e53_MIT15_401F08_lec04.pdf#page=36",
+          "locator": "Fixed-Income Securities, PDF 36쪽 부근",
+          "purpose": "HUMAN_REVIEW_ONLY",
+          "policyUrl": "https://www.ocw.mit.edu/pages/privacy-and-terms-of-use/"
+        },
+        {
+          "publisher": "Federal Reserve FEDS",
+          "url": "https://www.federalreserve.gov/pubs/feds/2006/200628/",
+          "locator": "§2.4 Duration and Convexity",
+          "purpose": "HUMAN_REVIEW_ONLY"
+        }
+      ]
+    },
+    {
+      "sourceId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+      "documentId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+      "title": "맥컬리 듀레이션 가중평균과 연 1회 복리 수정값 환산",
+      "documentVersion": "sha256:a021446afae9cb97c3befff1bad9371617428cf17a12b41693a805bf1ff2ab8d",
+      "references": [
+        {
+          "publisher": "Federal Deposit Insurance Corporation (FDIC)",
+          "title": "RMS Manual of Examination Policies, Section 7.1 — Sensitivity to Market Risk",
+          "url": "https://www.fdic.gov/resources/supervision-and-examinations/examination-policies-manual/section7-1.pdf#page=23",
+          "locator": "PDF 23쪽, Macaulay Duration Calculation 및 Modified Duration Calculation",
+          "purpose": "HUMAN_REVIEW_ONLY"
+        }
+      ]
+    }
+  ]
+}

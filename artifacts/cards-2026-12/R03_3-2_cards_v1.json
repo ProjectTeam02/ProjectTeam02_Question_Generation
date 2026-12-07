@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R03",
+  "stageKey": "3-2",
+  "stageTitle": "명목금리와 실질금리",
+  "assessmentStageId": "S0302",
+  "assessmentConceptRefs": [
+    "C1102"
+  ],
+  "learningObjective": "같은 기간의 명목수익과 물가 변화를 비교해 구매력의 증감 방향을 판단한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0302-AI-C1102",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C1102",
+      "conceptName": "실질금리",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "통장 잔액이 늘면 더 많이 살 수 있을까요?",
+          "body": "돈을 맡긴 뒤 통장 잔액이 늘었어요. 같은 기간에 자주 사는 물건의 가격도 올랐다면, 예전과 같은 장바구니를 살 수 있을지 확인해야 해요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_C1102",
+              "quote": "명목금리는 계약과 통장에 금액으로 반영되는 금리다. 같은 기간에 돈의 구매력이 얼마나 바뀌었는지는 예금의 증가 배수를 물가의 증가 배수로 나눠 판단한다. 명목금리에서 물가상승률을 뺀 식은 작은 비율에서 쓰는 근사다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "실질금리는 돈으로 살 수 있는 양을 봐요",
+          "body": "명목금리는 물가 변화를 반영하기 전의 이자율이에요. 실질금리는 그 사이 물가가 달라진 것까지 반영해 돈의 구매력이 어떻게 바뀌었는지를 보여요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_C1102",
+              "quote": "명목금리는 계약과 통장에 금액으로 반영되는 금리다. 같은 기간에 돈의 구매력이 얼마나 바뀌었는지는 예금의 증가 배수를 물가의 증가 배수로 나눠 판단한다. 명목금리에서 물가상승률을 뺀 식은 작은 비율에서 쓰는 근사다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 · 예금은 3%, 물가는 5% 상승",
+          "body": "처음에 10만 원으로 장바구니 한 개를 살 수 있었어요. 가상 예금에 연 3%가 적용돼 1년 뒤 잔액은 10만 3천 원이에요. 세금과 수수료는 없고, 같은 장바구니 가격이 5% 올라 10만 5천 원이 됐다고 가정해요. 예금액은 늘었지만 장바구니 한 개를 살 수 없으므로 구매력은 줄었어요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_C1102",
+              "quote": "세금·수수료 없는 가상 예금이 8%, 같은 기간 물가가 5% 오르면 구매력은 1.08 ÷ 1.05 − 1인 약 2.9% 증가한다. 둘 다 6%라면 구매력은 그대로이며 물가가 더 빨리 오르면 감소한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "같은 기간의 두 비율을 비교해요",
+          "body": "같은 기간에 돈의 증가율이 물가상승률보다 높으면 구매력이 늘어요. 두 비율이 같으면 구매력이 유지되고, 돈의 증가율이 더 낮으면 구매력이 줄어요. 돈의 액수가 늘어도 물가가 더 빠르게 오르면 실질금리는 0보다 낮을 수 있어요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_C1102",
+              "quote": "명목금리는 계약과 통장에 금액으로 반영되는 금리다. 같은 기간에 돈의 구매력이 얼마나 바뀌었는지는 예금의 증가 배수를 물가의 증가 배수로 나눠 판단한다. 명목금리에서 물가상승률을 뺀 식은 작은 비율에서 쓰는 근사다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R03_LEREN_C1102"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R03_LEREN_C1102",
+      "documentId": "SUP_R03_LEREN_C1102",
+      "title": "명목금리와 구매력 변화",
+      "documentVersion": "sha256:a696df14453ed4f437fbf4a2e880ac42f0ff3979af6c988e939453f19000fb5e",
+      "references": []
+    }
+  ]
+}

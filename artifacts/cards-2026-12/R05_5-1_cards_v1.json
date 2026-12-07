@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R05",
+  "stageKey": "5-1",
+  "stageTitle": "채권의 구조와 현금흐름",
+  "assessmentStageId": "S0501",
+  "assessmentConceptRefs": [
+    "C1701"
+  ],
+  "learningObjective": "채권 조건에서 지급 시점별 약정 현금흐름을 읽는다.",
+  "cards": [
+    {
+      "authoringCardId": "S0501-AI-C1701",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C1701",
+      "conceptName": "채권과 약정 현금흐름",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "채권을 사면 언제 돈이 들어올까요?",
+          "body": "채권의 만기일이 3년 후라면, 3년이 지나기 전에는 받을 돈이 없을까요? 이자를 주는 날이 따로 약속되어 있다면 만기가 오기 전에도 돈이 들어올 수 있어요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_LEREN_C1701",
+              "quote": "연 한 번 약정 이자를 지급하는 이표채의 한 해 이자는 액면가에 연 표면금리를 곱해 구한다. 원금을 만기에 전액 상환하는 조건이면 만기에는 마지막 이자와 원금을 함께 받는다. 이미 지난 지급일의 이자는 이후 지급액 합계에 포함되지 않는다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "이자와 원금의 지급일",
+          "body": "일정한 때마다 이자를 주는 채권을 이표채라고 해요. 채권에 적힌 원금은 액면가이고, 표면금리는 액면가를 기준으로 약속한 연간 이자의 비율이에요. 연 1회 지급이면 한 번 받는 이자는 액면가에 표면금리를 곱해 구해요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_LEREN_C1701",
+              "quote": "연 한 번 약정 이자를 지급하는 이표채의 한 해 이자는 액면가에 연 표면금리를 곱해 구한다. 원금을 만기에 전액 상환하는 조건이면 만기에는 마지막 이자와 원금을 함께 받는다. 이미 지난 지급일의 이자는 이후 지급액 합계에 포함되지 않는다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시: 지급일에 받을 돈",
+          "body": "액면가가 10만 원인 3년 만기 채권이 연 4%의 이자를 매년 말 한 번 지급한다고 해 볼게요. 약속대로 지급한다면 연 이자는 10만 원 × 0.04 = 4,000원이에요. 1년 후와 2년 후에는 각각 4,000원, 3년 후에는 마지막 이자에 원금이 더해져 104,000원을 받아요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_LEREN_C1701",
+              "quote": "액면가 50만 원, 연 표면금리 4%, 3년 만기 가상 채권의 연말 이자는 2만 원이다. 첫해 지급 직후 매입하면 남은 약정 현금흐름은 둘째 해의 2만 원과 셋째 해의 52만 원이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "마지막 이자도 세기",
+          "body": "먼저 이자 지급일을 표시하고 각 날짜에 들어오는 이자액을 적어요. 만기에 원금을 함께 주기로 했다면, 그날의 현금흐름에는 마지막 이자와 원금을 모두 넣어요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_LEREN_C1701",
+              "quote": "연 한 번 약정 이자를 지급하는 이표채의 한 해 이자는 액면가에 연 표면금리를 곱해 구한다. 원금을 만기에 전액 상환하는 조건이면 만기에는 마지막 이자와 원금을 함께 받는다. 이미 지난 지급일의 이자는 이후 지급액 합계에 포함되지 않는다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R05_LEREN_C1701"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R05_LEREN_C1701",
+      "documentId": "SUP_R05_LEREN_C1701",
+      "title": "이표채가 약속하는 지급액과 날짜",
+      "documentVersion": "sha256:1fac71e54cd8c24cd478de93302b69275dae226558eade5fbf49edeb8676504d",
+      "references": [
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "Bonds and the Yield Curve",
+          "url": "https://www.rba.gov.au/education/resources/explainers/bonds-and-the-yield-curve.html",
+          "locator": "What are bonds and how do they work?",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.rba.gov.au/copyright/",
+          "license": {
+            "id": "CC BY 4.0",
+            "url": "https://www.rba.gov.au/copyright/",
+            "attribution": "Source: Reserve Bank of Australia (2024)",
+            "changes": "일반 원리를 한국어로 재작성했다. 상황과 수치는 Leren에서 작성했다."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -6,7 +6,7 @@
       "version": 1,
       "name": "경제학과 모형",
       "sourceIds": [
-        "EXP_SRC_OPENSTAX_MODELS"
+        "EXP_SRC_LEREN_MODEL"
       ],
       "objectives": [
         "경제 모형이 가정 아래 현실의 핵심 관계를 단순화한다는 점을 설명한다."
@@ -35,7 +35,7 @@
       "version": 1,
       "name": "희소성",
       "sourceIds": [
-        "bok2026-0161"
+        "EXP_SRC_LEREN_SCARCITY"
       ],
       "objectives": [
         "희소성이 원하는 모든 용도를 동시에 충족하기에는 자원이 제한된 상태임을 구분한다.",
@@ -65,8 +65,7 @@
       "version": 1,
       "name": "기회비용",
       "sourceIds": [
-        "bok2026-0161",
-        "kdi_dic_733"
+        "EXP_SRC_LEREN_OPPORTUNITY"
       ],
       "objectives": [
         "선택으로 포기한 대안 중 최선의 가치를 기회비용으로 구분한다.",
@@ -96,8 +95,7 @@
       "version": 1,
       "name": "매몰비용",
       "sourceIds": [
-        "bok2026-0228",
-        "kdi_dic_1018"
+        "EXP_SRC_LEREN_SUNK"
       ],
       "objectives": [
         "회수할 수 없는 과거 지출과 앞으로 달라지는 비용을 구분한다.",
@@ -127,7 +125,7 @@
       "version": 1,
       "name": "합리적 선택",
       "sourceIds": [
-        "kdi_dic_3033"
+        "EXP_SRC_LEREN_RATIONAL"
       ],
       "objectives": [
         "주어진 목적과 제약에서 편익과 비용을 함께 비교하는 합리적 선택을 구분한다."
@@ -156,9 +154,7 @@
       "version": 1,
       "name": "한계적 사고",
       "sourceIds": [
-        "EXP_SRC_OPENSTAX_MARGINAL",
-        "kdi_dic_2816",
-        "kdi_dic_2817"
+        "EXP_SRC_LEREN_MARGINAL"
       ],
       "objectives": [
         "전체나 평균이 아니라 추가 선택에 따른 편익과 비용을 비교하는 한계적 사고를 구분한다.",
@@ -188,7 +184,7 @@
       "version": 1,
       "name": "유인",
       "sourceIds": [
-        "EXP_SRC_STLOUIS_INCENTIVES"
+        "EXP_SRC_LEREN_INCENTIVE"
       ],
       "objectives": [
         "보상이나 불이익이 행동의 편익과 비용을 바꾸는 유인을 구분한다.",

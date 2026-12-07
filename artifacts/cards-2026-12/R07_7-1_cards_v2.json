@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R07",
+  "stageKey": "7-1",
+  "stageTitle": "은행의 역할",
+  "assessmentStageId": "S0701",
+  "assessmentConceptRefs": [
+    "C1002",
+    "C1003"
+  ],
+  "learningObjective": "예금자·차입자·은행의 상환 약속을 구분해 금융중개를 설명한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0701-AI-C1002",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C1002",
+      "conceptName": "예금과 대출",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "같은 은행에 간 두 사람",
+          "body": "한 사람은 당장 쓸 계획이 없는 돈을 은행에 맡겨요. 다른 사람은 장비를 마련할 돈이 필요해 은행에서 빌려요. 은행은 첫 사람에게 돈을 받고, 둘째 사람에게 자금을 빌려줘요. 누구와 어떤 거래를 했는지 구분해 봐요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_LEREN_C1002",
+              "quote": "예금은 고객이 은행에 돈을 맡기는 거래이며, 지급 의무를 지는 쪽은 은행이다. 은행이 돈을 빌려주는 대출 약정에서는 차입자가 원금과 약정 이자를 은행에 갚는다. 두 거래는 상대와 의무가 각자 정해져 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "돈을 맡기면 예금, 빌리면 대출",
+          "body": "고객이 돈을 은행에 맡기는 거래는 예금이에요. 돈을 빌리려는 고객에게 은행이 자금을 내주는 거래는 대출이에요. 두 거래를 비교할 때 고객과 은행 사이에서 처음 돈이 어느 방향으로 움직이는지 살펴보세요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_LEREN_C1002",
+              "quote": "예금은 고객이 은행에 돈을 맡기는 거래이며, 지급 의무를 지는 쪽은 은행이다. 은행이 돈을 빌려주는 대출 약정에서는 차입자가 원금과 약정 이자를 은행에 갚는다. 두 거래는 상대와 의무가 각자 정해져 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 · 맡긴 돈과 빌린 돈 돌려주기",
+          "body": "서윤은 은행에 돈을 맡기고 약정한 날에 돌려받기로 했어요. 도윤은 같은 은행에서 장비값을 빌리고 약정한 날에 갚기로 했어요. 예금 약속에서는 은행이 서윤에게 돌려줘요. 대출 약속에서는 도윤이 은행에 갚아요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_LEREN_C1002",
+              "quote": "한 손님이 40만 원을 예금하고 다른 손님이 같은 은행에서 40만 원을 대출받아도, 금액만으로 둘 사이에 갚을 의무가 생기지 않는다. 예금주는 은행에 예금을 청구하고 차입자는 은행에 대출을 갚는다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "약속을 한 쪽 찾기",
+          "body": "예금에서는 고객이 맡긴 돈을 은행이 약속에 따라 돌려줘요. 대출에서는 은행에서 돈을 빌린 차입자가 약속에 따라 은행에 갚아요. 상황을 읽고 돈을 맡긴 사람과 빌린 사람을 먼저 찾으세요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_LEREN_C1002",
+              "quote": "예금은 고객이 은행에 돈을 맡기는 거래이며, 지급 의무를 지는 쪽은 은행이다. 은행이 돈을 빌려주는 대출 약정에서는 차입자가 원금과 약정 이자를 은행에 갚는다. 두 거래는 상대와 의무가 각자 정해져 있다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R07_LEREN_C1002"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    },
+    {
+      "authoringCardId": "S0701-AI-C1003",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "C1003",
+      "conceptName": "신용과 금융중개",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "은행이 연결하는 두 거래",
+          "body": "가게 주인이 돈을 빌리려 하고, 다른 손님은 당장 쓰지 않을 돈을 맡기려 해요. 은행은 두 손님을 각각 만나 거래해요. 누구와 어떤 약속을 맺는지 보면 은행이 자금의 흐름을 연결하는 역할을 이해할 수 있어요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_LEREN_C1003",
+              "quote": "은행은 예금자에게 자금을 맡길 수단을 제공하고 차입자에게 필요한 자금을 빌려주는 방식으로 금융중개를 한다. 은행은 각 고객과 별도의 약정을 맺고 지급과 상환을 관리한다. 예금 기간과 대출 기간은 서로 다를 수 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "금융중개와 갚겠다는 약속",
+          "body": "은행은 예금을 받고 대출을 제공해 돈을 맡기려는 사람과 돈을 빌리려는 사람을 연결해요. 이 역할을 금융중개라고 해요. 다음 가상 사례에서는 은행이 빌려준 돈을 차입자가 약속대로 갚는 조건을 살펴봐요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_LEREN_C1003",
+              "quote": "은행은 예금자에게 자금을 맡길 수단을 제공하고 차입자에게 필요한 자금을 빌려주는 방식으로 금융중개를 한다. 은행은 각 고객과 별도의 약정을 맺고 지급과 상환을 관리한다. 예금 기간과 대출 기간은 서로 다를 수 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 · 각각의 약속 상대",
+          "body": "가게 주인 민서는 은행에 장비 구입 자금을 빌리고 매달 갚기로 했어요. 다른 고객 유진은 수시로 찾을 수 있는 조건으로 은행에 돈을 맡겼어요. 이 약속에서는 은행이 유진의 예금을 돌려주는 상대이고, 민서가 대출금을 갚을 상대도 은행이에요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_LEREN_C1003",
+              "quote": "수시로 찾을 수 있는 예금을 받은 은행이 상점에 1년 만기 설비 대출을 했어도 이는 금융중개다. 예금자에게 지급할 약속과 상점에서 원리금을 받아야 하는 약속의 조건을 각각 관리한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "돈을 갚을 상대 확인",
+          "body": "금융중개 장면에서는 은행이 예금을 받는 거래와 대출을 내주는 거래를 찾아요. 두 거래는 각각 은행과 맺은 약속이에요. 가상 사례에서 예금자가 맡긴 특정 금액이 차입자에게 빌려준 돈과 일대일로 연결되는 것은 아니에요. 누가 누구에게 돌려주기로 했는지는 약속마다 확인하세요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_LEREN_C1003",
+              "quote": "은행은 예금자에게 자금을 맡길 수단을 제공하고 차입자에게 필요한 자금을 빌려주는 방식으로 금융중개를 한다. 은행은 각 고객과 별도의 약정을 맺고 지급과 상환을 관리한다. 예금 기간과 대출 기간은 서로 다를 수 있다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R07_LEREN_C1003"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R07_LEREN_C1002",
+      "documentId": "SUP_R07_LEREN_C1002",
+      "title": "은행 예금과 대출의 약속",
+      "documentVersion": "sha256:e90527252f305ead4b4dfacec9a01e4d02ab32bdeda2e6f494783c248a859f64",
+      "references": []
+    },
+    {
+      "sourceId": "SUP_R07_LEREN_C1003",
+      "documentId": "SUP_R07_LEREN_C1003",
+      "title": "은행의 금융중개와 거래 상대",
+      "documentVersion": "sha256:77d55486dcfa7c58d0d359c9dbd237131b0b979e05df4b453a44a97a63dc47c8",
+      "references": [
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "What is Money?",
+          "url": "https://www.rba.gov.au/education/resources/explainers/what-is-money.html",
+          "locator": "How is money created?",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.rba.gov.au/copyright/",
+          "license": {
+            "id": "CC BY 4.0",
+            "url": "https://www.rba.gov.au/copyright/",
+            "attribution": "Source: Reserve Bank of Australia (accessed 2026-12-07)",
+            "changes": "일반 원리를 한국어로 재작성했다. 상황과 수치는 Leren에서 작성했다."
+          }
+        }
+      ]
+    }
+  ]
+}

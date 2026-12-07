@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R01-S0101-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-1",
     "target": "NORMAL_SLOT",
@@ -39,14 +39,14 @@
       "S0101-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0161"
+      "SUP_R01_LEREN_OPPORTUNITY_COST"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-S0101-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-1",
     "target": "NORMAL_SLOT",
@@ -76,7 +76,7 @@
         "isCorrect": true
       }
     ],
-    "explanation": "정원 가꾸기를 골라 포기한 대안은 만화 그리기 8점과 편지 쓰기 5점이에요. 그중 가장 가치 있는 만화 그리기의 8점이 기회비용이에요.",
+    "explanation": "정원 가꾸기를 선택하면 만화 그리기(8점)와 편지 쓰기(5점)를 포기해요. 그중 가장 가치 있는 대안은 만화 그리기이므로, 그 만족도인 8점이 기회비용이에요.",
     "difficulty": "EASY",
     "questionCategory": "SCENARIO",
     "evidenceCardIds": [
@@ -84,14 +84,14 @@
       "S0101-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0161"
+      "SUP_R01_LEREN_OPPORTUNITY_COST"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-S0101-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-1",
     "target": "NORMAL_SLOT",
@@ -128,15 +128,14 @@
       "S0101-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0161",
-      "kdi_dic_733"
+      "SUP_R01_LEREN_OPPORTUNITY_COST"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-S0102-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-2",
     "target": "NORMAL_SLOT",
@@ -174,15 +173,14 @@
       "S0102-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0710",
-      "bok2026-0712"
+      "SUP_R01_LEREN_C0105"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-S0102-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-2",
     "target": "NORMAL_SLOT",
@@ -220,16 +218,14 @@
       "S0102-C04"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_3033",
-      "bok2026-0710",
-      "bok2026-0712"
+      "SUP_R01_LEREN_C0105"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-S0102-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-2",
     "target": "NORMAL_SLOT",
@@ -267,14 +263,14 @@
       "S0102-C05"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_3033"
+      "SUP_R01_LEREN_C0104"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-S0103-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-3",
     "target": "NORMAL_SLOT",
@@ -312,15 +308,14 @@
       "S0103-C05"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_609",
-      "kdi_dic_1618"
+      "SUP_R01_LEREN_C0203"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-S0103-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-3",
     "target": "NORMAL_SLOT",
@@ -357,15 +352,14 @@
       "S0103-C03"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_609",
-      "kdi_dic_1618"
+      "SUP_R01_LEREN_C0203"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-S0103-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-3",
     "target": "NORMAL_SLOT",
@@ -404,7 +398,7 @@
       "S0103-C04"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_609"
+      "SUP_R01_LEREN_C0203"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"

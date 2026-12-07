@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R08",
+  "stageKey": "8-4",
+  "stageTitle": "결제 방식과 위험",
+  "assessmentStageId": "S0804",
+  "assessmentConceptRefs": [
+    "S0804:core:1"
+  ],
+  "learningObjective": "두 은행의 지급 시점과 상계 방식을 보고 유동성 부담과 미결제 노출을 구별한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0804-AI-S0804-CORE-1",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "S0804:core:1",
+      "conceptName": "결제 방식과 결제위험",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "지금 한 건씩 보낼까요, 나중에 차액만 보낼까요?",
+          "body": "가상 상황이에요. 두 은행에 서로 보낼 돈이 있어요. 건마다 바로 보내는 방식과 서로의 지급액을 맞춰 빼고 남은 돈을 나중에 보내는 방식이 있어요. 어떤 방식에서 지금 자금이 더 필요하고, 어떤 방식에서 결제를 기다려야 할까요?",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R08_LEREN_S0804_CORE_1",
+              "quote": "건별 총액결제는 각 지급을 전액 처리하므로 지급 시점마다 결제에 쓸 자금이 필요하다. 이연차액결제에서는 나중의 시각에 받을 돈과 보낼 돈을 상계해 차액을 결제한다. 결제가 끝나기 전에 예정 자금이 들어오지 않으면 유동성 부담이나 미결제 노출이 생길 수 있다. 그 사실만으로 실제 손실액을 알 수는 없다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "결제에 쓸 돈과 기다리는 동안의 위험",
+          "body": "실시간총액결제는 각 지급을 바로 이체하므로 지급할 때마다 해당 금액을 마련해야 해요. 이연차액결제는 일정 기간의 양방향 지급액을 상계해 나중에 차액만 이체하므로 이체에 필요한 자금을 줄일 수 있어요. 최종 결제 전까지는 지급이 끝나지 않아 상대방이 의무를 이행하지 못할 위험에 노출돼요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R08_LEREN_S0804_CORE_1",
+              "quote": "건별 총액결제는 각 지급을 전액 처리하므로 지급 시점마다 결제에 쓸 자금이 필요하다. 이연차액결제에서는 나중의 시각에 받을 돈과 보낼 돈을 상계해 차액을 결제한다. 결제가 끝나기 전에 예정 자금이 들어오지 않으면 유동성 부담이나 미결제 노출이 생길 수 있다. 그 사실만으로 실제 손실액을 알 수는 없다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시. 오전에 80만 원, 오후에 60만 원",
+          "body": "가은행은 오전에 나은행으로 80만 원을, 나은행은 오후에 가은행으로 60만 원을 보내기로 했어요. 다른 거래가 없다면 실시간총액결제에서 가은행은 오전 지급 때 80만 원이 필요해요. 두 건을 모아 저녁에 이연차액결제한다면 가은행이 보낼 차액은 80만 원에서 60만 원을 뺀 20만 원이에요. 이 방식에서는 저녁에 결제가 끝날 때까지 미결제 상태가 남아요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R08_LEREN_S0804_CORE_1",
+              "quote": "가은행이 오전에 8억 원을 보내고 오후에 5억 원을 받는 두 건을 생각한다. 즉시 결제하면 오전에 8억 원이 필요하고, 두 건을 저녁에 상계하면 가은행이 3억 원을 지급한다. 다른 예로 아침 잔액 4억 원에서 오전에 3억 원이 실제 입금되면 오후 6억 원 지급 전 잔액은 7억 원이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "필요한 금액과 결제가 끝나는 시점",
+          "body": "결제유동성 부담은 누가 언제 얼마를 마련해야 하는지로 비교해요. 미결제 노출은 지급 지시 이후 최종 결제까지 기다리는 동안 남는 위험이에요. 상계로 지급할 차액이 작아져도 결제 때까지 위험은 남아요. 결제가 늦어진 경우에도 나중에 지급될 수 있으므로, 지연만으로 실제 손실이나 손실액을 확정할 수는 없어요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R08_LEREN_S0804_CORE_1",
+              "quote": "건별 총액결제는 각 지급을 전액 처리하므로 지급 시점마다 결제에 쓸 자금이 필요하다. 이연차액결제에서는 나중의 시각에 받을 돈과 보낼 돈을 상계해 차액을 결제한다. 결제가 끝나기 전에 예정 자금이 들어오지 않으면 유동성 부담이나 미결제 노출이 생길 수 있다. 그 사실만으로 실제 손실액을 알 수는 없다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R08_LEREN_S0804_CORE_1"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R08_LEREN_S0804_CORE_1",
+      "documentId": "SUP_R08_LEREN_S0804_CORE_1",
+      "title": "총액결제·차액결제와 결제 유동성",
+      "documentVersion": "sha256:f5d79c298d7e632e3c7fff233747ec522a8cce4ffcbef6445aa57e487f6b7d14",
+      "references": [
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "Glossary",
+          "url": "https://www.rba.gov.au/glossary/",
+          "locator": "Deferred Net Settlement System",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.rba.gov.au/copyright/",
+          "license": {
+            "id": "CC BY 4.0",
+            "url": "https://www.rba.gov.au/copyright/",
+            "attribution": "Source: Reserve Bank of Australia (accessed 2026-12-07)",
+            "changes": "일반 원리를 한국어로 재작성했다. 상황과 수치는 Leren에서 작성했다."
+          }
+        },
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "About RITS",
+          "url": "https://www.rba.gov.au/payments-and-infrastructure/rits/about.html",
+          "locator": "Real-time Gross Settlement; Exchange Settlement Accounts; Batch Settlement",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.rba.gov.au/copyright/",
+          "license": {
+            "id": "CC BY 4.0",
+            "url": "https://www.rba.gov.au/copyright/",
+            "attribution": "Source: Reserve Bank of Australia (accessed 2026-12-07)",
+            "changes": "일반 원리를 한국어로 재작성했다. 상황과 수치는 Leren에서 작성했다."
+          }
+        },
+        {
+          "publisher": "Board of Governors of the Federal Reserve System",
+          "title": "Payment System Risk",
+          "url": "https://www.federalreserve.gov/paymentsystems/psr_about.htm",
+          "locator": "Payment System Risk, purpose and scope",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.federalreserve.gov/disclaimer.htm",
+          "license": {
+            "id": "Federal Reserve Board public-domain material",
+            "url": "https://www.federalreserve.gov/disclaimer.htm",
+            "attribution": "Source: Board of Governors of the Federal Reserve System (2023)",
+            "changes": "일반 원리를 한국어로 재작성했다. 상황과 수치는 Leren에서 작성했다."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -120,7 +120,7 @@ class SupplementSource(ContractModel):
     publisher: str
     sourceSection: str
     checkedOn: str
-    textKind: Literal["KOREAN_EDITORIAL_SUMMARY"]
+    textKind: Literal["KOREAN_EDITORIAL_SUMMARY", "LEREN_ORIGINAL_MATERIAL"]
     reviewStatus: Literal["ASSISTANT_CURATED_NOT_HUMAN_REVIEWED"]
     experimentUse: Literal[True]
     productionApproved: Literal[False]
@@ -197,7 +197,11 @@ def prepare_topic(config: Path, data_dir: Path) -> PreparedTopic:
     selected = {s for code in concepts for s in concepts[code].sourceIds}
     sources, origins, dataset_hashes = {}, {}, {}
     all_ids = set()
-    for dataset, filename in (("kdi", "kdi_terms.json"), ("bok", "bok_terms_2026.json")):
+    for dataset, prefix, filename in (
+        ("kdi", "kdi_", "kdi_terms.json"), ("bok", "bok", "bok_terms_2026.json"),
+    ):
+        if not any(source_id.startswith(prefix) for source_id in selected):
+            continue
         path = data_dir / filename
         checksum = hashlib.sha256(path.read_bytes()).hexdigest()
         dataset_hashes[dataset] = checksum

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R02",
+  "stageKey": "2-3",
+  "stageTitle": "구매력",
+  "assessmentStageId": "S0203",
+  "assessmentConceptRefs": [
+    "C0705"
+  ],
+  "learningObjective": "돈으로 살 수 있는 양이 소득과 가격 변화에 따라 어떻게 달라지는지 판단한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0203-AI-C0705",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "C0705",
+      "conceptName": "구매력",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "용돈이 늘면 전보다 더 살 수 있을까요?",
+          "body": "용돈이 늘었어도 먹거나 쓰는 물건의 가격이 용돈보다 더 큰 비율로 오르면 살 수 있는 양이 줄 수 있어요. 가진 돈의 액수와 그 돈으로 살 수 있는 양을 나눠 살펴봐요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0705",
+              "quote": "구매력은 주어진 돈으로 살 수 있는 재화나 서비스의 양이다. 판매 단위가 하나씩이면 예산을 단가로 나눠 살 수 있는 최대 정수 개수를 구한다. 예산과 가격이 같은 비율로 움직이면 동일한 품목의 구매 가능량은 같다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "구매력은 같은 돈으로 살 수 있는 양",
+          "body": "구매력은 주어진 돈으로 재화와 서비스를 얼마나 살 수 있는지를 뜻해요. 같은 돈을 가지고 있을 때 가격이 오르면 구매력이 낮아져요. 소득과 가격이 함께 달라지면 금액만 보고 결론 내릴 수 없어요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0705",
+              "quote": "구매력은 주어진 돈으로 살 수 있는 재화나 서비스의 양이다. 판매 단위가 하나씩이면 예산을 단가로 나눠 살 수 있는 최대 정수 개수를 구한다. 예산과 가격이 같은 비율로 움직이면 동일한 품목의 구매 가능량은 같다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 | 용돈으로 살 수 있는 간식",
+          "body": "간식용 용돈이 6,000원이고 간식 한 개가 1,000원이라면 최대 6개를 살 수 있어요. 이후 용돈이 8,000원, 간식값이 한 개에 2,000원이 되면 최대 4개예요. 용돈 액수는 늘었지만 이 간식에 대한 구매력은 낮아졌어요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0705",
+              "quote": "용돈 18,000원으로 3,000원짜리 입장권을 여섯 장 살 수 있다. 용돈이 21,000원으로 늘어도 입장권이 3,500원으로 오르면 여전히 여섯 장이다. 여러 물건에 대한 구매력을 말할 때는 어떤 묶음과 시점을 비교하는지 확인한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "같은 금액인지, 달라진 소득인지 확인해요",
+          "body": "한 품목이라면 시점별로 쓸 수 있는 돈을 그때의 단가로 나눠요. 금액이 그대로이고 가격이 오르면 그 돈의 구매력은 줄어요. 소득과 가격이 같은 비율로 오르면 늘어난 소득으로 살 수 있는 양은 그대로예요. 전반적인 구매력을 비교하려면 전반적인 물가 변화도 함께 봐요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0705",
+              "quote": "구매력은 주어진 돈으로 살 수 있는 재화나 서비스의 양이다. 판매 단위가 하나씩이면 예산을 단가로 나눠 살 수 있는 최대 정수 개수를 구한다. 예산과 가격이 같은 비율로 움직이면 동일한 품목의 구매 가능량은 같다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R02_LEREN_C0705"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R02_LEREN_C0705",
+      "documentId": "SUP_R02_LEREN_C0705",
+      "title": "지출 가능 금액과 구매력",
+      "documentVersion": "sha256:7bab3366dd7171ece2168931269508c5a4cf9446276ec047cda412c5e55f0f95",
+      "references": []
+    }
+  ]
+}

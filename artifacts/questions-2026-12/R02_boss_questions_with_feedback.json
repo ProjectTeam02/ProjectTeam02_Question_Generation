@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R02-BOSS-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -38,15 +38,14 @@
       "S0201-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0243",
-      "bok2026-0347"
+      "SUP_R02_LEREN_C0701"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-BOSS-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -84,16 +83,14 @@
       "S0201-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0347",
-      "bok2026-0243",
-      "SUP_R02_KOSIS_CPI_REGIONAL_202407"
+      "SUP_R02_LEREN_C0702"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-BOSS-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -131,16 +128,14 @@
       "S0201-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0347",
-      "bok2026-0243",
-      "SUP_R02_KOSIS_CPI_REGIONAL_202407"
+      "SUP_R02_LEREN_C0702"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-BOSS-004",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -169,7 +164,7 @@
         "feedbackText": "15와 13은 지수가 오른 포인트예요. 퍼센트 변화율은 각각의 출발 지수에 대한 비율로 구해요."
       }
     ],
-    "explanation": "가는 (117−104)÷104×100=12.5%이고 나는 (135−120)÷120×100=12.5%예요. 지수가 오른 폭은 달라도 각자 처음 수준 대비 상승률은 같아요.",
+    "explanation": "가 지역의 상승률은 (117−104)÷104×100=12.5%, 나 지역의 상승률은 (135−120)÷120×100=12.5%예요. 지수가 오른 폭은 달라도 각 지역의 출발점에 비해 오른 비율은 같아요.",
     "difficulty": "MEDIUM",
     "questionCategory": "COMPARISON",
     "evidenceCardIds": [
@@ -177,15 +172,14 @@
       "S0202-C02"
     ],
     "sourceDocumentIds": [
-      "bok2026-0347",
-      "bok2026-0209"
+      "SUP_R02_LEREN_C0703"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-BOSS-005",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -222,16 +216,14 @@
       "S0202-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0209",
-      "bok2026-0504",
-      "bok2026-0211"
+      "SUP_R02_LEREN_C0704"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-BOSS-006",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -268,15 +260,14 @@
       "S0202-C02"
     ],
     "sourceDocumentIds": [
-      "bok2026-0347",
-      "bok2026-0209"
+      "SUP_R02_LEREN_C0703"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-BOSS-007",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -314,15 +305,14 @@
       "S0203-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0405",
-      "kdi_dic_2907"
+      "SUP_R02_LEREN_C0705"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-BOSS-008",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -360,15 +350,14 @@
       "S0203-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0405",
-      "kdi_dic_2907"
+      "SUP_R02_LEREN_C0705"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-BOSS-009",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -407,16 +396,14 @@
       "S0204-C05"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_1309",
-      "bok2026-0353",
-      "bok2026-0298"
+      "SUP_R02_LEREN_C0706"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-BOSS-010",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -455,9 +442,7 @@
       "S0204-C05"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_1309",
-      "bok2026-0353",
-      "bok2026-0298"
+      "SUP_R02_LEREN_C0706"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"

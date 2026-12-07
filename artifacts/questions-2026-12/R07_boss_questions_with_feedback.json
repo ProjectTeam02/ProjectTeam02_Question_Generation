@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R07-BOSS-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -38,14 +38,14 @@
       "S0701-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0435"
+      "SUP_R07_LEREN_C1002"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R07-BOSS-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -83,7 +83,7 @@
       "S0701-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0435"
+      "SUP_R07_LEREN_C1003"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
@@ -184,7 +184,7 @@
   },
   {
     "authoringQuestionId": "R07-BOSS-005",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -223,15 +223,15 @@
       "S0703-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE",
-      "bok2026-0179"
+      "SUP_R07_LEREN_S0703_CORE_1",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R07-BOSS-006",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -270,15 +270,15 @@
       "S0703-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE",
-      "bok2026-0179"
+      "SUP_R07_LEREN_S0703_CORE_1",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R07-BOSS-007",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -317,15 +317,15 @@
       "S0703-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE",
-      "bok2026-0179"
+      "SUP_R07_LEREN_S0703_CORE_1",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R07-BOSS-008",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -363,15 +363,15 @@
       "S0704-C04"
     ],
     "sourceDocumentIds": [
-      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
-      "bok2026-0476"
+      "SUP_R07_LEREN_S0704_CORE_1",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R07-BOSS-009",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -409,15 +409,15 @@
       "S0704-C04"
     ],
     "sourceDocumentIds": [
-      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
-      "bok2026-0476"
+      "SUP_R07_LEREN_S0704_CORE_1",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R07-BOSS-010",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -455,8 +455,8 @@
       "S0704-C04"
     ],
     "sourceDocumentIds": [
-      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
-      "bok2026-0476"
+      "SUP_R07_LEREN_S0704_CORE_1",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"

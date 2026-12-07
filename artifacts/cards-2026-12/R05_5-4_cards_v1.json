@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R05",
+  "stageKey": "5-4",
+  "stageTitle": "금리와 채권가격",
+  "assessmentStageId": "S0504",
+  "assessmentConceptRefs": [
+    "C1704"
+  ],
+  "learningObjective": "지급액이 고정된 채권에서 요구수익률과 가격의 반대 방향을 설명한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0504-AI-C1704",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C1704",
+      "conceptName": "금리와 채권가격",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "지급 약속이 그대로인데 가격이 바뀔까요?",
+          "body": "이미 발행된 고정금리 채권의 이자와 원금이 그대로라고 해 볼게요. 새 매수자가 이전보다 높은 수익률을 요구한다면, 같은 돈을 받기 위해 오늘 내려고 하는 가격은 어떻게 달라질까요?",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_SEC_BOND_YTM",
+              "quote": "약정 지급액과 지급 시점이 같은 현금흐름을 전제로 하면 더 낮은 매입가격은 더 높은 만기수익률에 대응한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "더 높은 요구수익률, 더 낮은 가격",
+          "body": "받기로 한 금액과 날짜를 고정하면 요구수익률이 높을수록 미래의 지급액을 더 큰 비율로 할인해요. 그 결과 현재가치와 채권가격이 내려가요. 요구수익률이 낮아지면 같은 지급액의 현재가치와 가격은 올라가요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_SEC_BOND_YTM",
+              "quote": "약정 지급액과 지급 시점이 같은 현금흐름을 전제로 하면 더 낮은 매입가격은 더 높은 만기수익률에 대응한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시: 같은 지급액, 달라진 가격",
+          "body": "눈앞의 채권이 1년 뒤 110,000원을 한 번 지급한다고 해 볼게요. 연 요구수익률이 10%면 오늘 가치는 110,000 ÷ 1.10 = 100,000원이에요. 요구수익률을 5%로 낮추면 110,000 ÷ 1.05 ≈ 104,762원이에요. 받을 돈 110,000원은 그대로인데 할인율이 낮아져 오늘 가격이 높아졌어요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_SEC_BOND_YTM",
+              "quote": "약정 지급액과 지급 시점이 같은 현금흐름을 전제로 하면 더 낮은 매입가격은 더 높은 만기수익률에 대응한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "먼저 고정된 것을 확인해요",
+          "body": "먼저 약정 지급액과 시점이 같은지 확인해요. 같다면 요구수익률이 오를 때 채권가격은 내려가고, 요구수익률이 내릴 때는 가격이 올라가요. 비교하는 동안 약정 이자와 원금은 그대로 두어요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_SEC_BOND_YTM",
+              "quote": "약정 지급액과 지급 시점이 같은 현금흐름을 전제로 하면 더 낮은 매입가격은 더 높은 만기수익률에 대응한다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R05_SEC_BOND_YTM"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R05_SEC_BOND_YTM",
+      "documentId": "SUP_R05_SEC_BOND_YTM",
+      "title": "같은 현금흐름을 가진 채권의 가격과 만기수익률",
+      "documentVersion": "sha256:42ec2076fbffe9d7c1801a088253c101523df923f7b62adb7be74dea31e99960",
+      "references": [
+        {
+          "publisher": "U.S. Securities and Exchange Commission",
+          "url": "https://www.sec.gov/investor/pubs/ib_corporatebonds.pdf#page=3",
+          "locator": "Investor Bulletin: What Are Corporate Bonds?, PDF 3쪽",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.sec.gov/about/privacy-information",
+          "title": "Investor Bulletin: What Are Corporate Bonds?",
+          "license": {
+            "id": "SEC_PUBLIC_INFORMATION",
+            "url": "https://www.sec.gov/about/privacy-information",
+            "attribution": "Source: U.S. Securities and Exchange Commission, Investor Bulletin: What Are Corporate Bonds?",
+            "changes": "기관 비교표의 수치를 유지하고 본문은 한국어 학습용으로 재서술했다."
+          },
+          "htmlUrl": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"
+        }
+      ]
+    }
+  ]
+}

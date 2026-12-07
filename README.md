@@ -12,7 +12,7 @@ Leren 학습 문항을 작성하고 독립적으로 검증하는 Python 프로�
 | `artifacts/questions-2026-12/` | 9개 영역의 작성 산출물, 일반 108문항·보스 후보 90문항. 파일별 개수와 SHA-256은 [manifest.json](artifacts/questions-2026-12/manifest.json)에 기록 |
 | [STAGE_RUNNER_README.txt](STAGE_RUNNER_README.txt) | 배치 준비·실행·재개 참고. 이전 실행 결과를 재개하려면 팀의 해당 실행 디렉터리를 사용 |
 
-작성 산출물은 백엔드 전달용 JSON입니다. 원래 파일의 `reviewStatus`와 `licenseReviewStatus`를 유지했으며, 운영 DB에서의 현재 승인·공개 상태는 백엔드에서 확인합니다. 예비 문항 전용 자료는 별도 제작·검수합니다.
+작성 산출물은 백엔드 전달용 JSON입니다. [연결한 근거와 등록 상태](artifacts/evidence-2026-12/README.md)를 함께 확인할 수 있습니다. 원래 파일의 `reviewStatus`와 `licenseReviewStatus`를 유지했으며, 운영 DB에서의 현재 승인·공개 상태는 백엔드에서 확인합니다. 예비 문항 전용 자료는 별도 제작·검수합니다.
 
 ## 외부 모델 호출 없는 실행
 
@@ -36,7 +36,10 @@ python -m question_generation.cli --request examples/request.json --demo --outpu
 
 - 모델 실행에는 `LLM_BASE_URL`, `LLM_API_KEY`, `QG_MODEL`, `QV1_MODEL`, `QV2_MODEL`을 지정합니다. [.env.example](.env.example)의 값은 빈 설정 예시입니다. CLI와 HTTP는 프로세스 환경을 읽고, 배치 실행기는 `--env-file`도 지원합니다.
 - VS Code·터미널에서 `python -m uvicorn main:app --host 127.0.0.1 --port 8000`으로 내부 API를 실행할 수 있습니다. `GET /health`는 프로세스 상태를 반환합니다. `POST /internal/v1/question-generation`은 `X-Internal-API-Key`와 `internal-1` 요청을 사용합니다. 서버 키는 `LEREN_INTERNAL_API_KEY`로 설정합니다.
-- 스테이지 배치를 준비하려면 팀 승인 자료에 접근한 뒤 `python -m question_generation.stage_runner --prepare --data-dir <자료폴더> --run-dir run-results/prepared`를 실행합니다. 자료 폴더에는 설정에 맞는 `kdi_terms.json`과 `bok_terms_2026.json`이 필요합니다. 준비 모드는 호출 비용이 발생하지 않으며 `--execute`를 선택하면 모델을 호출합니다.
+- 운영에서는 `POST /internal/v1/review-reserve-generation`을 백엔드에 연결합니다. 백엔드가 요청한 승인 문서 ID·버전만 사용합니다. `GET /ready`는 모델 환경변수, 내부 키, 승인 목록과 원문 경로를 확인합니다.
+- GitHub Actions의 `review-generator` 워크플로에서 테스트와 컨테이너 빌드를 검증합니다. AWS OIDC 역할을 `AWS_DEPLOY_ROLE_ARN` 저장소 변수에 설정하고 ECR `leren-review-generator`를 준비하면, main 실행에서 커밋 12자리 태그의 ARM64 이미지를 올립니다.
+- 스테이지 데이터는 `artifacts/cards-2026-12`, `artifacts/questions-2026-12`, 예비문항 138개는 `artifacts/review-2026-12/reserve-bank.json`에 있습니다. 운영 검수자는 `artifacts/evidence-2026-12/rag-manifest-review.json`에서 승인한 원문·버전을 확인하고 운영 승인 스냅샷을 따로 배포합니다. 컨테이너의 원문은 이 디렉터리와 같은 상대 경로를 사용합니다.
+- 스테이지 배치를 준비하려면 팀 승인 자료에 접근한 뒤 `python -m question_generation.stage_runner --prepare --data-dir <자료폴더> --run-dir run-results/prepared`를 실행합니다. 기본 경제 기초 설정은 저장소의 자체 작성 근거를 읽습니다. 별도 파일이 필요한 설정은 참조한 자료 파일만 읽습니다. 준비 모드는 호출 비용이 발생하지 않으며 `--execute`를 선택하면 모델을 호출합니다.
 - 생성기는 요청의 근거 자료와 문제은행 목록을 사용해 문항을 검증합니다. 데이터 저장, 공개 승인, 개인별 복습 응시, 중복 생성 방지는 [백엔드](https://github.com/ProjectTeam02/ProjectTeam02_Back)와의 계약으로 관리합니다. 현행 백엔드 문제 생성 DTO와 이 프로젝트의 `internal-1`은 연동 시 변환이 필요합니다.
 
 ## 예비 문항과 추가 생성

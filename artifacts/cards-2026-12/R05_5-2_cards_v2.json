@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R05",
+  "stageKey": "5-2",
+  "stageTitle": "채권가격",
+  "assessmentStageId": "S0502",
+  "assessmentConceptRefs": [
+    "C1702"
+  ],
+  "learningObjective": "각 약정 지급액을 오늘로 할인한 뒤 합산해 채권가격을 설명한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0502-AI-C1702",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "C1702",
+      "conceptName": "채권가격",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "미래에 받을 돈을 오늘 기준으로 보기",
+          "body": "채권에는 1년 후 받는 돈과 2년 후 받는 돈이 함께 적혀 있을 수 있어요. 이 채권의 오늘 가격을 구하려면, 날짜가 서로 다른 돈을 같은 기준으로 바꿔야 해요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+              "quote": "채권가격은 각 시점의 약정 지급액을 동일한 시점으로 할인한 값을 합해 구한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "지급일별 현재가치를 합쳐요",
+          "body": "미래 지급액을 오늘 기준 금액으로 바꾸는 일을 할인이라고 해요. 연 1회 복리에서 연 할인율이 r이라면 1년 후 지급액은 (1 + r)로, 2년 후 지급액은 (1 + r)²로 나눠요. 지급액마다 남은 기간을 적용하고, 각 현재가치를 더해 가격을 구해요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+              "quote": "채권가격은 각 시점의 약정 지급액을 동일한 시점으로 할인한 값을 합해 구한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시: 1년과 2년의 금액을 할인하기",
+          "body": "액면가 100만 원, 연 표면금리 5%, 만기 2년인 채권이 매년 말 이자를 주고 연 할인율은 5%라고 해 볼게요. 1년 후 5만 원은 50,000 ÷ 1.05 ≈ 47,619원, 2년 후 105만 원은 1,050,000 ÷ 1.05² ≈ 952,381원이에요. 반올림하기 전 금액을 더하면 오늘 가격은 100만 원이에요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+              "quote": "액면가 100만 원, 연 쿠폰금리 5%, 만기 2년, 연말 연 1회 지급인 가상 채권은 1년 후 5만 원, 2년 후 105만 원을 지급한다."
+            },
+            {
+              "sourceId": "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+              "quote": "후보 할인율 4%, 5%, 6%에서 반올림 전 현재가치를 합한 뒤 원 단위로 반올림한 가격은 각각 1,018,861원, 1,000,000원, 981,666원이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "표면금리는 지급액, 할인율은 현재가치를 정해요",
+          "body": "만기에 액면가를 돌려주고 이자를 매년 말 한 번 지급하는 이표채를 생각해요. 표면금리는 액면가에 곱해 약정 이자액을 정하고, 할인율은 그 지급액을 오늘 가치로 바꿀 때 써요. 지급까지 정확히 1년과 2년이 남은 위 예시에서 할인율이 표면금리 5%와 같으면 가격은 액면가 100만 원이에요. 약정 지급액을 그대로 두고 할인율만 6%로 높이면 가격은 약 981,666원으로 낮아져요. 계산 중에는 소수점을 유지하고 합을 구한 뒤 원 단위로 반올림해요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+              "quote": "후보 할인율 4%, 5%, 6%에서 반올림 전 현재가치를 합한 뒤 원 단위로 반올림한 가격은 각각 1,018,861원, 1,000,000원, 981,666원이다."
+            },
+            {
+              "sourceId": "SUP_R05_SEC_BOND_YTM",
+              "quote": "SEC의 공개 비교표에서는 액면가 1,000달러, 만기 10년, 연 쿠폰금리 4%를 공통 조건으로 제시한다. 매입가격이 액면가의 100%, 90%, 110%일 때 표에 표시된 만기수익률은 각각 4.00%, 5.31%, 2.84%다. 약정 지급액과 지급 시점이 같은 현금흐름을 전제로 하면 더 낮은 매입가격은 더 높은 만기수익률에 대응한다. SEC 수치는 발표된 표를 읽는 용도로 쓴다. 이 숫자를 새 수익률 계산 문항의 정답으로 재계산하지 않고, 계산이 필요하면 지급 주기가 명시된 별도 가상 채권의 검산값을 사용한다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+        "SUP_R05_SEC_BOND_YTM"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "documentId": "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "title": "연 1회 지급 가상 채권의 현금흐름과 수익률별 가격",
+      "documentVersion": "sha256:92126ee9cf5b749c59a25e3db579443b7854fc2bed2f6ed18e661229ebbe46d2",
+      "references": [
+        {
+          "publisher": "U.S. Department of the Treasury",
+          "title": "31 CFR Part 356, Appendix B — Formulas and Tables",
+          "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-II/subchapter-A/part-356/appendix-Appendix%20B%20to%20Part%20356",
+          "locator": "§II, 수익률을 가격으로 환산하는 식과 현재가치 계수",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.govinfo.gov/about/policies",
+          "license": {
+            "id": "U.S. Government regulation",
+            "url": "https://www.govinfo.gov/about/policies",
+            "attribution": "U.S. Department of the Treasury, 31 CFR Part 356, Appendix B §II",
+            "changes": "원문 산식의 할인 원리를 참고해 연 1회 지급 예제와 수치를 Leren에서 별도로 작성했다."
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "SUP_R05_SEC_BOND_YTM",
+      "documentId": "SUP_R05_SEC_BOND_YTM",
+      "title": "같은 현금흐름을 가진 채권의 가격과 만기수익률",
+      "documentVersion": "sha256:42ec2076fbffe9d7c1801a088253c101523df923f7b62adb7be74dea31e99960",
+      "references": [
+        {
+          "publisher": "U.S. Securities and Exchange Commission",
+          "url": "https://www.sec.gov/investor/pubs/ib_corporatebonds.pdf#page=3",
+          "locator": "Investor Bulletin: What Are Corporate Bonds?, PDF 3쪽",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.sec.gov/about/privacy-information",
+          "title": "Investor Bulletin: What Are Corporate Bonds?",
+          "license": {
+            "id": "SEC_PUBLIC_INFORMATION",
+            "url": "https://www.sec.gov/about/privacy-information",
+            "attribution": "Source: U.S. Securities and Exchange Commission, Investor Bulletin: What Are Corporate Bonds?",
+            "changes": "기관 비교표의 수치를 유지하고 본문은 한국어 학습용으로 재서술했다."
+          },
+          "htmlUrl": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"
+        }
+      ]
+    }
+  ]
+}

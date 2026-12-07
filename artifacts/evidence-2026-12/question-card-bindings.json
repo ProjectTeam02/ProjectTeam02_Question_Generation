@@ -1,0 +1,1819 @@
+[
+  {
+    "questionId": "R01-BOSS-001",
+    "questionVersion": 2,
+    "cardId": "S0101-AI-C0102",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0102"
+    ]
+  },
+  {
+    "questionId": "R01-BOSS-002",
+    "questionVersion": 2,
+    "cardId": "S0101-AI-C0103",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_OPPORTUNITY_COST"
+    ]
+  },
+  {
+    "questionId": "R01-BOSS-003",
+    "questionVersion": 2,
+    "cardId": "S0101-AI-C0102",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0102"
+    ]
+  },
+  {
+    "questionId": "R01-BOSS-004",
+    "questionVersion": 2,
+    "cardId": "S0102-AI-C0104",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0104"
+    ]
+  },
+  {
+    "questionId": "R01-BOSS-005",
+    "questionVersion": 2,
+    "cardId": "S0102-AI-C0105",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0105"
+    ]
+  },
+  {
+    "questionId": "R01-BOSS-006",
+    "questionVersion": 2,
+    "cardId": "S0102-AI-C0105",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0105"
+    ]
+  },
+  {
+    "questionId": "R01-BOSS-007",
+    "questionVersion": 2,
+    "cardId": "S0103-AI-C0203",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0203"
+    ]
+  },
+  {
+    "questionId": "R01-BOSS-008",
+    "questionVersion": 2,
+    "cardId": "S0103-AI-C0203",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0203"
+    ]
+  },
+  {
+    "questionId": "R01-BOSS-009",
+    "questionVersion": 1,
+    "cardId": "S0104-AI-C1001",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_FED_MONEY"
+    ]
+  },
+  {
+    "questionId": "R01-BOSS-010",
+    "questionVersion": 1,
+    "cardId": "S0104-AI-C1001",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_FED_MONEY"
+    ]
+  },
+  {
+    "questionId": "R01-S0101-001",
+    "questionVersion": 2,
+    "cardId": "S0101-AI-C0103",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_OPPORTUNITY_COST"
+    ]
+  },
+  {
+    "questionId": "R01-S0101-002",
+    "questionVersion": 2,
+    "cardId": "S0101-AI-C0103",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_OPPORTUNITY_COST"
+    ]
+  },
+  {
+    "questionId": "R01-S0101-003",
+    "questionVersion": 2,
+    "cardId": "S0101-AI-C0103",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_OPPORTUNITY_COST"
+    ]
+  },
+  {
+    "questionId": "R01-S0102-001",
+    "questionVersion": 2,
+    "cardId": "S0102-AI-C0105",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0105"
+    ]
+  },
+  {
+    "questionId": "R01-S0102-002",
+    "questionVersion": 2,
+    "cardId": "S0102-AI-C0105",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0105"
+    ]
+  },
+  {
+    "questionId": "R01-S0102-003",
+    "questionVersion": 2,
+    "cardId": "S0102-AI-C0104",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0104"
+    ]
+  },
+  {
+    "questionId": "R01-S0103-001",
+    "questionVersion": 2,
+    "cardId": "S0103-AI-C0203",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0203"
+    ]
+  },
+  {
+    "questionId": "R01-S0103-002",
+    "questionVersion": 2,
+    "cardId": "S0103-AI-C0203",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0203"
+    ]
+  },
+  {
+    "questionId": "R01-S0103-003",
+    "questionVersion": 2,
+    "cardId": "S0103-AI-C0203",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0203"
+    ]
+  },
+  {
+    "questionId": "R01-S0104-001",
+    "questionVersion": 1,
+    "cardId": "S0104-AI-C1001",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_FED_MONEY"
+    ]
+  },
+  {
+    "questionId": "R01-S0104-002",
+    "questionVersion": 1,
+    "cardId": "S0104-AI-C1001",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_FED_MONEY"
+    ]
+  },
+  {
+    "questionId": "R01-S0104-003",
+    "questionVersion": 1,
+    "cardId": "S0104-AI-C1001",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R01_FED_MONEY"
+    ]
+  },
+  {
+    "questionId": "R02-BOSS-001",
+    "questionVersion": 2,
+    "cardId": "S0201-AI-C0701",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0701"
+    ]
+  },
+  {
+    "questionId": "R02-BOSS-002",
+    "questionVersion": 2,
+    "cardId": "S0201-AI-C0702",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0702"
+    ]
+  },
+  {
+    "questionId": "R02-BOSS-003",
+    "questionVersion": 2,
+    "cardId": "S0201-AI-C0702",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0702"
+    ]
+  },
+  {
+    "questionId": "R02-BOSS-004",
+    "questionVersion": 2,
+    "cardId": "S0202-AI-C0703",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0703"
+    ]
+  },
+  {
+    "questionId": "R02-BOSS-005",
+    "questionVersion": 2,
+    "cardId": "S0202-AI-C0704",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0704"
+    ]
+  },
+  {
+    "questionId": "R02-BOSS-006",
+    "questionVersion": 2,
+    "cardId": "S0202-AI-C0703",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0703"
+    ]
+  },
+  {
+    "questionId": "R02-BOSS-007",
+    "questionVersion": 2,
+    "cardId": "S0203-AI-C0705",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0705"
+    ]
+  },
+  {
+    "questionId": "R02-BOSS-008",
+    "questionVersion": 2,
+    "cardId": "S0203-AI-C0705",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0705"
+    ]
+  },
+  {
+    "questionId": "R02-BOSS-009",
+    "questionVersion": 2,
+    "cardId": "S0204-AI-C0706",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0706"
+    ]
+  },
+  {
+    "questionId": "R02-BOSS-010",
+    "questionVersion": 2,
+    "cardId": "S0204-AI-C0706",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0706"
+    ]
+  },
+  {
+    "questionId": "R02-S0201-001",
+    "questionVersion": 2,
+    "cardId": "S0201-AI-C0702",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0702"
+    ]
+  },
+  {
+    "questionId": "R02-S0201-002",
+    "questionVersion": 2,
+    "cardId": "S0201-AI-C0701",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0701"
+    ]
+  },
+  {
+    "questionId": "R02-S0201-003",
+    "questionVersion": 2,
+    "cardId": "S0201-AI-C0702",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0702"
+    ]
+  },
+  {
+    "questionId": "R02-S0202-001",
+    "questionVersion": 2,
+    "cardId": "S0202-AI-C0703",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0703"
+    ]
+  },
+  {
+    "questionId": "R02-S0202-002",
+    "questionVersion": 2,
+    "cardId": "S0202-AI-C0703",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0703"
+    ]
+  },
+  {
+    "questionId": "R02-S0202-003",
+    "questionVersion": 2,
+    "cardId": "S0202-AI-C0704",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0704"
+    ]
+  },
+  {
+    "questionId": "R02-S0203-001",
+    "questionVersion": 2,
+    "cardId": "S0203-AI-C0705",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0705"
+    ]
+  },
+  {
+    "questionId": "R02-S0203-002",
+    "questionVersion": 2,
+    "cardId": "S0203-AI-C0705",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0705"
+    ]
+  },
+  {
+    "questionId": "R02-S0203-003",
+    "questionVersion": 2,
+    "cardId": "S0203-AI-C0705",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0705"
+    ]
+  },
+  {
+    "questionId": "R02-S0204-001",
+    "questionVersion": 2,
+    "cardId": "S0204-AI-C0706",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0706"
+    ]
+  },
+  {
+    "questionId": "R02-S0204-002",
+    "questionVersion": 2,
+    "cardId": "S0204-AI-C0706",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0706"
+    ]
+  },
+  {
+    "questionId": "R02-S0204-003",
+    "questionVersion": 2,
+    "cardId": "S0204-AI-C0706",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0706"
+    ]
+  },
+  {
+    "questionId": "R03-BOSS-001",
+    "questionVersion": 2,
+    "cardId": "S0301-AI-C1101",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_C1101"
+    ]
+  },
+  {
+    "questionId": "R03-BOSS-002",
+    "questionVersion": 2,
+    "cardId": "S0301-AI-C1101",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_C1101"
+    ]
+  },
+  {
+    "questionId": "R03-BOSS-003",
+    "questionVersion": 2,
+    "cardId": "S0302-AI-C1102",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_C1102"
+    ]
+  },
+  {
+    "questionId": "R03-BOSS-004",
+    "questionVersion": 2,
+    "cardId": "S0302-AI-C1102",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_C1102"
+    ]
+  },
+  {
+    "questionId": "R03-BOSS-005",
+    "questionVersion": 2,
+    "cardId": "S0303-AI-S0303-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_S0303_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R03-BOSS-006",
+    "questionVersion": 2,
+    "cardId": "S0303-AI-S0303-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_S0303_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R03-BOSS-007",
+    "questionVersion": 2,
+    "cardId": "S0303-AI-S0303-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_S0303_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R03-BOSS-008",
+    "questionVersion": 2,
+    "cardId": "S0304-AI-C1204",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R03-BOSS-009",
+    "questionVersion": 3,
+    "cardId": "S0304-AI-C1204",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R03-BOSS-010",
+    "questionVersion": 2,
+    "cardId": "S0304-AI-C1204",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R03-S0301-001",
+    "questionVersion": 2,
+    "cardId": "S0301-AI-C1101",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_C1101"
+    ]
+  },
+  {
+    "questionId": "R03-S0301-002",
+    "questionVersion": 2,
+    "cardId": "S0301-AI-C1101",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_C1101"
+    ]
+  },
+  {
+    "questionId": "R03-S0301-003",
+    "questionVersion": 2,
+    "cardId": "S0301-AI-C1101",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_C1101"
+    ]
+  },
+  {
+    "questionId": "R03-S0302-001",
+    "questionVersion": 2,
+    "cardId": "S0302-AI-C1102",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_C1102"
+    ]
+  },
+  {
+    "questionId": "R03-S0302-002",
+    "questionVersion": 2,
+    "cardId": "S0302-AI-C1102",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_C1102"
+    ]
+  },
+  {
+    "questionId": "R03-S0302-003",
+    "questionVersion": 2,
+    "cardId": "S0302-AI-C1102",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_C1102"
+    ]
+  },
+  {
+    "questionId": "R03-S0303-001",
+    "questionVersion": 2,
+    "cardId": "S0303-AI-S0303-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_S0303_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R03-S0303-002",
+    "questionVersion": 2,
+    "cardId": "S0303-AI-S0303-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_S0303_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R03-S0303-003",
+    "questionVersion": 2,
+    "cardId": "S0303-AI-S0303-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_S0303_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R03-S0304-001",
+    "questionVersion": 1,
+    "cardId": "S0304-AI-C1204",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R03-S0304-002",
+    "questionVersion": 1,
+    "cardId": "S0304-AI-C1204",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R03-S0304-003",
+    "questionVersion": 2,
+    "cardId": "S0304-AI-C1204",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R04-BOSS-001",
+    "questionVersion": 2,
+    "cardId": "S0401-AI-C1301",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1301"
+    ]
+  },
+  {
+    "questionId": "R04-BOSS-002",
+    "questionVersion": 2,
+    "cardId": "S0401-AI-C1302",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1302"
+    ]
+  },
+  {
+    "questionId": "R04-BOSS-003",
+    "questionVersion": 3,
+    "cardId": "S0401-AI-C1301",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1301",
+      "SUP_R04_LEREN_C1302"
+    ]
+  },
+  {
+    "questionId": "R04-BOSS-004",
+    "questionVersion": 2,
+    "cardId": "S0402-AI-C1306",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1306",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ]
+  },
+  {
+    "questionId": "R04-BOSS-005",
+    "questionVersion": 2,
+    "cardId": "S0402-AI-C1306",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1306",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ]
+  },
+  {
+    "questionId": "R04-BOSS-006",
+    "questionVersion": 2,
+    "cardId": "S0402-AI-C1306",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1306",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ]
+  },
+  {
+    "questionId": "R04-BOSS-007",
+    "questionVersion": 2,
+    "cardId": "S0403-AI-C1303",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1303"
+    ]
+  },
+  {
+    "questionId": "R04-BOSS-008",
+    "questionVersion": 2,
+    "cardId": "S0403-AI-C1303",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1303"
+    ]
+  },
+  {
+    "questionId": "R04-BOSS-009",
+    "questionVersion": 2,
+    "cardId": "S0404-AI-C1304",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1304",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ]
+  },
+  {
+    "questionId": "R04-BOSS-010",
+    "questionVersion": 3,
+    "cardId": "S0404-AI-C1304",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1304",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ]
+  },
+  {
+    "questionId": "R04-S0401-001",
+    "questionVersion": 2,
+    "cardId": "S0401-AI-C1301",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1301"
+    ]
+  },
+  {
+    "questionId": "R04-S0401-002",
+    "questionVersion": 2,
+    "cardId": "S0401-AI-C1302",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1302"
+    ]
+  },
+  {
+    "questionId": "R04-S0401-003",
+    "questionVersion": 2,
+    "cardId": "S0401-AI-C1302",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1302"
+    ]
+  },
+  {
+    "questionId": "R04-S0402-001",
+    "questionVersion": 2,
+    "cardId": "S0402-AI-C1306",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1306",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ]
+  },
+  {
+    "questionId": "R04-S0402-002",
+    "questionVersion": 2,
+    "cardId": "S0402-AI-C1306",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1306",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ]
+  },
+  {
+    "questionId": "R04-S0402-003",
+    "questionVersion": 2,
+    "cardId": "S0402-AI-C1306",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1306",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ]
+  },
+  {
+    "questionId": "R04-S0403-001",
+    "questionVersion": 2,
+    "cardId": "S0403-AI-C1303",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1303"
+    ]
+  },
+  {
+    "questionId": "R04-S0403-002",
+    "questionVersion": 2,
+    "cardId": "S0403-AI-C1303",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1303"
+    ]
+  },
+  {
+    "questionId": "R04-S0403-003",
+    "questionVersion": 2,
+    "cardId": "S0403-AI-C1303",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1303"
+    ]
+  },
+  {
+    "questionId": "R04-S0404-001",
+    "questionVersion": 2,
+    "cardId": "S0404-AI-C1304",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1304",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ]
+  },
+  {
+    "questionId": "R04-S0404-002",
+    "questionVersion": 2,
+    "cardId": "S0404-AI-C1304",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1304",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ]
+  },
+  {
+    "questionId": "R04-S0404-003",
+    "questionVersion": 2,
+    "cardId": "S0404-AI-C1304",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1304",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ]
+  },
+  {
+    "questionId": "R05-BOSS-001",
+    "questionVersion": 2,
+    "cardId": "S0501-AI-C1701",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_C1701"
+    ]
+  },
+  {
+    "questionId": "R05-BOSS-002",
+    "questionVersion": 2,
+    "cardId": "S0501-AI-C1701",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_C1701"
+    ]
+  },
+  {
+    "questionId": "R05-BOSS-003",
+    "questionVersion": 2,
+    "cardId": "S0502-AI-C1702",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+    ]
+  },
+  {
+    "questionId": "R05-BOSS-004",
+    "questionVersion": 2,
+    "cardId": "S0502-AI-C1702",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+    ]
+  },
+  {
+    "questionId": "R05-BOSS-005",
+    "questionVersion": 2,
+    "cardId": "S0502-AI-C1702",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+    ]
+  },
+  {
+    "questionId": "R05-BOSS-006",
+    "questionVersion": 2,
+    "cardId": "S0503-AI-C1703",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "SUP_R05_SEC_BOND_YTM"
+    ]
+  },
+  {
+    "questionId": "R05-BOSS-007",
+    "questionVersion": 2,
+    "cardId": "S0503-AI-C1703",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "SUP_R05_SEC_BOND_YTM"
+    ]
+  },
+  {
+    "questionId": "R05-BOSS-008",
+    "questionVersion": 2,
+    "cardId": "S0503-AI-C1703",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "SUP_R05_SEC_BOND_YTM"
+    ]
+  },
+  {
+    "questionId": "R05-BOSS-009",
+    "questionVersion": 2,
+    "cardId": "S0504-AI-C1704",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM"
+    ]
+  },
+  {
+    "questionId": "R05-BOSS-010",
+    "questionVersion": 2,
+    "cardId": "S0504-AI-C1704",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM"
+    ]
+  },
+  {
+    "questionId": "R05-S0501-001",
+    "questionVersion": 2,
+    "cardId": "S0501-AI-C1701",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_C1701"
+    ]
+  },
+  {
+    "questionId": "R05-S0501-002",
+    "questionVersion": 2,
+    "cardId": "S0501-AI-C1701",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_C1701"
+    ]
+  },
+  {
+    "questionId": "R05-S0501-003",
+    "questionVersion": 2,
+    "cardId": "S0501-AI-C1701",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_C1701"
+    ]
+  },
+  {
+    "questionId": "R05-S0502-001",
+    "questionVersion": 1,
+    "cardId": "S0502-AI-C1702",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+    ]
+  },
+  {
+    "questionId": "R05-S0502-002",
+    "questionVersion": 1,
+    "cardId": "S0502-AI-C1702",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+    ]
+  },
+  {
+    "questionId": "R05-S0502-003",
+    "questionVersion": 1,
+    "cardId": "S0502-AI-C1702",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "SUP_R05_SEC_BOND_YTM"
+    ]
+  },
+  {
+    "questionId": "R05-S0503-001",
+    "questionVersion": 2,
+    "cardId": "S0503-AI-C1703",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+    ]
+  },
+  {
+    "questionId": "R05-S0503-002",
+    "questionVersion": 2,
+    "cardId": "S0503-AI-C1703",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+    ]
+  },
+  {
+    "questionId": "R05-S0503-003",
+    "questionVersion": 2,
+    "cardId": "S0503-AI-C1703",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "SUP_R05_SEC_BOND_YTM"
+    ]
+  },
+  {
+    "questionId": "R05-S0504-001",
+    "questionVersion": 1,
+    "cardId": "S0504-AI-C1704",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM"
+    ]
+  },
+  {
+    "questionId": "R05-S0504-002",
+    "questionVersion": 1,
+    "cardId": "S0504-AI-C1704",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM"
+    ]
+  },
+  {
+    "questionId": "R05-S0504-003",
+    "questionVersion": 1,
+    "cardId": "S0504-AI-C1704",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM"
+    ]
+  },
+  {
+    "questionId": "R06-BOSS-001",
+    "questionVersion": 2,
+    "cardId": "S0601-AI-S0601-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_S0601_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R06-BOSS-002",
+    "questionVersion": 2,
+    "cardId": "S0601-AI-S0601-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_S0601_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R06-BOSS-003",
+    "questionVersion": 2,
+    "cardId": "S0602-AI-S0602-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+    ]
+  },
+  {
+    "questionId": "R06-BOSS-004",
+    "questionVersion": 2,
+    "cardId": "S0602-AI-S0602-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+    ]
+  },
+  {
+    "questionId": "R06-BOSS-005",
+    "questionVersion": 2,
+    "cardId": "S0602-AI-S0602-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+    ]
+  },
+  {
+    "questionId": "R06-BOSS-006",
+    "questionVersion": 2,
+    "cardId": "S0603-AI-C1706",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+    ]
+  },
+  {
+    "questionId": "R06-BOSS-007",
+    "questionVersion": 2,
+    "cardId": "S0603-AI-C1706",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+    ]
+  },
+  {
+    "questionId": "R06-BOSS-008",
+    "questionVersion": 1,
+    "cardId": "S0604-AI-S0604-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R06-BOSS-009",
+    "questionVersion": 1,
+    "cardId": "S0604-AI-S0604-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R06-BOSS-010",
+    "questionVersion": 1,
+    "cardId": "S0604-AI-S0604-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R06-S0601-001",
+    "questionVersion": 2,
+    "cardId": "S0601-AI-S0601-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_S0601_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R06-S0601-002",
+    "questionVersion": 2,
+    "cardId": "S0601-AI-S0601-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_S0601_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R06-S0601-003",
+    "questionVersion": 2,
+    "cardId": "S0601-AI-S0601-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_S0601_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R06-S0602-001",
+    "questionVersion": 2,
+    "cardId": "S0602-AI-S0602-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+    ]
+  },
+  {
+    "questionId": "R06-S0602-002",
+    "questionVersion": 2,
+    "cardId": "S0602-AI-S0602-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+    ]
+  },
+  {
+    "questionId": "R06-S0602-003",
+    "questionVersion": 2,
+    "cardId": "S0602-AI-S0602-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+    ]
+  },
+  {
+    "questionId": "R06-S0603-001",
+    "questionVersion": 1,
+    "cardId": "S0603-AI-C1706",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R06-S0603-002",
+    "questionVersion": 2,
+    "cardId": "S0603-AI-C1706",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+    ]
+  },
+  {
+    "questionId": "R06-S0603-003",
+    "questionVersion": 2,
+    "cardId": "S0603-AI-C1706",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R06-S0604-001",
+    "questionVersion": 1,
+    "cardId": "S0604-AI-S0604-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R06-S0604-002",
+    "questionVersion": 1,
+    "cardId": "S0604-AI-S0604-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R06-S0604-003",
+    "questionVersion": 1,
+    "cardId": "S0604-AI-S0604-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R07-BOSS-001",
+    "questionVersion": 2,
+    "cardId": "S0701-AI-C1002",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_C1002"
+    ]
+  },
+  {
+    "questionId": "R07-BOSS-002",
+    "questionVersion": 2,
+    "cardId": "S0701-AI-C1003",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_C1003"
+    ]
+  },
+  {
+    "questionId": "R07-BOSS-003",
+    "questionVersion": 1,
+    "cardId": "S0702-AI-S0702-CORE-1",
+    "cardVersion": 1,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_DEPOSIT_TYPES",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R07-BOSS-004",
+    "questionVersion": 1,
+    "cardId": "S0702-AI-S0702-CORE-1",
+    "cardVersion": 1,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_DEPOSIT_TYPES",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R07-BOSS-005",
+    "questionVersion": 2,
+    "cardId": "S0703-AI-S0703-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0703_CORE_1",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R07-BOSS-006",
+    "questionVersion": 2,
+    "cardId": "S0703-AI-S0703-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0703_CORE_1",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R07-BOSS-007",
+    "questionVersion": 2,
+    "cardId": "S0703-AI-S0703-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0703_CORE_1",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R07-BOSS-008",
+    "questionVersion": 2,
+    "cardId": "S0704-AI-S0704-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0704_CORE_1",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R07-BOSS-009",
+    "questionVersion": 2,
+    "cardId": "S0704-AI-S0704-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0704_CORE_1",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R07-BOSS-010",
+    "questionVersion": 2,
+    "cardId": "S0704-AI-S0704-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0704_CORE_1",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R07-S0701-001",
+    "questionVersion": 2,
+    "cardId": "S0701-AI-C1003",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_C1003"
+    ]
+  },
+  {
+    "questionId": "R07-S0701-002",
+    "questionVersion": 2,
+    "cardId": "S0701-AI-C1002",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_C1002"
+    ]
+  },
+  {
+    "questionId": "R07-S0701-003",
+    "questionVersion": 2,
+    "cardId": "S0701-AI-C1003",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_C1003"
+    ]
+  },
+  {
+    "questionId": "R07-S0702-001",
+    "questionVersion": 1,
+    "cardId": "S0702-AI-S0702-CORE-1",
+    "cardVersion": 1,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_DEPOSIT_TYPES",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R07-S0702-002",
+    "questionVersion": 1,
+    "cardId": "S0702-AI-S0702-CORE-1",
+    "cardVersion": 1,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_DEPOSIT_TYPES"
+    ]
+  },
+  {
+    "questionId": "R07-S0702-003",
+    "questionVersion": 2,
+    "cardId": "S0702-AI-S0702-CORE-1",
+    "cardVersion": 1,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_DEPOSIT_TYPES",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R07-S0703-001",
+    "questionVersion": 2,
+    "cardId": "S0703-AI-S0703-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0703_CORE_1",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R07-S0703-002",
+    "questionVersion": 2,
+    "cardId": "S0703-AI-S0703-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0703_CORE_1",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R07-S0703-003",
+    "questionVersion": 2,
+    "cardId": "S0703-AI-S0703-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0703_CORE_1",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
+    ]
+  },
+  {
+    "questionId": "R07-S0704-001",
+    "questionVersion": 2,
+    "cardId": "S0704-AI-S0704-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0704_CORE_1",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R07-S0704-002",
+    "questionVersion": 2,
+    "cardId": "S0704-AI-S0704-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0704_CORE_1",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R07-S0704-003",
+    "questionVersion": 2,
+    "cardId": "S0704-AI-S0704-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0704_CORE_1",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R08-BOSS-001",
+    "questionVersion": 2,
+    "cardId": "S0801-AI-S0801-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0801_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-BOSS-002",
+    "questionVersion": 2,
+    "cardId": "S0801-AI-S0801-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0801_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-BOSS-003",
+    "questionVersion": 2,
+    "cardId": "S0802-AI-S0802-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0802_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-BOSS-004",
+    "questionVersion": 2,
+    "cardId": "S0802-AI-S0802-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0802_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-BOSS-005",
+    "questionVersion": 2,
+    "cardId": "S0802-AI-S0802-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0802_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-BOSS-006",
+    "questionVersion": 2,
+    "cardId": "S0803-AI-C1005",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_C1005"
+    ]
+  },
+  {
+    "questionId": "R08-BOSS-007",
+    "questionVersion": 2,
+    "cardId": "S0803-AI-C1005",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_C1005"
+    ]
+  },
+  {
+    "questionId": "R08-BOSS-008",
+    "questionVersion": 2,
+    "cardId": "S0803-AI-C1005",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_C1005"
+    ]
+  },
+  {
+    "questionId": "R08-BOSS-009",
+    "questionVersion": 2,
+    "cardId": "S0804-AI-S0804-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0804_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-BOSS-010",
+    "questionVersion": 2,
+    "cardId": "S0804-AI-S0804-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0804_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-S0801-001",
+    "questionVersion": 2,
+    "cardId": "S0801-AI-S0801-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0801_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-S0801-002",
+    "questionVersion": 2,
+    "cardId": "S0801-AI-S0801-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0801_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-S0801-003",
+    "questionVersion": 2,
+    "cardId": "S0801-AI-S0801-CORE-1",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0801_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-S0802-001",
+    "questionVersion": 2,
+    "cardId": "S0802-AI-S0802-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0802_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-S0802-002",
+    "questionVersion": 2,
+    "cardId": "S0802-AI-S0802-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0802_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-S0802-003",
+    "questionVersion": 2,
+    "cardId": "S0802-AI-S0802-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0802_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-S0803-001",
+    "questionVersion": 2,
+    "cardId": "S0803-AI-C1005",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_C1005"
+    ]
+  },
+  {
+    "questionId": "R08-S0803-002",
+    "questionVersion": 2,
+    "cardId": "S0803-AI-C1005",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_C1005"
+    ]
+  },
+  {
+    "questionId": "R08-S0803-003",
+    "questionVersion": 2,
+    "cardId": "S0803-AI-C1005",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_C1005"
+    ]
+  },
+  {
+    "questionId": "R08-S0804-001",
+    "questionVersion": 2,
+    "cardId": "S0804-AI-S0804-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0804_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-S0804-002",
+    "questionVersion": 2,
+    "cardId": "S0804-AI-S0804-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0804_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R08-S0804-003",
+    "questionVersion": 2,
+    "cardId": "S0804-AI-S0804-CORE-1",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0804_CORE_1"
+    ]
+  },
+  {
+    "questionId": "R09-BOSS-001",
+    "questionVersion": 2,
+    "cardId": "S0901-AI-C1004",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R09_LEREN_C1004"
+    ]
+  },
+  {
+    "questionId": "R09-BOSS-002",
+    "questionVersion": 2,
+    "cardId": "S0901-AI-C1004",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R09_LEREN_C1004"
+    ]
+  },
+  {
+    "questionId": "R09-BOSS-003",
+    "questionVersion": 1,
+    "cardId": "S0902-AI-C1006",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT"
+    ]
+  },
+  {
+    "questionId": "R09-BOSS-004",
+    "questionVersion": 1,
+    "cardId": "S0902-AI-C1006",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT"
+    ]
+  },
+  {
+    "questionId": "R09-BOSS-005",
+    "questionVersion": 1,
+    "cardId": "S0902-AI-C1006",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT"
+    ]
+  },
+  {
+    "questionId": "R09-BOSS-006",
+    "questionVersion": 1,
+    "cardId": "S0903-AI-S0903-CORE-1",
+    "cardVersion": 1,
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LENDING_CONSTRAINTS"
+    ]
+  },
+  {
+    "questionId": "R09-BOSS-007",
+    "questionVersion": 1,
+    "cardId": "S0903-AI-S0903-CORE-1",
+    "cardVersion": 1,
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LENDING_CONSTRAINTS"
+    ]
+  },
+  {
+    "questionId": "R09-BOSS-008",
+    "questionVersion": 2,
+    "cardId": "S0904-AI-C2803",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R09_FED_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R09-BOSS-009",
+    "questionVersion": 2,
+    "cardId": "S0904-AI-C2803",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R09_FED_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R09-BOSS-010",
+    "questionVersion": 2,
+    "cardId": "S0904-AI-C2803",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R09_FED_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R09-S0901-001",
+    "questionVersion": 2,
+    "cardId": "S0901-AI-C1004",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R09_LEREN_C1004"
+    ]
+  },
+  {
+    "questionId": "R09-S0901-002",
+    "questionVersion": 2,
+    "cardId": "S0901-AI-C1004",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R09_LEREN_C1004"
+    ]
+  },
+  {
+    "questionId": "R09-S0901-003",
+    "questionVersion": 2,
+    "cardId": "S0901-AI-C1004",
+    "cardVersion": 3,
+    "sourceDocumentIds": [
+      "SUP_R09_LEREN_C1004"
+    ]
+  },
+  {
+    "questionId": "R09-S0902-001",
+    "questionVersion": 1,
+    "cardId": "S0902-AI-C1006",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT"
+    ]
+  },
+  {
+    "questionId": "R09-S0902-002",
+    "questionVersion": 2,
+    "cardId": "S0902-AI-C1006",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT"
+    ]
+  },
+  {
+    "questionId": "R09-S0902-003",
+    "questionVersion": 2,
+    "cardId": "S0902-AI-C1006",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT"
+    ]
+  },
+  {
+    "questionId": "R09-S0903-001",
+    "questionVersion": 1,
+    "cardId": "S0903-AI-S0903-CORE-1",
+    "cardVersion": 1,
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LENDING_CONSTRAINTS"
+    ]
+  },
+  {
+    "questionId": "R09-S0903-002",
+    "questionVersion": 1,
+    "cardId": "S0903-AI-S0903-CORE-1",
+    "cardVersion": 1,
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LENDING_CONSTRAINTS"
+    ]
+  },
+  {
+    "questionId": "R09-S0903-003",
+    "questionVersion": 1,
+    "cardId": "S0903-AI-S0903-CORE-1",
+    "cardVersion": 1,
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LENDING_CONSTRAINTS"
+    ]
+  },
+  {
+    "questionId": "R09-S0904-001",
+    "questionVersion": 2,
+    "cardId": "S0904-AI-C2803",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R09_FED_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R09-S0904-002",
+    "questionVersion": 2,
+    "cardId": "S0904-AI-C2803",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R09_FED_LIQUIDITY"
+    ]
+  },
+  {
+    "questionId": "R09-S0904-003",
+    "questionVersion": 1,
+    "cardId": "S0904-AI-C2803",
+    "cardVersion": 2,
+    "sourceDocumentIds": [
+      "SUP_R09_FED_LIQUIDITY"
+    ]
+  }
+]

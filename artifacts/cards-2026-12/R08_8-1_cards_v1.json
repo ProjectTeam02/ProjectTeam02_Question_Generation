@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R08",
+  "stageKey": "8-1",
+  "stageTitle": "지급수단의 종류",
+  "assessmentStageId": "S0801",
+  "assessmentConceptRefs": [
+    "S0801:core:1"
+  ],
+  "learningObjective": "일상 거래에서 지급 지시를 내리는 수단과 자금 출처를 구별한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0801-AI-S0801-CORE-1",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "S0801:core:1",
+      "conceptName": "지급수단과 자금 출처",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "같은 휴대전화, 어디의 돈을 썼을까요?",
+          "body": "가상 상황이에요. 지수와 준호가 휴대전화로 음료 값을 냈어요. 한 사람은 은행 앱에서 계좌이체를 했고, 다른 사람은 미리 충전한 잔액으로 결제했어요. 화면을 누르는 모습은 비슷해도 돈이 나오는 곳은 같을까요?",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R08_LEREN_S0801_CORE_1",
+              "quote": "대금을 내는 방법과 거래에서 실제로 줄어든 잔액을 따로 표시한다. 현금 지급은 가진 현금을 쓰고, 예금계좌에서 보내는 이체는 그 계좌의 예금을 쓴다. 미리 충전한 선불수단으로 내고 자동 충전을 하지 않으면 결제 때에는 충전 잔액이 줄어든다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "어떻게 지급했는지, 어떤 돈이 쓰였는지",
+          "body": "지급수단은 값을 치르는 데 쓰는 방법이에요. 계좌이체처럼 현금을 직접 건네지 않는 방식은 금융기관 등에 돈을 보내 달라고 요청해요. 자금 출처는 그 대금을 어느 계좌나 잔액에서 가져오는지를 뜻해요. 같은 기기를 사용해도 지급수단과 자금 출처는 각각 확인해야 해요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R08_LEREN_S0801_CORE_1",
+              "quote": "대금을 내는 방법과 거래에서 실제로 줄어든 잔액을 따로 표시한다. 현금 지급은 가진 현금을 쓰고, 예금계좌에서 보내는 이체는 그 계좌의 예금을 쓴다. 미리 충전한 선불수단으로 내고 자동 충전을 하지 않으면 결제 때에는 충전 잔액이 줄어든다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시. 축제 매점에서 음료 사기",
+          "body": "지수가 은행 앱에서 판매자의 계좌로 음료 값을 보냈다면, 지급수단은 계좌이체이고 자금 출처는 지수의 은행 계좌 잔액이에요. 준호가 충전해 둔 축제용 모바일 선불카드로 냈다면, 지급수단은 선불카드이고 자금 출처는 미리 충전한 카드 잔액이에요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R08_LEREN_S0801_CORE_1",
+              "quote": "같은 휴대전화 앱에서 은행계좌로 5,000원을 이체하는 거래와 선불카드로 5,000원을 내는 거래가 가능하다. 앱은 같아도 첫 거래는 은행 예금을 쓰고 둘째 거래는 충전 잔액을 쓴다. 예금에서 현금을 꺼낸 뒤 현금으로 물건을 사는 경우, 물건 결제 때 직접 쓴 돈은 그 현금이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "보내는 방법과 빠져나오는 곳을 따로 보기",
+          "body": "거래 장면에서 ‘어떤 방법으로 돈을 보냈나요?’라고 먼저 물어보세요. 그다음 ‘어느 계좌나 잔액이 줄었나요?’를 확인하면 자금 출처를 찾을 수 있어요. 휴대전화나 앱 이름은 사용 경로를 알려 주므로 잔액이 어디에서 줄었는지까지 살펴보세요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R08_LEREN_S0801_CORE_1",
+              "quote": "대금을 내는 방법과 거래에서 실제로 줄어든 잔액을 따로 표시한다. 현금 지급은 가진 현금을 쓰고, 예금계좌에서 보내는 이체는 그 계좌의 예금을 쓴다. 미리 충전한 선불수단으로 내고 자동 충전을 하지 않으면 결제 때에는 충전 잔액이 줄어든다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R08_LEREN_S0801_CORE_1"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R08_LEREN_S0801_CORE_1",
+      "documentId": "SUP_R08_LEREN_S0801_CORE_1",
+      "title": "지급수단과 직접 사용하는 자금",
+      "documentVersion": "sha256:192a789d74e55a94dcf58090beaaeb86881444a3c7f5a0f0efd9c10efa759e6f",
+      "references": [
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "Payments System",
+          "url": "https://www.rba.gov.au/payments-and-infrastructure/payments-system.html",
+          "locator": "Opening definition; Cards and Electronic Payments",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.rba.gov.au/copyright/",
+          "license": {
+            "id": "CC BY 4.0",
+            "url": "https://www.rba.gov.au/copyright/",
+            "attribution": "Source: Reserve Bank of Australia (accessed 2026-12-07)",
+            "changes": "일반 원리를 한국어로 재작성했다. 상황과 수치는 Leren에서 작성했다."
+          }
+        }
+      ]
+    }
+  ]
+}

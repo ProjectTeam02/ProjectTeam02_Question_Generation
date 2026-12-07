@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R08",
+  "stageKey": "8-3",
+  "stageTitle": "은행 간 결제와 준비금",
+  "assessmentStageId": "S0803",
+  "assessmentConceptRefs": [
+    "C1005"
+  ],
+  "learningObjective": "두 은행 간 송금에서 고객 예금과 중앙은행 결제계좌 잔액의 변화를 구별한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0803-AI-C1005",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C1005",
+      "conceptName": "지급결제와 준비금",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "고객 계좌와 은행 계좌를 함께 보기",
+          "body": "가상 상황이에요. 지안이가 친구에게 다른 은행으로 돈을 보냈어요. 지안이와 친구의 예금 잔액은 각각 달라져요. 두 은행이 중앙은행 결제계좌로 같은 거래를 결제한다면 은행 쪽 잔액에도 어떤 변화가 생길까요?",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R08_LEREN_C1005",
+              "quote": "별도 거래나 수수료 없이 두 은행이 중앙은행 결제계좌로 송금 한 건을 전액 결제한다고 가정한다. 보내는 고객의 예금과 보내는 은행의 결제계좌 잔액이 각각 줄고, 받는 고객의 예금과 받는 은행의 결제계좌 잔액은 같은 금액만큼 늘어난다. 각 종류의 두 잔액을 합한 값은 그대로다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "고객 예금과 은행의 결제자금",
+          "body": "고객 예금은 개인이나 기업이 자기 거래은행에 맡긴 돈이에요. 중앙은행 결제계좌 잔액은 은행이 중앙은행에 둔 자금으로, 은행들이 서로 지급할 때 쓸 수 있어요. 여기서는 한 건의 지급 금액 전부를 은행끼리 결제한다고 가정해 두 잔액의 변화를 살펴봐요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R08_LEREN_C1005",
+              "quote": "별도 거래나 수수료 없이 두 은행이 중앙은행 결제계좌로 송금 한 건을 전액 결제한다고 가정한다. 보내는 고객의 예금과 보내는 은행의 결제계좌 잔액이 각각 줄고, 받는 고객의 예금과 받는 은행의 결제계좌 잔액은 같은 금액만큼 늘어난다. 각 종류의 두 잔액을 합한 값은 그대로다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시. 다른 은행 친구에게 3만 원 송금",
+          "body": "수수료와 다른 거래가 없고 중앙은행 결제계좌로 한 건씩 결제한다고 가정해요. 가은행 고객이 나은행 고객에게 3만 원을 보내면, 보내는 고객의 가은행 예금은 3만 원 줄고 받는 고객의 나은행 예금은 3만 원 늘어요. 은행 사이 결제도 가은행의 중앙은행 결제계좌에서 3만 원이 줄고 나은행의 결제계좌에는 3만 원이 늘어요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R08_LEREN_C1005",
+              "quote": "가은행 고객이 나은행 고객에게 4만 원을 보낼 때 보내는 고객의 예금이 4만 원 줄고 받는 사람의 예금이 4만 원 는다. 은행 간 결제에서는 가은행 중앙은행 결제계좌에서 나은행 결제계좌로 4만 원이 이동한다. 거래를 여러 건 처리할 때 은행 잔액은 건별 유입과 유출을 반영한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "누구의 잔액인지 먼저 확인하기",
+          "body": "고객 단계에서는 보내는 고객 예금과 받는 고객 예금을 비교해요. 은행 단계에서는 보내는 은행과 받는 은행의 중앙은행 결제계좌 잔액을 비교해요. 이 한 건을 결제한 뒤 네 잔액이 어떻게 달라졌는지 주체를 붙여서 말해 보세요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R08_LEREN_C1005",
+              "quote": "별도 거래나 수수료 없이 두 은행이 중앙은행 결제계좌로 송금 한 건을 전액 결제한다고 가정한다. 보내는 고객의 예금과 보내는 은행의 결제계좌 잔액이 각각 줄고, 받는 고객의 예금과 받는 은행의 결제계좌 잔액은 같은 금액만큼 늘어난다. 각 종류의 두 잔액을 합한 값은 그대로다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R08_LEREN_C1005"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R08_LEREN_C1005",
+      "documentId": "SUP_R08_LEREN_C1005",
+      "title": "고객 예금과 은행 간 결제계좌",
+      "documentVersion": "sha256:ca4717853f6d440dd9d52bc3e6d936c67ed0403320f6b843ee6475ad3ecdd416",
+      "references": [
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "About RITS",
+          "url": "https://www.rba.gov.au/payments-and-infrastructure/rits/about.html",
+          "locator": "Real-time Gross Settlement; Exchange Settlement Accounts; Batch Settlement",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.rba.gov.au/copyright/",
+          "license": {
+            "id": "CC BY 4.0",
+            "url": "https://www.rba.gov.au/copyright/",
+            "attribution": "Source: Reserve Bank of Australia (accessed 2026-12-07)",
+            "changes": "일반 원리를 한국어로 재작성했다. 상황과 수치는 Leren에서 작성했다."
+          }
+        }
+      ]
+    }
+  ]
+}

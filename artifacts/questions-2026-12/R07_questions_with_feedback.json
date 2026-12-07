@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R07-S0701-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-1",
     "target": "NORMAL_SLOT",
@@ -38,14 +38,14 @@
       "S0701-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0435"
+      "SUP_R07_LEREN_C1003"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R07-S0701-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-1",
     "target": "NORMAL_SLOT",
@@ -84,14 +84,14 @@
       "S0701-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0435"
+      "SUP_R07_LEREN_C1002"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R07-S0701-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-1",
     "target": "NORMAL_SLOT",
@@ -129,7 +129,7 @@
       "S0701-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0435"
+      "SUP_R07_LEREN_C1003"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
@@ -229,7 +229,7 @@
   },
   {
     "authoringQuestionId": "R07-S0702-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-2",
     "target": "NORMAL_SLOT",
@@ -268,6 +268,7 @@
       "S0702-C05"
     ],
     "sourceDocumentIds": [
+      "SUP_R07_LEREN_DEPOSIT_TYPES",
       "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -275,7 +276,7 @@
   },
   {
     "authoringQuestionId": "R07-S0703-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-3",
     "target": "NORMAL_SLOT",
@@ -312,6 +313,7 @@
       "S0703-C02"
     ],
     "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0703_CORE_1",
       "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -319,7 +321,7 @@
   },
   {
     "authoringQuestionId": "R07-S0703-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-3",
     "target": "NORMAL_SLOT",
@@ -357,15 +359,15 @@
       "S0703-C03"
     ],
     "sourceDocumentIds": [
-      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE",
-      "kdi_dic_847"
+      "SUP_R07_LEREN_S0703_CORE_1",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R07-S0703-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-3",
     "target": "NORMAL_SLOT",
@@ -402,15 +404,15 @@
       "S0703-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE",
-      "kdi_dic_847"
+      "SUP_R07_LEREN_S0703_CORE_1",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R07-S0704-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-4",
     "target": "NORMAL_SLOT",
@@ -447,7 +449,7 @@
       "S0704-C02"
     ],
     "sourceDocumentIds": [
-      "bok2026-0476",
+      "SUP_R07_LEREN_S0704_CORE_1",
       "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -455,7 +457,7 @@
   },
   {
     "authoringQuestionId": "R07-S0704-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-4",
     "target": "NORMAL_SLOT",
@@ -493,7 +495,7 @@
       "S0704-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0476",
+      "SUP_R07_LEREN_S0704_CORE_1",
       "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -501,7 +503,7 @@
   },
   {
     "authoringQuestionId": "R07-S0704-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 7,
     "stageKey": "7-4",
     "target": "NORMAL_SLOT",
@@ -539,6 +541,7 @@
       "S0704-C04"
     ],
     "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0704_CORE_1",
       "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
     ],
     "reviewStatus": "NOT_APPROVED",

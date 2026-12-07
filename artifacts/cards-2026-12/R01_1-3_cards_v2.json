@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R01",
+  "stageKey": "1-3",
+  "stageTitle": "수요·공급과 시장균형",
+  "assessmentStageId": "S0103",
+  "assessmentConceptRefs": [
+    "C0203"
+  ],
+  "learningObjective": "간단한 거래표에서 수요량과 공급량이 일치하는 가격을 읽는다.",
+  "cards": [
+    {
+      "authoringCardId": "S0103-AI-C0203",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "C0203",
+      "conceptName": "시장균형",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "사는 쪽과 파는 쪽의 수량이 맞을까요?",
+          "body": "같은 가격을 보더라도 사고 싶은 수량과 팔고 싶은 수량은 다를 수 있어요. 거래표에서는 두 쪽의 계획이 일치하는 가격을 찾아봐요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_LEREN_C0203",
+              "quote": "가격마다 살 의향이 있는 수량과 팔 의향이 있는 수량이 달라질 수 있다. 균형가격은 같은 가격에서 수요량과 공급량이 만나는 값이다. 균형거래량은 그때 양쪽에서 일치하는 수량이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "균형가격은 수요량과 공급량이 같은 가격",
+          "body": "수요량은 정해진 가격에서 구매자가 사려는 수량, 공급량은 판매자가 팔려는 수량이에요. 같은 가격의 두 수량이 일치할 때 그 가격을 균형가격, 그때 일치하는 수량을 균형거래량이라고 해요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_LEREN_C0203",
+              "quote": "가격마다 살 의향이 있는 수량과 팔 의향이 있는 수량이 달라질 수 있다. 균형가격은 같은 가격에서 수요량과 공급량이 만나는 값이다. 균형거래량은 그때 양쪽에서 일치하는 수량이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 | 동아리 간식 판매표",
+          "body": "같은 시간 동안의 간식 거래 의향을 표로 나타냈어요.\n가격 | 수요량 | 공급량\n1,000원 | 8개 | 4개\n2,000원 | 6개 | 6개\n3,000원 | 4개 | 8개\n사려는 양과 팔려는 양이 6개로 같은 행의 가격인 2,000원이 균형가격이에요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_LEREN_C0203",
+              "quote": "가상 시장에서 500원일 때 수요량 9개와 공급량 5개, 1,000원일 때 7개와 7개, 1,500원일 때 5개와 9개라면 균형은 1,000원에 7개다. 마지막 가격에서는 공급량이 수요량보다 4개 많다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "표의 같은 행 안에서 두 수량을 비교해요",
+          "body": "각 행에서 같은 가격의 수요량과 공급량을 비교해요. 수요량이 더 많으면 물건이 모자라고, 공급량이 더 많으면 물건이 남아요. 두 수량이 같으면 그 행의 가격이 균형가격이고, 두 수량 중 한쪽 값이 균형거래량이에요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_LEREN_C0203",
+              "quote": "가격마다 살 의향이 있는 수량과 팔 의향이 있는 수량이 달라질 수 있다. 균형가격은 같은 가격에서 수요량과 공급량이 만나는 값이다. 균형거래량은 그때 양쪽에서 일치하는 수량이다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R01_LEREN_C0203"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R01_LEREN_C0203",
+      "documentId": "SUP_R01_LEREN_C0203",
+      "title": "수요량과 공급량의 비교",
+      "documentVersion": "sha256:c689e268dcba55c3370bb14ed6f5b44df41596106f9da4f0a1bf0aea1840a48e",
+      "references": []
+    }
+  ]
+}

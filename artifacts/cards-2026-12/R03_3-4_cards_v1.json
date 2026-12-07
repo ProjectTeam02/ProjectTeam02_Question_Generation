@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R03",
+  "stageKey": "3-4",
+  "stageTitle": "대출이자와 상환",
+  "assessmentStageId": "S0304",
+  "assessmentConceptRefs": [
+    "C1204"
+  ],
+  "learningObjective": "같은 금리와 만기에서 원금이 줄어드는 시점으로 총이자 차이를 설명한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0304-AI-C1204",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C1204",
+      "conceptName": "대출이자와 상환",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "원금을 언제 갚느냐가 이자에 영향을 줘요",
+          "body": "빌린 돈과 금리, 갚기로 한 마지막 날이 같더라도 전체 이자는 달라질 수 있어요. 원금이 언제부터 줄어드는지에 따라 다음 기간의 이자 계산에 쓰는 잔액이 달라지기 때문이에요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_REPAYMENT_EXAMPLE",
+              "quote": "원금균등상환은 해마다 원금 60만 원을 갚고, 기간 초 원금 잔액에 따라 이자는 1년차 12만 원, 2년차 6만 원이다. 총이자는 18만 원이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "한꺼번에 갚기와 원금 나눠 갚기",
+          "body": "만기일시상환은 마지막에 원금을 한꺼번에 갚아요. 원금균등상환은 원금을 같은 금액으로 나눠 갚아요. 아래처럼 매년 말 이자를 내는 약정에서는 각 기간의 시작에 남은 원금에 약정 금리를 적용한 뒤, 기간별 이자를 더해 총이자를 비교해요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_REPAYMENT_EXAMPLE",
+              "quote": "만기일시상환은 2년 동안 해마다 이자 12만 원을 내고 2년 말에 원금 120만 원을 갚으므로 총이자는 24만 원이다."
+            },
+            {
+              "sourceId": "SUP_R03_LEREN_REPAYMENT_EXAMPLE",
+              "quote": "원금균등상환은 해마다 원금 60만 원을 갚고, 기간 초 원금 잔액에 따라 이자는 1년차 12만 원, 2년차 6만 원이다. 총이자는 18만 원이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 · 원금 200만 원을 2년 동안",
+          "body": "두 대출 모두 원금 200만 원, 연 5%, 2년 만기이고 매년 말 납부한다고 가정해요. 세금과 수수료는 없어요. 만기일시상환에서는 두 해 모두 200만 원이 기준이므로 이자는 10만 원씩, 총 20만 원이에요. 원금균등상환에서는 첫해 말 원금 100만 원을 갚으므로 이자는 첫해 10만 원, 둘째 해 5만 원으로 총 15만 원이에요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_REPAYMENT_EXAMPLE",
+              "quote": "만기일시상환은 2년 동안 해마다 이자 12만 원을 내고 2년 말에 원금 120만 원을 갚으므로 총이자는 24만 원이다."
+            },
+            {
+              "sourceId": "SUP_R03_LEREN_REPAYMENT_EXAMPLE",
+              "quote": "원금균등상환은 해마다 원금 60만 원을 갚고, 기간 초 원금 잔액에 따라 이자는 1년차 12만 원, 2년차 6만 원이다. 총이자는 18만 원이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "기간별로 남은 원금을 보세요",
+          "body": "금리와 만기가 같다면 기간별 원금 잔액을 비교해요. 금리가 0보다 높을 때 원금을 먼저 줄이면 이후 이자가 줄어요. 상환액에는 원금과 이자가 함께 들어갈 수 있으므로, 총이자는 이자 부분만 더해요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_REPAYMENT_EXAMPLE",
+              "quote": "원금균등상환은 해마다 원금 60만 원을 갚고, 기간 초 원금 잔액에 따라 이자는 1년차 12만 원, 2년차 6만 원이다. 총이자는 18만 원이다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R03_LEREN_REPAYMENT_EXAMPLE",
+      "documentId": "SUP_R03_LEREN_REPAYMENT_EXAMPLE",
+      "title": "만기일시상환과 원금균등상환 비교",
+      "documentVersion": "sha256:ce6d26fc34f67ba8f4200b222e8324fd33baa5a4cddc8ecf6064202d6cead5c8",
+      "references": [
+        {
+          "publisher": "한국소비자원 게시 금융감독원 e-금융교육센터",
+          "url": "https://www.kca.go.kr/smartconsumer/sub.do?menukey=7800&mode=view&no=1004546526",
+          "locator": "상환 방식 설명, 공공누리 제4유형 표시",
+          "purpose": "HUMAN_REVIEW_ONLY"
+        }
+      ]
+    }
+  ]
+}

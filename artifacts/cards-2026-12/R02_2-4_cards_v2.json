@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R02",
+  "stageKey": "2-4",
+  "stageTitle": "인플레이션의 원인",
+  "assessmentStageId": "S0204",
+  "assessmentConceptRefs": [
+    "C0706"
+  ],
+  "learningObjective": "주어진 단서가 수요 확대와 생산비 상승 중 어느 경로를 지지하는지 판단한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0204-AI-C0706",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "C0706",
+      "conceptName": "인플레이션의 원인",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "물가가 올랐다는 사실만으로 원인을 알까요?",
+          "body": "물가가 오르는 결과는 같아도 사람들이 더 많이 사려 했는지, 기업이 만드는 데 더 많은 비용이 들었는지에 따라 원인이 달라요. 무엇이 먼저 바뀌었는지 찾아봐요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0706",
+              "quote": "생산 능력에 비해 여러 업종에서 사려는 수요가 커지면 가격이 오를 수 있다. 여러 업종의 원재료·운송비 등이 올라 판매가격에 반영되는 경로도 있다. 여러 가격이 오르는 상황에서 주문량과 비용 정보가 있으면 어떤 경로가 작용했는지 살필 수 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "수요 확대와 생산비 상승의 두 경로",
+          "body": "재화와 서비스를 사려는 수요가 공급에 비해 크게 늘어 물가가 지속적으로 오르는 경로를 수요견인 인플레이션이라고 해요. 원자재나 노동 등 생산에 쓰는 비용의 상승이 판매가격에 반영돼 물가가 지속적으로 오르는 경로를 비용인상 인플레이션이라고 해요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0706",
+              "quote": "생산 능력에 비해 여러 업종에서 사려는 수요가 커지면 가격이 오를 수 있다. 여러 업종의 원재료·운송비 등이 올라 판매가격에 반영되는 경로도 있다. 여러 가격이 오르는 상황에서 주문량과 비용 정보가 있으면 어떤 경로가 작용했는지 살필 수 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 | 비슷한 물가 상승, 다른 단서",
+          "body": "가 지역에서는 생산비와 공급량에 변화가 거의 없는데 가계의 주문이 여러 업종에서 늘며 물가가 계속 올랐어요. 이 단서는 수요 확대를 지지해요. 나 지역에서는 주문 변화가 거의 없는데 원자재 비용이 여러 업종에서 올라 가격에 반영되었어요. 이 단서는 생산비 상승을 지지해요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0706",
+              "quote": "주문이 꾸준히 늘고 생산량은 제자리인 가상 지역에서는 수요 확대가 가격 상승을 설명할 수 있다. 원재료비도 늘어나 가격에 반영됐다면 비용 상승도 함께 설명에 들어갈 수 있다. 임금이 올라도 생산성이 개선돼 단위 비용이 그대로일 수 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "가격 변화와 원인을 구별해요",
+          "body": "가격 상승은 두 경로 모두에서 나타날 수 있고, 실제로 두 경로가 함께 작용할 수도 있어요. 다른 조건을 살피면서 주문이나 판매량이 늘었는지, 투입 비용이 올라 가격에 반영됐는지 비교해요. 가격이 올랐다는 정보만으로는 원인을 정할 수 없어요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0706",
+              "quote": "생산 능력에 비해 여러 업종에서 사려는 수요가 커지면 가격이 오를 수 있다. 여러 업종의 원재료·운송비 등이 올라 판매가격에 반영되는 경로도 있다. 여러 가격이 오르는 상황에서 주문량과 비용 정보가 있으면 어떤 경로가 작용했는지 살필 수 있다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R02_LEREN_C0706"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R02_LEREN_C0706",
+      "documentId": "SUP_R02_LEREN_C0706",
+      "title": "수요 확대와 비용 상승이 물가에 미치는 영향",
+      "documentVersion": "sha256:5db9c02e8e50e3f180eccb415b70dc7522c6d87caebeb1fc5d0e8219008992ff",
+      "references": [
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "Causes of Inflation",
+          "url": "https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html",
+          "locator": "Demand-pull inflation; Cost-push inflation",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.rba.gov.au/copyright/",
+          "license": {
+            "id": "CC BY 4.0",
+            "url": "https://www.rba.gov.au/copyright/",
+            "attribution": "Source: Reserve Bank of Australia (accessed 2026-12-07)",
+            "changes": "일반 원리를 한국어로 재작성했다. 상황과 수치는 Leren에서 작성했다."
+          }
+        }
+      ]
+    }
+  ]
+}

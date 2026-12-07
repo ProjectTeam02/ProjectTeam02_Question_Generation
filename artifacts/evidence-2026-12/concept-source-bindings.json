@@ -1,0 +1,440 @@
+[
+  {
+    "assessmentStageId": "S0101",
+    "conceptRef": "C0102",
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0102"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R01_LEREN_C0102": "sha256:0846b887756ca243e8de3ada80a7fdc4ed2cb051d6dc715a75feedd556f0c7be"
+    }
+  },
+  {
+    "assessmentStageId": "S0101",
+    "conceptRef": "C0103",
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_OPPORTUNITY_COST"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R01_LEREN_OPPORTUNITY_COST": "2026-12-07.1"
+    }
+  },
+  {
+    "assessmentStageId": "S0102",
+    "conceptRef": "C0104",
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0104"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R01_LEREN_C0104": "sha256:2e2d63d531cdc7306c54470a1ec5fe44ed9a6d4f7de2cb046640ce50fb79b845"
+    }
+  },
+  {
+    "assessmentStageId": "S0102",
+    "conceptRef": "C0105",
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0105"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R01_LEREN_C0105": "sha256:3b781af6d23bf2ddc70042f26da38036f90409715694c3220894511b3592b5a1"
+    }
+  },
+  {
+    "assessmentStageId": "S0103",
+    "conceptRef": "C0203",
+    "sourceDocumentIds": [
+      "SUP_R01_LEREN_C0203"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R01_LEREN_C0203": "sha256:c689e268dcba55c3370bb14ed6f5b44df41596106f9da4f0a1bf0aea1840a48e"
+    }
+  },
+  {
+    "assessmentStageId": "S0104",
+    "conceptRef": "C1001",
+    "sourceDocumentIds": [
+      "SUP_R01_FED_MONEY"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R01_FED_MONEY": "sha256:9bc2744c927fe7b4686f2915cc1d1fefdda2ce76666aa123e0ad787b5cf61723"
+    }
+  },
+  {
+    "assessmentStageId": "S0201",
+    "conceptRef": "C0701",
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0701"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R02_LEREN_C0701": "sha256:9c19bce0f5ffea82fac6c3883d5059bc8e1f5d6e3c2432def4027fafe3dad3b8"
+    }
+  },
+  {
+    "assessmentStageId": "S0201",
+    "conceptRef": "C0702",
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0702"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R02_LEREN_C0702": "sha256:42da1f45c577adbf1d5042b717416316f54c7db2454e1185aa27972a5e04ce61"
+    }
+  },
+  {
+    "assessmentStageId": "S0202",
+    "conceptRef": "C0703",
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0703"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R02_LEREN_C0703": "sha256:570aaa66685b37b33e4d02949482dbbdc347253621a6f79b6b515a68ca76c0f7"
+    }
+  },
+  {
+    "assessmentStageId": "S0202",
+    "conceptRef": "C0704",
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0704"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R02_LEREN_C0704": "sha256:35f44a1b538af989c99ddd456527787c71b0b2a302ba3d4bfe7ca2df7298d8b9"
+    }
+  },
+  {
+    "assessmentStageId": "S0203",
+    "conceptRef": "C0705",
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0705"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R02_LEREN_C0705": "sha256:7bab3366dd7171ece2168931269508c5a4cf9446276ec047cda412c5e55f0f95"
+    }
+  },
+  {
+    "assessmentStageId": "S0204",
+    "conceptRef": "C0706",
+    "sourceDocumentIds": [
+      "SUP_R02_LEREN_C0706"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R02_LEREN_C0706": "sha256:5db9c02e8e50e3f180eccb415b70dc7522c6d87caebeb1fc5d0e8219008992ff"
+    }
+  },
+  {
+    "assessmentStageId": "S0301",
+    "conceptRef": "C1101",
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_C1101"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R03_LEREN_C1101": "sha256:ad02293047500094758e218194b74cf5013725844acef122dc585307b43a8c65"
+    }
+  },
+  {
+    "assessmentStageId": "S0302",
+    "conceptRef": "C1102",
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_C1102"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R03_LEREN_C1102": "sha256:a696df14453ed4f437fbf4a2e880ac42f0ff3979af6c988e939453f19000fb5e"
+    }
+  },
+  {
+    "assessmentStageId": "S0303",
+    "conceptRef": "S0303:core:1",
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_S0303_CORE_1"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R03_LEREN_S0303_CORE_1": "sha256:f3db7b18f14be2b540f4ec43aa65540edb88cfdc6879651bbf48d008a2c937f1"
+    }
+  },
+  {
+    "assessmentStageId": "S0304",
+    "conceptRef": "C1204",
+    "sourceDocumentIds": [
+      "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R03_LEREN_REPAYMENT_EXAMPLE": "sha256:ce6d26fc34f67ba8f4200b222e8324fd33baa5a4cddc8ecf6064202d6cead5c8"
+    }
+  },
+  {
+    "assessmentStageId": "S0401",
+    "conceptRef": "C1301",
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1301",
+      "SUP_R04_LEREN_C1302"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R04_LEREN_C1301": "sha256:ffa9abd392775d43625b2cb3798804190d0e97df0510cac1cc323837f2421bfa",
+      "SUP_R04_LEREN_C1302": "sha256:ef87f6792150c396f69909a9f245aa530c183e73ccab0d93c08e0111135fbddb"
+    }
+  },
+  {
+    "assessmentStageId": "S0401",
+    "conceptRef": "C1302",
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1302"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R04_LEREN_C1302": "sha256:ef87f6792150c396f69909a9f245aa530c183e73ccab0d93c08e0111135fbddb"
+    }
+  },
+  {
+    "assessmentStageId": "S0402",
+    "conceptRef": "C1306",
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1306",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R04_LEREN_C1306": "sha256:544733140a84638fbdeb31a4d65e3b33d6d294d1201266ebbe7e5bd012516fb7",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES": "sha256:f49badfc59e4615581a880b1224a82a8498e34c98bc9dbdc83f6ff37b14afb8d"
+    }
+  },
+  {
+    "assessmentStageId": "S0403",
+    "conceptRef": "C1303",
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1303"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R04_LEREN_C1303": "sha256:adaabd0f2afc81feed39e6350815e93e9aba0b5ec01c94e98e66318f0fe10873"
+    }
+  },
+  {
+    "assessmentStageId": "S0404",
+    "conceptRef": "C1304",
+    "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1304",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R04_LEREN_C1304": "sha256:9f56bc80c7482a3f423eb4bf04137a9c985220054569cb595a75a662301b705f",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES": "sha256:f49badfc59e4615581a880b1224a82a8498e34c98bc9dbdc83f6ff37b14afb8d"
+    }
+  },
+  {
+    "assessmentStageId": "S0501",
+    "conceptRef": "C1701",
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_C1701"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R05_LEREN_C1701": "sha256:1fac71e54cd8c24cd478de93302b69275dae226558eade5fbf49edeb8676504d"
+    }
+  },
+  {
+    "assessmentStageId": "S0502",
+    "conceptRef": "C1702",
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "SUP_R05_SEC_BOND_YTM"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE": "sha256:92126ee9cf5b749c59a25e3db579443b7854fc2bed2f6ed18e661229ebbe46d2",
+      "SUP_R05_SEC_BOND_YTM": "sha256:42ec2076fbffe9d7c1801a088253c101523df923f7b62adb7be74dea31e99960"
+    }
+  },
+  {
+    "assessmentStageId": "S0503",
+    "conceptRef": "C1703",
+    "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "SUP_R05_SEC_BOND_YTM"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE": "sha256:92126ee9cf5b749c59a25e3db579443b7854fc2bed2f6ed18e661229ebbe46d2",
+      "SUP_R05_SEC_BOND_YTM": "sha256:42ec2076fbffe9d7c1801a088253c101523df923f7b62adb7be74dea31e99960"
+    }
+  },
+  {
+    "assessmentStageId": "S0504",
+    "conceptRef": "C1704",
+    "sourceDocumentIds": [
+      "SUP_R05_SEC_BOND_YTM"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R05_SEC_BOND_YTM": "sha256:42ec2076fbffe9d7c1801a088253c101523df923f7b62adb7be74dea31e99960"
+    }
+  },
+  {
+    "assessmentStageId": "S0601",
+    "conceptRef": "S0601:core:1",
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_S0601_CORE_1"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R06_LEREN_S0601_CORE_1": "sha256:7c0bd15d7166ccee11afd81dd34864847d5aa687bf2e79a27cd1e6207cddd7ed"
+    }
+  },
+  {
+    "assessmentStageId": "S0602",
+    "conceptRef": "S0602:core:1",
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION": "sha256:a021446afae9cb97c3befff1bad9371617428cf17a12b41693a805bf1ff2ab8d"
+    }
+  },
+  {
+    "assessmentStageId": "S0603",
+    "conceptRef": "C1706",
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION": "sha256:a021446afae9cb97c3befff1bad9371617428cf17a12b41693a805bf1ff2ab8d",
+      "SUP_R06_LEREN_DURATION_EXAMPLE": "sha256:d8f1f1da4c06fe0a91ce0a7594059062f7c4db1ac84f72073cd74f4f296a802a"
+    }
+  },
+  {
+    "assessmentStageId": "S0604",
+    "conceptRef": "S0604:core:1",
+    "sourceDocumentIds": [
+      "SUP_R06_LEREN_DURATION_EXAMPLE"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R06_LEREN_DURATION_EXAMPLE": "sha256:d8f1f1da4c06fe0a91ce0a7594059062f7c4db1ac84f72073cd74f4f296a802a"
+    }
+  },
+  {
+    "assessmentStageId": "S0701",
+    "conceptRef": "C1002",
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_C1002"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R07_LEREN_C1002": "sha256:e90527252f305ead4b4dfacec9a01e4d02ab32bdeda2e6f494783c248a859f64"
+    }
+  },
+  {
+    "assessmentStageId": "S0701",
+    "conceptRef": "C1003",
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_C1003"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R07_LEREN_C1003": "sha256:77d55486dcfa7c58d0d359c9dbd237131b0b979e05df4b453a44a97a63dc47c8"
+    }
+  },
+  {
+    "assessmentStageId": "S0702",
+    "conceptRef": "S0702:core:1",
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_DEPOSIT_TYPES",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R07_LEREN_DEPOSIT_TYPES": "sha256:33a09486bec517a5d9a7aaf6ca962ae75a02eff00f278233c76514d946c4c8b5",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY": "sha256:77d606a1de198c5238c10a4213d8f9764b7d5d57fd1587523d521ab24b1808ff"
+    }
+  },
+  {
+    "assessmentStageId": "S0703",
+    "conceptRef": "S0703:core:1",
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0703_CORE_1",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R07_LEREN_S0703_CORE_1": "sha256:277112512580cb8426fe3bac2ff4093baa540e9a49d0b7eb931b51ba025b6062",
+      "SUP_R07_LEREN_INSTALLMENT_EXAMPLE": "sha256:67b07a4f79c8fe81382ee57ed0bfd72cf6dfea90248e2d223128ac83e1823602"
+    }
+  },
+  {
+    "assessmentStageId": "S0704",
+    "conceptRef": "S0704:core:1",
+    "sourceDocumentIds": [
+      "SUP_R07_LEREN_S0704_CORE_1",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R07_LEREN_S0704_CORE_1": "sha256:4865cff239b4af2d81bb8653d0580498fe6aa7f7eb80620c808d2d34cb3e6e12",
+      "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY": "sha256:77d606a1de198c5238c10a4213d8f9764b7d5d57fd1587523d521ab24b1808ff"
+    }
+  },
+  {
+    "assessmentStageId": "S0801",
+    "conceptRef": "S0801:core:1",
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0801_CORE_1"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R08_LEREN_S0801_CORE_1": "sha256:192a789d74e55a94dcf58090beaaeb86881444a3c7f5a0f0efd9c10efa759e6f"
+    }
+  },
+  {
+    "assessmentStageId": "S0802",
+    "conceptRef": "S0802:core:1",
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0802_CORE_1"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R08_LEREN_S0802_CORE_1": "sha256:cc6f2f8c90bab4ca1eddebe7e954d617ef4c152a9166d564f7eae14b245c8d99"
+    }
+  },
+  {
+    "assessmentStageId": "S0803",
+    "conceptRef": "C1005",
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_C1005"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R08_LEREN_C1005": "sha256:ca4717853f6d440dd9d52bc3e6d936c67ed0403320f6b843ee6475ad3ecdd416"
+    }
+  },
+  {
+    "assessmentStageId": "S0804",
+    "conceptRef": "S0804:core:1",
+    "sourceDocumentIds": [
+      "SUP_R08_LEREN_S0804_CORE_1"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R08_LEREN_S0804_CORE_1": "sha256:f5d79c298d7e632e3c7fff233747ec522a8cce4ffcbef6445aa57e487f6b7d14"
+    }
+  },
+  {
+    "assessmentStageId": "S0901",
+    "conceptRef": "C1004",
+    "sourceDocumentIds": [
+      "SUP_R09_LEREN_C1004"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R09_LEREN_C1004": "sha256:42d2565647d17972ebda8732ff71e487848c138a79bbbfde40d33baa6d1f18db"
+    }
+  },
+  {
+    "assessmentStageId": "S0902",
+    "conceptRef": "C1006",
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LOAN_DEPOSIT"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R09_RBA_LOAN_DEPOSIT": "sha256:5beadf338e394fcc00bbee83de39f56be3ae908baf484fa245fce06c3f5b0214"
+    }
+  },
+  {
+    "assessmentStageId": "S0903",
+    "conceptRef": "S0903:core:1",
+    "sourceDocumentIds": [
+      "SUP_R09_RBA_LENDING_CONSTRAINTS"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R09_RBA_LENDING_CONSTRAINTS": "sha256:2de0adfb4201f217e15e3c52e1b21795d70b682ef68bc08654543c0ea5370925"
+    }
+  },
+  {
+    "assessmentStageId": "S0904",
+    "conceptRef": "C2803",
+    "sourceDocumentIds": [
+      "SUP_R09_FED_LIQUIDITY"
+    ],
+    "sourceDocumentVersions": {
+      "SUP_R09_FED_LIQUIDITY": "sha256:07aa5889c0654deae240b85360b0c9794e0744ca6673d8f4124241c7e4366857"
+    }
+  }
+]
