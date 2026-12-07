@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R03-S0301-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-1",
     "target": "NORMAL_SLOT",
@@ -39,14 +39,14 @@
       "S0301-C05"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_847"
+      "SUP_R03_LEREN_C1101"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-S0301-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-1",
     "target": "NORMAL_SLOT",
@@ -83,14 +83,14 @@
       "S0301-C04"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_847"
+      "SUP_R03_LEREN_C1101"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-S0301-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-1",
     "target": "NORMAL_SLOT",
@@ -127,14 +127,14 @@
       "S0301-C04"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_847"
+      "SUP_R03_LEREN_C1101"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-S0302-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-2",
     "target": "NORMAL_SLOT",
@@ -172,15 +172,14 @@
       "S0302-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0234",
-      "bok2026-0405"
+      "SUP_R03_LEREN_C1102"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-S0302-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-2",
     "target": "NORMAL_SLOT",
@@ -217,15 +216,14 @@
       "S0302-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0234",
-      "bok2026-0405"
+      "SUP_R03_LEREN_C1102"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-S0302-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-2",
     "target": "NORMAL_SLOT",
@@ -252,7 +250,7 @@
       {
         "text": "알 수 없어요. 앞으로 물가가 더 변할 수 있어요.",
         "isCorrect": false,
-        "feedbackText": "묻는 시점은 이미 끝난 1년 뒤예요. 그 다음의 물가는 이 비교에 필요하지 않아요."
+        "feedbackText": "묻는 시점은 예금을 맡긴 지 1년 뒤예요. 그 이후의 물가는 이 비교에 필요하지 않아요."
       }
     ],
     "explanation": "예금액과 같은 물건을 사는 비용이 모두 처음의 1.04배가 됐어요. 돈과 가격이 똑같은 비율로 움직여 이 돈으로 살 수 있는 양은 그대로예요.",
@@ -262,15 +260,14 @@
       "S0302-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0234",
-      "bok2026-0405"
+      "SUP_R03_LEREN_C1102"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-S0303-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-3",
     "target": "NORMAL_SLOT",
@@ -307,14 +304,14 @@
       "S0303-C02"
     ],
     "sourceDocumentIds": [
-      "bok2026-0044"
+      "SUP_R03_LEREN_S0303_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-S0303-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-3",
     "target": "NORMAL_SLOT",
@@ -352,15 +349,14 @@
       "S0303-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0044",
-      "bok2026-0007"
+      "SUP_R03_LEREN_S0303_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-S0303-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-3",
     "target": "NORMAL_SLOT",
@@ -398,8 +394,7 @@
       "S0303-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0044",
-      "bok2026-0007"
+      "SUP_R03_LEREN_S0303_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
@@ -495,7 +490,7 @@
   },
   {
     "authoringQuestionId": "R03-S0304-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-4",
     "target": "NORMAL_SLOT",
@@ -534,8 +529,7 @@
       "S0304-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R03_LEREN_REPAYMENT_EXAMPLE",
-      "kdi_dic_1267"
+      "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"

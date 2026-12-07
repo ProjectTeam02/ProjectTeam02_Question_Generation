@@ -212,6 +212,7 @@ class GenerationConstraints(ContractModel):
     questionCategory: Literal["CONCEPT", "COMPARISON", "SCENARIO", "APPLICATION"]
     correctChoiceNo: ChoiceNo
     guidance: str = Field(min_length=1, max_length=3000)
+    qualitativeOnly: bool = False
 
 
 class GenerationRequest(ContractModel):

@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R04-S0401-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-1",
     "target": "NORMAL_SLOT",
@@ -39,15 +39,14 @@
       "S0401-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0179",
-      "kdi_dic_847"
+      "SUP_R04_LEREN_C1301"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-S0401-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-1",
     "target": "NORMAL_SLOT",
@@ -85,15 +84,14 @@
       "S0401-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0179",
-      "kdi_dic_1220"
+      "SUP_R04_LEREN_C1302"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-S0401-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-1",
     "target": "NORMAL_SLOT",
@@ -130,15 +128,14 @@
       "S0401-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0179",
-      "kdi_dic_1220"
+      "SUP_R04_LEREN_C1302"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-S0402-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-2",
     "target": "NORMAL_SLOT",
@@ -176,6 +173,7 @@
       "S0402-C03"
     ],
     "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1306",
       "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -183,7 +181,7 @@
   },
   {
     "authoringQuestionId": "R04-S0402-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-2",
     "target": "NORMAL_SLOT",
@@ -220,7 +218,7 @@
       "S0402-C02"
     ],
     "sourceDocumentIds": [
-      "bok2026-0179",
+      "SUP_R04_LEREN_C1306",
       "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -228,7 +226,7 @@
   },
   {
     "authoringQuestionId": "R04-S0402-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-2",
     "target": "NORMAL_SLOT",
@@ -266,15 +264,15 @@
       "S0402-C04"
     ],
     "sourceDocumentIds": [
-      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
-      "bok2026-0179"
+      "SUP_R04_LEREN_C1306",
+      "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-S0403-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-3",
     "target": "NORMAL_SLOT",
@@ -311,14 +309,14 @@
       "S0403-C01"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_1220"
+      "SUP_R04_LEREN_C1303"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-S0403-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-3",
     "target": "NORMAL_SLOT",
@@ -356,15 +354,14 @@
       "S0403-C03"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_1220",
-      "bok2026-0179"
+      "SUP_R04_LEREN_C1303"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-S0403-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-3",
     "target": "NORMAL_SLOT",
@@ -394,7 +391,7 @@
         "feedbackText": "520,000원은 1.04를 한 번 곱한 첫해 말 금액이에요. 나처럼 두 번을 적용해야 2년 뒤 미래가치예요."
       }
     ],
-    "explanation": "첫해 말에는 520,000원이에요. 둘째 해에는 520,000원에 연 4%를 적용해 20,800원이 더 붙어요. 따라서 나의 540,800원이 맞고, 가는 이자가 해마다 20,000원이라고 본 단리 풀이예요.",
+    "explanation": "첫해 말 잔액은 520,000원이에요. 둘째 해 이자는 그 잔액의 4%인 20,800원이라 합계는 540,800원이에요. 따라서 ‘나’ 풀이가 맞아요. ‘가’는 두 해 모두 처음 원금에 이자를 붙인 단리 계산이에요.",
     "difficulty": "MEDIUM",
     "questionCategory": "COMPARISON",
     "evidenceCardIds": [
@@ -402,15 +399,14 @@
       "S0403-C04"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_1220",
-      "bok2026-0179"
+      "SUP_R04_LEREN_C1303"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R04-S0404-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-4",
     "target": "NORMAL_SLOT",
@@ -447,6 +443,7 @@
       "S0404-C02"
     ],
     "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1304",
       "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -454,7 +451,7 @@
   },
   {
     "authoringQuestionId": "R04-S0404-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-4",
     "target": "NORMAL_SLOT",
@@ -491,6 +488,7 @@
       "S0404-C03"
     ],
     "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1304",
       "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -498,7 +496,7 @@
   },
   {
     "authoringQuestionId": "R04-S0404-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 4,
     "stageKey": "4-4",
     "target": "NORMAL_SLOT",
@@ -535,6 +533,7 @@
       "S0404-C05"
     ],
     "sourceDocumentIds": [
+      "SUP_R04_LEREN_C1304",
       "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
     ],
     "reviewStatus": "NOT_APPROVED",

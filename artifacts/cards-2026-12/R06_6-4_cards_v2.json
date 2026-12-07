@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R06",
+  "stageKey": "6-4",
+  "stageTitle": "금리와 가격 민감도",
+  "assessmentStageId": "S0604",
+  "assessmentConceptRefs": [
+    "S0604:core:1"
+  ],
+  "learningObjective": "수정 듀레이션으로 작은 금리 변동에 따른 대략적인 가격 변화율을 해석한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0604-AI-S0604-CORE-1",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "S0604:core:1",
+      "conceptName": "작은 수익률 변화의 가격 근사",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "수익률이 조금 오를 때",
+          "body": "채권의 약정 지급액이 그대로인데 수익률이 조금 올랐어요. 가격이 얼마나 움직일지 대략 알고 싶다면, 수정 듀레이션과 수익률의 변동 폭을 함께 보면 돼요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_EXAMPLE",
+              "quote": "수정 듀레이션은 작은 수익률 변화에 대한 채권 가격 변화율을 1차로 근사하는 데 쓸 수 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "수익률 변화에 마이너스를 붙이는 이유",
+          "body": "작은 변화에서는 가격 변화율을 ‘−수정 듀레이션 × 수익률 변화량’으로 근사해요. 수익률 변화는 같은 기준으로 잰 새 수익률과 기존 수익률의 차이를 소수로 적어요. 일반적인 고정 지급 채권에서는 수익률 상승이 가격 하락으로 이어져 앞에 마이너스가 붙어요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_EXAMPLE",
+              "quote": "수정 듀레이션은 작은 수익률 변화에 대한 채권 가격 변화율을 1차로 근사하는 데 쓸 수 있다."
+            },
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_EXAMPLE",
+              "quote": "수정 듀레이션이 3이고 같은 기준의 수익률이 0.2%p 상승하는 가상 조건에서 가격 변화율은 −3 × 0.002 = −0.006, 즉 약 −0.6%다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시: 수익률이 0.2%p 오른 경우",
+          "body": "수정 듀레이션이 3인 채권의 연 수익률이 4.0%에서 4.2%로 올랐다고 해 볼게요. 변화량은 0.2%p, 소수로 +0.002예요. 가격 변화율은 −3 × 0.002 = −0.006이므로 가격은 약 0.6% 내려가요. 여기서 0.2%p는 수익률의 차이이고, 0.6%는 가격에 대한 변화율이에요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_EXAMPLE",
+              "quote": "수정 듀레이션이 3이고 같은 기준의 수익률이 0.2%p 상승하는 가상 조건에서 가격 변화율은 −3 × 0.002 = −0.006, 즉 약 −0.6%다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "방향과 얼마나 움직이는지 확인해요",
+          "body": "수익률이 오르면 가격은 내리는 방향으로, 수익률이 내리면 가격은 오르는 방향으로 움직여요. 같은 작은 수익률 변화라면 수정 듀레이션이 큰 채권이 가격 변화율의 크기도 더 커요. %p로 주어진 수익률 변화량을 소수로 바꿔 계산하고, 결과는 작은 변화에서의 백분율 근사로 읽어요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_EXAMPLE",
+              "quote": "수정 듀레이션은 작은 수익률 변화에 대한 채권 가격 변화율을 1차로 근사하는 데 쓸 수 있다."
+            },
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_EXAMPLE",
+              "quote": "수정 듀레이션이 3이고 같은 기준의 수익률이 0.2%p 상승하는 가상 조건에서 가격 변화율은 −3 × 0.002 = −0.006, 즉 약 −0.6%다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R06_LEREN_DURATION_EXAMPLE"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R06_LEREN_DURATION_EXAMPLE",
+      "documentId": "SUP_R06_LEREN_DURATION_EXAMPLE",
+      "title": "수정 듀레이션과 가격 변화의 1차 근사",
+      "documentVersion": "sha256:d8f1f1da4c06fe0a91ce0a7594059062f7c4db1ac84f72073cd74f4f296a802a",
+      "references": [
+        {
+          "publisher": "MIT OpenCourseWare",
+          "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/df418b972d36cd53ae5c375b8af61e53_MIT15_401F08_lec04.pdf#page=36",
+          "locator": "Fixed-Income Securities, PDF 36쪽 부근",
+          "purpose": "HUMAN_REVIEW_ONLY",
+          "policyUrl": "https://www.ocw.mit.edu/pages/privacy-and-terms-of-use/"
+        },
+        {
+          "publisher": "Federal Reserve FEDS",
+          "url": "https://www.federalreserve.gov/pubs/feds/2006/200628/",
+          "locator": "§2.4 Duration and Convexity",
+          "purpose": "HUMAN_REVIEW_ONLY"
+        }
+      ]
+    }
+  ]
+}

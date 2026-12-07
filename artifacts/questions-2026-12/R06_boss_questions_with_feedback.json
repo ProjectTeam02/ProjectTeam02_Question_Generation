@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R06-BOSS-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -40,14 +40,14 @@
       "S0601-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0206"
+      "SUP_R06_LEREN_S0601_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R06-BOSS-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -86,14 +86,14 @@
       "S0601-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0206"
+      "SUP_R06_LEREN_S0601_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R06-BOSS-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -131,15 +131,14 @@
       "S0602-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
-      "bok2026-0206"
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R06-BOSS-004",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -168,7 +167,7 @@
         "feedbackText": "1년 뒤와 3년 뒤 지급의 현재가치 3만 원과 1만 원을 서로 바꿔 적용한 값이에요."
       }
     ],
-    "explanation": "모든 지급의 현재가치는 10만 원이에요. 시점별 비중은 1년에 30%, 2년에 60%, 3년에 10%이므로 1 × 0.30 + 2 × 0.60 + 3 × 0.10 = 1.8년이에요.",
+    "explanation": "세 지급액의 현재가치 합계는 3만 원+1만 원+6만 원=10만 원이에요. 1년, 2년, 3년 뒤 지급의 비중은 각각 30%, 60%, 10%이므로 가중평균은 1×0.30+2×0.60+3×0.10=1.8년이에요.",
     "difficulty": "HARD",
     "questionCategory": "APPLICATION",
     "evidenceCardIds": [
@@ -177,15 +176,14 @@
       "S0602-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
-      "bok2026-0206"
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R06-BOSS-005",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -214,7 +212,7 @@
         "feedbackText": "비중은 같아도 50%를 곱하는 지급 시점이 2년 뒤에서 3년 뒤로 바뀌었어요."
       }
     ],
-    "explanation": "옮긴 지급이 평균에 더하는 값은 2 × 0.50에서 3 × 0.50으로 변해요. 다른 지급일과 비중은 그대로이므로 전체 평균은 0.5년 길어져요.",
+    "explanation": "현재가치 비중이 50%인 지급을 2년 뒤에서 3년 뒤로 옮겼어요. 다른 지급일과 비중은 그대로라서, 가중평균 지급 시점은 1년×0.50=0.5년 늦어져요.",
     "difficulty": "MEDIUM",
     "questionCategory": "APPLICATION",
     "evidenceCardIds": [
@@ -223,15 +221,14 @@
       "S0602-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
-      "bok2026-0206"
+      "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R06-BOSS-006",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -269,7 +266,6 @@
       "S0603-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0206",
       "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -277,7 +273,7 @@
   },
   {
     "authoringQuestionId": "R06-BOSS-007",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -315,7 +311,6 @@
       "S0603-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0206",
       "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -352,7 +347,7 @@
         "feedbackText": "수익률 변화 폭은 같지만 수정 듀레이션이 달라요. 가는 약 1.5%, 나는 약 0.5% 내려요."
       }
     ],
-    "explanation": "0.25%p는 소수로 0.0025예요. 가는 6 × 0.0025 = 1.5%, 나는 2 × 0.0025 = 0.5%만큼 각각 내려요. 기존 가격에 이를 곱하면 가는 약 1,500원, 나는 약 3,000원 하락해요.",
+    "explanation": "0.25%p를 소수로 쓰면 0.0025예요. 가격 하락률은 가 채권이 6×0.0025=1.5%, 나 채권이 2×0.0025=0.5%예요. 기존 가격에 적용하면 가 채권은 약 1,500원, 나 채권은 약 3,000원 내려요.",
     "difficulty": "HARD",
     "questionCategory": "APPLICATION",
     "evidenceCardIds": [

@@ -77,7 +77,10 @@ def pilot(tmp_path):
 
 def test_config_defines_17_slots_with_balanced_targets(pilot):
     config, data, _, _ = pilot
+    for filename in ("kdi_terms.json", "bok_terms_2026.json"):
+        (data / filename).unlink()
     prepared = prepare_topic(config, data)
+    assert prepared.provenance["datasetHashes"] == {}
     assert [len(s.slots) for s in prepared.stages] == [3, 3, 3, 3, 5]
     slots = [q for s in prepared.stages for q in s.slots]
     assert Counter(s.correctChoiceNo for s in slots) == {1: 5, 2: 4, 3: 4, 4: 4}
@@ -222,7 +225,15 @@ async def test_config_change_refuses_resume(pilot):
 
 @pytest.mark.asyncio
 async def test_dataset_change_refuses_resume(pilot):
-    _, data, _, arguments = pilot
+    config, data, _, arguments = pilot
+    registry_path = config.parent.parent / "concepts/economic-foundations.json"
+    registry = read_json(registry_path)
+    registry["concepts"][0]["sourceIds"] = ["kdi_dic_fixture"]
+    save(registry_path, registry)
+    save(data / "kdi_terms.json", [{
+        "id": "kdi_dic_fixture", "term": "테스트 모형",
+        "definition": "경제 모형은 조건을 정하고 중요한 관계를 단순하게 설명한다.",
+    }])
     await run(arguments("--demo", "--limit", "1"))
     path = data / "kdi_terms.json"
     value = read_json(path)
@@ -340,7 +351,10 @@ def test_requested_category_and_answer_position_are_code_checked(
 
 def test_missing_source_is_rejected_before_execution(pilot):
     config, data, _, _ = pilot
-    save(data / "bok_terms_2026.json", [])
+    pack_path = config.parent.parent / "evidence/economic-foundations-supplement.json"
+    pack = read_json(pack_path)
+    pack["documents"].pop()
+    save(pack_path, pack)
     with pytest.raises(ValueError, match="Missing source IDs"):
         prepare_topic(config, data)
 

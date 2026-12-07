@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R07",
+  "stageKey": "7-4",
+  "stageTitle": "예금의 유동성",
+  "assessmentStageId": "S0704",
+  "assessmentConceptRefs": [
+    "S0704:core:1"
+  ],
+  "learningObjective": "가계의 예정 지출에 맞춰 인출 조건과 유동성을 비교한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0704-AI-S0704-CORE-1",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "S0704:core:1",
+      "conceptName": "가계 자금의 인출 가능성",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "지출일에 바로 쓸 수 있나요?",
+          "body": "집에 필요한 물건을 다음 주까지 사야 해요. 맡긴 돈이 충분해도, 정해진 날 전에 찾으려면 계약을 끝내야 하는 경우가 있어요. 잔액과 함께 언제 어떤 조건으로 찾을 수 있는지 확인해 봐요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
+              "quote": "보통예금은 수시 인출이 가능하고, 정기예금은 만기 전에 전액을 찾으려면 계약을 해지하고 별도 이율을 적용받는다."
+            },
+            {
+              "sourceId": "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
+              "quote": "실제 중도해지 가능 여부와 이율은 약정에 따라 달라진다. 지출일까지 해지 없이 필요한 금액을 확보하는지와 해지를 통해 확보하는지를 구별한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "유동성은 쓰기 쉬운 정도",
+          "body": "유동성은 자산을 가치 손실 없이 얼마나 쉽고 빠르게 현금으로 바꿀 수 있는지를 뜻해요. 가계가 예금을 비교할 때는 지출일 전에 필요한 금액을 제때 찾을 수 있는지, 해지가 필요할 때 이율 조건은 어떤지 살펴봐요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
+              "quote": "실제 중도해지 가능 여부와 이율은 약정에 따라 달라진다. 지출일까지 해지 없이 필요한 금액을 확보하는지와 해지를 통해 확보하는지를 구별한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 · 다음 주에 필요한 30만 원",
+          "body": "두 가상 계좌에 각각 40만 원이 있어요. 보통예금은 수시 인출이 가능해 다음 주에 필요한 30만 원을 바로 꺼낼 수 있어요. 정기예금은 한 달 뒤 만기예요. 이 가상 약정에서는 미리 찾으려면 전액을 해지해야 하고, 만기 이율보다 낮은 중도해지 이율이 적용돼요. 이번 지출에는 해지 없이 꺼낼 수 있는 보통예금의 유동성이 더 높아요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
+              "quote": "보통예금은 수시 인출이 가능하고, 정기예금은 만기 전에 전액을 찾으려면 계약을 해지하고 별도 이율을 적용받는다."
+            },
+            {
+              "sourceId": "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
+              "quote": "실제 중도해지 가능 여부와 이율은 약정에 따라 달라진다. 지출일까지 해지 없이 필요한 금액을 확보하는지와 해지를 통해 확보하는지를 구별한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "지출일·금액·인출 약정 확인",
+          "body": "돈을 써야 할 날짜와 금액을 먼저 정하세요. 그날 필요한 금액을 해지 없이 꺼낼 수 있는지 확인하고, 미리 해지해야 한다면 실제 적용되는 이율을 살펴보세요. 만기 이율이 높아도 해지하는 경우의 이율은 다를 수 있어요. 실제 조건은 약정에 따라 달라져요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
+              "quote": "실제 중도해지 가능 여부와 이율은 약정에 따라 달라진다. 지출일까지 해지 없이 필요한 금액을 확보하는지와 해지를 통해 확보하는지를 구별한다."
+            },
+            {
+              "sourceId": "SUP_R07_LEREN_S0704_CORE_1",
+              "quote": "예금의 유동성은 필요한 때에 원하는 금액을 얼마나 빨리, 가치 손실 없이 쓸 수 있는지를 뜻한다. 만기, 입금까지 걸리는 시간, 일부 인출과 해지 가능 여부, 중도해지 이율을 함께 본다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R07_LEREN_S0704_CORE_1",
+        "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R07_LEREN_S0704_CORE_1",
+      "documentId": "SUP_R07_LEREN_S0704_CORE_1",
+      "title": "필요한 때 자금을 쓸 수 있는지 비교",
+      "documentVersion": "sha256:4865cff239b4af2d81bb8653d0580498fe6aa7f7eb80620c808d2d34cb3e6e12",
+      "references": []
+    },
+    {
+      "sourceId": "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
+      "documentId": "SUP_R07_SEOUL_DEPOSIT_TERMS_LIQUIDITY",
+      "title": "요구불예금·정기예금·정기적금과 만기 전 자금 사용",
+      "documentVersion": "sha256:77d606a1de198c5238c10a4213d8f9764b7d5d57fd1587523d521ab24b1808ff",
+      "references": [
+        {
+          "publisher": "서울특별시",
+          "title": "서울특별시_금융기관 예금 대출 및 어음 통계",
+          "url": "https://www.data.go.kr/data/15085324/fileData.do",
+          "locator": "공공데이터포털 항목의 용어 설명: 요구불예금·정기예금·정기적금",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+          "license": {
+            "id": "KOGL-TYPE-1",
+            "label": "공공누리 제1유형",
+            "url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "attribution": "서울특별시, 서울특별시_금융기관 예금 대출 및 어음 통계, 공공누리 제1유형",
+            "changes": "공개 용어 설명을 한국어 학습용으로 재서술하고 계약 조건은 Leren에서 가상으로 작성했다."
+          }
+        },
+        {
+          "publisher": "금융감독원",
+          "title": "은행업감독업무시행세칙",
+          "url": "https://www.law.go.kr/admRulLsInfoP.do?admRulId=2041117&efYd=0",
+          "locator": "제70조, 약정이율·중도해지이율·만기해지이율 등 공시 항목",
+          "purpose": "HUMAN_REVIEW_ONLY"
+        }
+      ]
+    }
+  ]
+}

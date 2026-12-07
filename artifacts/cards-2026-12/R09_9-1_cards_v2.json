@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R09",
+  "stageKey": "9-1",
+  "stageTitle": "은행의 대차대조표",
+  "assessmentStageId": "S0901",
+  "assessmentConceptRefs": [
+    "C1004"
+  ],
+  "learningObjective": "은행의 관점에서 대출·준비금·예금을 자산과 부채로 분류한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0901-AI-C1004",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "C1004",
+      "conceptName": "은행 대차대조표",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "예금 통장의 숫자를 은행에서 보면?",
+          "body": "내 통장에 들어 있는 예금은 내가 은행에 지급을 요구할 수 있는 돈이에요. 같은 예금을 은행 쪽 장부에 적을 때는 고객에게 돌려줘야 할 금액으로 봐요. 장부에서 자산과 부채가 어느 쪽에 들어갈지 은행의 관점으로 살펴봐요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R09_LEREN_C1004",
+              "quote": "은행 장부에서는 회수할 대출채권과 은행이 가진 준비금이 자산이며, 예금자에게 지급할 예금잔액은 부채다. 자본은 자산에서 부채를 뺀 값이다. 은행 장부와 고객 장부는 보는 주체가 달라 같은 금액의 성격도 달라질 수 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "은행이 받을 돈, 준비한 돈, 줘야 할 돈",
+          "body": "대차대조표는 어느 한 시점의 장부예요. 은행이 빌려주고 나중에 돌려받을 대출금과 지급에 써야 할 때를 대비해 보유하는 준비금은 자산이에요. 고객이 찾아갈 때 은행이 돌려줘야 하는 예금은 부채예요. 자산의 합계는 부채와 자본을 더한 금액과 같아요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R09_LEREN_C1004",
+              "quote": "은행 장부에서는 회수할 대출채권과 은행이 가진 준비금이 자산이며, 예금자에게 지급할 예금잔액은 부채다. 자본은 자산에서 부채를 뺀 값이다. 은행 장부와 고객 장부는 보는 주체가 달라 같은 금액의 성격도 달라질 수 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시. 은행과 고객의 장부 비교",
+          "body": "가은행에 고객 한 명이 있고, 은행 장부에는 예시에 나온 항목만 있다고 가정해요. 은행의 대출금 80만 원과 준비금 20만 원은 자산이라 합계가 100만 원이에요. 고객 예금은 부채 90만 원이고 자본은 10만 원이므로 부채와 자본을 더한 값도 100만 원이에요. 같은 예금 90만 원은 고객에게 돌려받을 권리, 은행에게 돌려줄 의무예요. 대출금 80만 원은 은행에게 돌려받을 권리, 고객에게 갚을 의무예요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R09_LEREN_C1004",
+              "quote": "가상 은행의 대출금 80만 원과 준비금 20만 원은 자산 100만 원이고 예금 75만 원은 부채이므로 자본은 25만 원이다. 서로 다른 고객의 예금과 대출을 임의로 차감하면 자산과 부채의 실제 규모가 드러나지 않는다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "누가 받을 권리를 갖나요?",
+          "body": "은행이 고객에게 빌려준 돈은 은행이 돌려받으므로 자산이에요. 고객이 맡긴 예금은 은행이 돌려줘야 하므로 부채예요. 준비금은 은행이 지급에 대비해 보유하는 자산이에요. 장부를 누구의 관점에서 보는지 먼저 정하면 대출과 예금을 헷갈리지 않아요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R09_LEREN_C1004",
+              "quote": "은행 장부에서는 회수할 대출채권과 은행이 가진 준비금이 자산이며, 예금자에게 지급할 예금잔액은 부채다. 자본은 자산에서 부채를 뺀 값이다. 은행 장부와 고객 장부는 보는 주체가 달라 같은 금액의 성격도 달라질 수 있다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R09_LEREN_C1004"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R09_LEREN_C1004",
+      "documentId": "SUP_R09_LEREN_C1004",
+      "title": "은행 장부의 자산과 부채",
+      "documentVersion": "sha256:42d2565647d17972ebda8732ff71e487848c138a79bbbfde40d33baa6d1f18db",
+      "references": []
+    }
+  ]
+}

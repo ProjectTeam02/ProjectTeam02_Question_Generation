@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R09",
+  "stageKey": "9-2",
+  "stageTitle": "대출과 예금창출",
+  "assessmentStageId": "S0902",
+  "assessmentConceptRefs": [
+    "C1006"
+  ],
+  "learningObjective": "대출 실행 순간 은행 장부 양쪽이 같은 금액만큼 늘어나는 과정을 설명한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0902-AI-C1006",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C1006",
+      "conceptName": "예금화폐 창출",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "대출금을 계좌로 받으면 은행 장부엔?",
+          "body": "가상 상황이에요. 서윤이가 가은행에서 대출을 받고 같은 가은행의 본인 계좌에 돈을 받았어요. 고객 계좌에 숫자가 늘어나는 그 순간, 은행 장부에는 어떤 항목이 같이 늘어날까요?",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R09_RBA_LOAN_DEPOSIT",
+              "quote": "은행이 대출을 실행하고 같은 은행의 차입자 계좌에 대출금을 넣으면, 회수할 대출금은 자산으로 늘고 고객에게 지급할 예금 잔액은 부채로 같은 금액만큼 늘어난다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "은행이 받을 대출금과 내줘야 할 예금",
+          "body": "대출이 실행되면 은행은 차입자에게 원금을 돌려받을 권리를 얻어요. 이 대출금이 은행의 자산이에요. 같은 은행의 차입자 계좌에 돈을 넣으면 고객이 사용할 수 있는 예금도 생겨요. 은행은 그 예금을 지급할 의무가 있으므로 같은 금액을 부채에 기록해요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R09_RBA_LOAN_DEPOSIT",
+              "quote": "회수할 대출금은 자산으로 늘고 고객에게 지급할 예금 잔액은 부채로 같은 금액만큼 늘어난다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시. 같은 은행 계좌에 30만 원 입금",
+          "body": "가은행이 서윤이에게 30만 원을 대출하고 같은 가은행의 서윤이 계좌에 넣어요. 수수료나 대손충당금, 다른 거래는 생략해요. 은행의 대출자산과 고객 예금부채가 각각 30만 원 늘어요. 이때 중앙은행 결제계좌에서 돈이 이동하지 않아 준비금은 그대로이고, 자산과 부채가 같은 금액만큼 늘어 자본도 그대로예요. 이후 서윤이가 예금 일부를 다른 은행 고객에게 보내고 두 은행이 중앙은행 결제계좌로 건별 결제하면, 그때 가은행의 고객 예금부채와 결제계좌 잔액이 송금액만큼 줄어요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R09_RBA_LOAN_DEPOSIT",
+              "quote": "은행이 대출을 실행하고 같은 은행의 차입자 계좌에 대출금을 넣으면, 회수할 대출금은 자산으로 늘고 고객에게 지급할 예금 잔액은 부채로 같은 금액만큼 늘어난다. 이 예제에서는 대출 실행 직후 은행 자본이 그대로다."
+            },
+            {
+              "sourceId": "SUP_R09_RBA_LOAN_DEPOSIT",
+              "quote": "차입자가 예금 일부를 다른 은행의 고객에게 보내고 중앙은행 결제계좌로 건별 결제하면, 송금 은행의 고객 예금부채와 결제계좌 잔액은 줄고 수취 은행의 두 잔액은 늘어난다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "대출 실행 순간을 따로 보기",
+          "body": "같은 은행 계좌에 대출금이 들어갔을 때는 대출금 자산과 고객 예금 부채를 함께 봐요. 두 항목이 같은 금액만큼 증가해요. 누군가가 그 예금을 다른 은행에 보내는 장면이 나오면 대출 실행 뒤의 거래로 구분해요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R09_RBA_LOAN_DEPOSIT",
+              "quote": "회수할 대출금은 자산으로 늘고 고객에게 지급할 예금 잔액은 부채로 같은 금액만큼 늘어난다."
+            },
+            {
+              "sourceId": "SUP_R09_RBA_LOAN_DEPOSIT",
+              "quote": "최초 대출 실행과 뒤이은 타행 결제는 시간과 장부 항목이 다른 두 거래다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R09_RBA_LOAN_DEPOSIT"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R09_RBA_LOAN_DEPOSIT",
+      "documentId": "SUP_R09_RBA_LOAN_DEPOSIT",
+      "title": "같은 은행에서 대출 실행과 예금 생성, 이후 타행 송금",
+      "documentVersion": "sha256:5beadf338e394fcc00bbee83de39f56be3ae908baf484fa245fce06c3f5b0214",
+      "references": [
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "Money in the Australian Economy",
+          "authors": [
+            "Emma Doherty",
+            "Ben Jackman",
+            "Emily Perry"
+          ],
+          "publishedDate": "2018-09-20",
+          "url": "https://www.rba.gov.au/publications/bulletin/2018/sep/money-in-the-australian-economy.html",
+          "locator": "Box B: Money Creation Case Study → A borrower arrives",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.rba.gov.au/copyright/",
+          "license": {
+            "id": "CC-BY-4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Source: Reserve Bank of Australia 2018",
+            "changes": "본문의 핵심 개념을 한국어로 재서술하고 사례와 금액은 Leren에서 작성했다."
+          }
+        },
+        {
+          "publisher": "Deutsche Bundesbank",
+          "title": "The role of banks, non-banks and the central bank in the money creation process",
+          "url": "https://www.bundesbank.de/en/publications/search/the-role-of-banks-non-banks-and-the-centralbank-in-the-money-creation-process-654284",
+          "locator": "2017년 4월 월보, 예시 1a 및 1b의 대출 실행과 타행 결제",
+          "purpose": "HUMAN_REVIEW_ONLY",
+          "policyUrl": "https://www.bundesbank.de/en/homepage/user-information/terms-of-use-642972?index=2"
+        },
+        {
+          "publisher": "Federal Reserve Board",
+          "title": "Understanding Bank Deposit Growth during the COVID-19 Pandemic",
+          "url": "https://www.federalreserve.gov/econres/notes/feds-notes/understanding-bank-deposit-growth-during-the-covid-19-pandemic-20220603.html",
+          "locator": "부록 Deposit Creation by Federal Reserve Asset Purchases and Commercial Bank Lending",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.federalreserve.gov/disclaimer.htm",
+          "license": {
+            "id": "FED_BOARD_PUBLIC_DOMAIN",
+            "url": "https://www.federalreserve.gov/disclaimer.htm",
+            "attribution": "Source: Board of Governors of the Federal Reserve System",
+            "changes": "신규 예금 생성과 은행 간 준비금 이동의 일반 원리를 확인했다."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R06-S0601-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-1",
     "target": "NORMAL_SLOT",
@@ -39,14 +39,14 @@
       "S0601-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0206"
+      "SUP_R06_LEREN_S0601_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R06-S0601-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-1",
     "target": "NORMAL_SLOT",
@@ -84,14 +84,14 @@
       "S0601-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0206"
+      "SUP_R06_LEREN_S0601_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R06-S0601-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-1",
     "target": "NORMAL_SLOT",
@@ -128,14 +128,14 @@
       "S0601-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0206"
+      "SUP_R06_LEREN_S0601_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R06-S0602-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-2",
     "target": "NORMAL_SLOT",
@@ -174,7 +174,6 @@
       "S0602-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0206",
       "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -182,7 +181,7 @@
   },
   {
     "authoringQuestionId": "R06-S0602-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-2",
     "target": "NORMAL_SLOT",
@@ -219,7 +218,6 @@
       "S0602-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0206",
       "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -227,7 +225,7 @@
   },
   {
     "authoringQuestionId": "R06-S0602-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-2",
     "target": "NORMAL_SLOT",
@@ -264,7 +262,6 @@
       "S0602-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0206",
       "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -318,7 +315,7 @@
   },
   {
     "authoringQuestionId": "R06-S0603-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-3",
     "target": "NORMAL_SLOT",
@@ -356,7 +353,6 @@
       "S0603-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0206",
       "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -364,7 +360,7 @@
   },
   {
     "authoringQuestionId": "R06-S0603-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 6,
     "stageKey": "6-3",
     "target": "NORMAL_SLOT",
@@ -401,7 +397,6 @@
       "S0603-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0206",
       "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
       "SUP_R06_LEREN_DURATION_EXAMPLE"
     ],

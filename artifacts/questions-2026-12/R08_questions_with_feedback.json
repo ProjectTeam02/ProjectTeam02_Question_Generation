@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R08-S0801-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 8,
     "stageKey": "8-1",
     "target": "NORMAL_SLOT",
@@ -38,14 +38,14 @@
       "S0801-C02"
     ],
     "sourceDocumentIds": [
-      "bok2026-0604"
+      "SUP_R08_LEREN_S0801_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R08-S0801-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 8,
     "stageKey": "8-1",
     "target": "NORMAL_SLOT",
@@ -82,14 +82,14 @@
       "S0801-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0334"
+      "SUP_R08_LEREN_S0801_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R08-S0801-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 8,
     "stageKey": "8-1",
     "target": "NORMAL_SLOT",
@@ -127,14 +127,14 @@
       "S0801-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0604"
+      "SUP_R08_LEREN_S0801_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R08-S0802-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 8,
     "stageKey": "8-2",
     "target": "NORMAL_SLOT",
@@ -173,16 +173,14 @@
       "S0802-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0602",
-      "bok2026-0632",
-      "bok2026-0022"
+      "SUP_R08_LEREN_S0802_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R08-S0802-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 8,
     "stageKey": "8-2",
     "target": "NORMAL_SLOT",
@@ -219,14 +217,14 @@
       "S0802-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0632"
+      "SUP_R08_LEREN_S0802_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R08-S0802-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 8,
     "stageKey": "8-2",
     "target": "NORMAL_SLOT",
@@ -265,16 +263,14 @@
       "S0802-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0602",
-      "bok2026-0632",
-      "bok2026-0022"
+      "SUP_R08_LEREN_S0802_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R08-S0803-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 8,
     "stageKey": "8-3",
     "target": "NORMAL_SLOT",
@@ -311,15 +307,14 @@
       "S0803-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0402",
-      "bok2026-0607"
+      "SUP_R08_LEREN_C1005"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R08-S0803-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 8,
     "stageKey": "8-3",
     "target": "NORMAL_SLOT",
@@ -356,15 +351,14 @@
       "S0803-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0402",
-      "bok2026-0607"
+      "SUP_R08_LEREN_C1005"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R08-S0803-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 8,
     "stageKey": "8-3",
     "target": "NORMAL_SLOT",
@@ -403,15 +397,14 @@
       "S0803-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0402",
-      "bok2026-0607"
+      "SUP_R08_LEREN_C1005"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R08-S0804-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 8,
     "stageKey": "8-4",
     "target": "NORMAL_SLOT",
@@ -448,15 +441,14 @@
       "S0804-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0639",
-      "bok2026-0477"
+      "SUP_R08_LEREN_S0804_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R08-S0804-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 8,
     "stageKey": "8-4",
     "target": "NORMAL_SLOT",
@@ -494,15 +486,14 @@
       "S0804-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0494",
-      "bok2026-0020"
+      "SUP_R08_LEREN_S0804_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R08-S0804-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 8,
     "stageKey": "8-4",
     "target": "NORMAL_SLOT",
@@ -539,8 +530,7 @@
       "S0804-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0020",
-      "bok2026-0477"
+      "SUP_R08_LEREN_S0804_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"

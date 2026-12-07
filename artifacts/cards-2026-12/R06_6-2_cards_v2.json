@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R06",
+  "stageKey": "6-2",
+  "stageTitle": "맥컬리 듀레이션",
+  "assessmentStageId": "S0602",
+  "assessmentConceptRefs": [
+    "S0602:core:1"
+  ],
+  "learningObjective": "지급 시점에 현재가치 비중을 곱해 맥컬리 듀레이션을 구한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0602-AI-S0602-CORE-1",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "S0602:core:1",
+      "conceptName": "맥컬리 듀레이션",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "금액이 큰 지급일을 더 반영해요",
+          "body": "1년 뒤와 2년 뒤에 돈을 주는 채권에서, 오늘 가치로 따졌을 때 대부분을 2년 뒤 지급에서 받는다고 해 볼게요. 그렇다면 평균 회수 시점은 두 날짜의 단순한 중간보다 둘째 날짜에 가까울 거예요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+              "quote": "맥컬리 듀레이션은 각 지급 시점에 해당 현금흐름의 현재가치 비중을 곱해 더한 값이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "현재가치 비중을 가중치로 쓰기",
+          "body": "먼저 각 지급액의 현재가치를 모두 더해요. 각 지급액의 현재가치를 이 합으로 나누면 그 지급의 비중이 돼요. 오늘부터 각 지급일까지의 기간에 해당 비중을 곱한 뒤 모두 더한 값이 맥컬리 듀레이션이에요. 기간을 년으로 입력하면 결과도 년 단위예요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+              "quote": "맥컬리 듀레이션은 각 지급 시점에 해당 현금흐름의 현재가치 비중을 곱해 더한 값이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시: 비중이 25%와 75%일 때",
+          "body": "1년 뒤 지급의 현재가치 비중이 25%, 2년 뒤 지급의 비중이 75%라고 해 볼게요. 1년 × 0.25 + 2년 × 0.75 = 1.75년이에요. 두 날짜의 단순 평균인 1.5년보다 늦어요. 2년 뒤 지급이 현재가치의 더 큰 부분을 차지하기 때문이에요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+              "quote": "1년과 2년에 두 번 지급하는 가상 약정에서 현재가치 비중이 각각 25%와 75%라면 맥컬리 듀레이션은 1 × 0.25 + 2 × 0.75 = 1.75년이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "현재가치로 바꾼 뒤 비중을 구해요",
+          "body": "먼저 지급액을 같은 시점인 오늘의 가치로 맞춰요. 할인 전 금액의 비중은 지급 시점에 따른 오늘 가치의 차이를 반영하지 못해요. 현재가치가 다르면 비중도 달라요. 현재가치 비중의 합이 100%인지 확인한 뒤, 각 지급일까지 남은 기간에 해당 비중을 곱해 더하세요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+              "quote": "맥컬리 듀레이션은 각 지급 시점에 해당 현금흐름의 현재가치 비중을 곱해 더한 값이다. 1년과 2년에 두 번 지급하는 가상 약정에서 현재가치 비중이 각각 25%와 75%라면 맥컬리 듀레이션은 1 × 0.25 + 2 × 0.75 = 1.75년이다. 별도의 연 1회 복리 가상 채권에서 맥컬리 듀레이션이 4.2년이고 연 수익률이 5%이면 수정 듀레이션은 4.2 ÷ 1.05 = 4.0이다. 수정 듀레이션은 작은 수익률 변화에 따른 가격 민감도를 읽는 데 사용한다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+      "documentId": "SUP_R06_LEREN_DURATION_WEIGHT_CONVERSION",
+      "title": "맥컬리 듀레이션 가중평균과 연 1회 복리 수정값 환산",
+      "documentVersion": "sha256:a021446afae9cb97c3befff1bad9371617428cf17a12b41693a805bf1ff2ab8d",
+      "references": [
+        {
+          "publisher": "Federal Deposit Insurance Corporation (FDIC)",
+          "title": "RMS Manual of Examination Policies, Section 7.1 — Sensitivity to Market Risk",
+          "url": "https://www.fdic.gov/resources/supervision-and-examinations/examination-policies-manual/section7-1.pdf#page=23",
+          "locator": "PDF 23쪽, Macaulay Duration Calculation 및 Modified Duration Calculation",
+          "purpose": "HUMAN_REVIEW_ONLY"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R04",
+  "stageKey": "4-4",
+  "stageTitle": "현재가치와 할인",
+  "assessmentStageId": "S0404",
+  "assessmentConceptRefs": [
+    "C1304"
+  ],
+  "learningObjective": "미래의 일시금을 할인해 오늘 같은 시점의 금액으로 비교한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0404-AI-C1304",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C1304",
+      "conceptName": "현재가치",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "지금 받는 돈과 내년에 받는 돈을 비교하려면?",
+          "body": "오늘 받을 수 있는 금액과 1년 뒤 받을 수 있는 금액을 비교해요. 액수만 나란히 보면 받는 시점의 차이를 놓치기 쉬워요. 먼저 두 금액을 같은 시점의 가치로 바꾸면 비교할 수 있어요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+              "quote": "할인율이 연 5%인 가상 조건에서 1년 후에 받을 105만 원의 현재가치는 100만 원이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "현재가치는 미래 금액을 오늘로 환산한 값",
+          "body": "미래에 받을 돈과 같은 값으로 비교할 수 있도록 오늘 금액으로 바꾼 것이 현재가치예요. 1년 뒤에 한 번 받을 돈이라면 미래 금액을 ‘1 + 연 할인율’로 나눠요. 1년 동안 같은 비율로 불리는 과정을 거꾸로 계산하는 셈이에요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+              "quote": "할인율이 연 5%인 가상 조건에서 1년 후에 받을 105만 원의 현재가치는 100만 원이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 · 1년 뒤 11만 원의 현재가치",
+          "body": "연 할인율은 10%이고 세금과 수수료는 없다고 가정해요. 1년 후 11만 원을 오늘 금액으로 바꾸면 11만 원 ÷ 1.10 = 10만 원이에요. 같은 조건에서 오늘 받는 10만 2천 원과 비교하면, 현재가치 기준으로 오늘 받는 돈이 2천 원 더 커요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+              "quote": "할인율이 연 5%인 가상 조건에서 1년 후에 받을 105만 원의 현재가치는 100만 원이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "오늘이라는 공통 기준에서 비교해요",
+          "body": "공통 할인율을 적용해 미래 금액을 오늘로 환산해요. 두 금액이 같은 시점으로 맞춰졌는지 확인한 뒤 크기를 비교하면 돼요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+              "quote": "할인율이 연 5%인 가상 조건에서 1년 후에 받을 105만 원의 현재가치는 100만 원이다."
+            },
+            {
+              "sourceId": "SUP_R04_LEREN_C1304",
+              "quote": "미래에 받는 돈을 오늘 기준의 값으로 바꾸는 계산이 할인이다. 연 복리로 한 해 앞당기려면 1 + 연 할인율로 한 번 나눈다. 기간이 두 해라면 같은 값을 두 번 나누고, 같은 시점의 같은 지급액에서는 더 높은 할인율이 더 작은 현재가치를 만든다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R04_LEREN_C1304",
+        "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R04_LEREN_C1304",
+      "documentId": "SUP_R04_LEREN_C1304",
+      "title": "할인율로 현재가치 구하기",
+      "documentVersion": "sha256:9f56bc80c7482a3f423eb4bf04137a9c985220054569cb595a75a662301b705f",
+      "references": []
+    },
+    {
+      "sourceId": "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+      "documentId": "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+      "title": "월복리의 단위와 1년 현재가치",
+      "documentVersion": "sha256:f49badfc59e4615581a880b1224a82a8498e34c98bc9dbdc83f6ff37b14afb8d",
+      "references": [
+        {
+          "publisher": "California State Board of Equalization",
+          "url": "https://boe.ca.gov/info/tvm/lesson9.html",
+          "locator": "Frequency of Compounding",
+          "purpose": "HUMAN_REVIEW_ONLY",
+          "policyUrl": "https://boe.ca.gov/info/conditofuse.htm"
+        },
+        {
+          "publisher": "OpenStax",
+          "url": "https://openstax.org/books/principles-finance-2e/pages/7-4-applications-of-tvm-in-finance",
+          "locator": "Principles of Finance 2e §7.4",
+          "purpose": "HUMAN_REVIEW_ONLY"
+        }
+      ]
+    }
+  ]
+}

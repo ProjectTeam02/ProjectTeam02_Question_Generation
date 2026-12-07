@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R02-S0201-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-1",
     "target": "NORMAL_SLOT",
@@ -22,7 +22,7 @@
         "feedbackText": "월급과 용돈은 소득이에요. 소비자물가지수에서 재는 것은 가구가 사는 품목의 가격이에요."
       },
       {
-        "text": "가구가 소비하는 여러 상품과 서비스의 가격을 종합한 변화",
+        "text": "일반 가구가 소비하는 여러 상품과 서비스의 가격 변화를 종합한 지표",
         "isCorrect": true
       },
       {
@@ -38,14 +38,14 @@
       "S0201-C02"
     ],
     "sourceDocumentIds": [
-      "bok2026-0347"
+      "SUP_R02_LEREN_C0702"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-S0201-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-1",
     "target": "NORMAL_SLOT",
@@ -83,15 +83,14 @@
       "S0201-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0243",
-      "bok2026-0347"
+      "SUP_R02_LEREN_C0701"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-S0201-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-1",
     "target": "NORMAL_SLOT",
@@ -128,15 +127,14 @@
       "S0201-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0243",
-      "bok2026-0347"
+      "SUP_R02_LEREN_C0702"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-S0202-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-2",
     "target": "NORMAL_SLOT",
@@ -173,15 +171,14 @@
       "S0202-C02"
     ],
     "sourceDocumentIds": [
-      "bok2026-0347",
-      "bok2026-0209"
+      "SUP_R02_LEREN_C0703"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-S0202-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-2",
     "target": "NORMAL_SLOT",
@@ -219,15 +216,14 @@
       "S0202-C02"
     ],
     "sourceDocumentIds": [
-      "bok2026-0347",
-      "bok2026-0209"
+      "SUP_R02_LEREN_C0703"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-S0202-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-2",
     "target": "NORMAL_SLOT",
@@ -265,15 +261,14 @@
       "S0202-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0209",
-      "bok2026-0211"
+      "SUP_R02_LEREN_C0704"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-S0203-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-3",
     "target": "NORMAL_SLOT",
@@ -310,14 +305,14 @@
       "S0203-C01"
     ],
     "sourceDocumentIds": [
-      "bok2026-0405"
+      "SUP_R02_LEREN_C0705"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-S0203-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-3",
     "target": "NORMAL_SLOT",
@@ -354,14 +349,14 @@
       "S0203-C02"
     ],
     "sourceDocumentIds": [
-      "bok2026-0405"
+      "SUP_R02_LEREN_C0705"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-S0203-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-3",
     "target": "NORMAL_SLOT",
@@ -398,15 +393,14 @@
       "S0203-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0405",
-      "kdi_dic_2907"
+      "SUP_R02_LEREN_C0705"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-S0204-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-4",
     "target": "NORMAL_SLOT",
@@ -444,15 +438,14 @@
       "S0204-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0353",
-      "bok2026-0298"
+      "SUP_R02_LEREN_C0706"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-S0204-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-4",
     "target": "NORMAL_SLOT",
@@ -490,15 +483,14 @@
       "S0204-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0298",
-      "bok2026-0353"
+      "SUP_R02_LEREN_C0706"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R02-S0204-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 2,
     "stageKey": "2-4",
     "target": "NORMAL_SLOT",
@@ -535,9 +527,7 @@
       "S0204-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0353",
-      "bok2026-0298",
-      "kdi_dic_1309"
+      "SUP_R02_LEREN_C0706"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"

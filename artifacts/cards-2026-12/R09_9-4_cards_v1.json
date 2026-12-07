@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R09",
+  "stageKey": "9-4",
+  "stageTitle": "유동성 위험과 지급불능",
+  "assessmentStageId": "S0904",
+  "assessmentConceptRefs": [
+    "C2803"
+  ],
+  "learningObjective": "은행의 당일 결제자금 부족과 자산 손실에 따른 지급불능을 구별한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0904-AI-C2803",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C2803",
+      "conceptName": "유동성 위기와 지급불능",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "내일 돈이 들어오는데 오늘 지급해야 한다면?",
+          "body": "가상 상황이에요. 한 은행이 내일 돌려받을 돈이 있는데 오늘 결제할 자금이 부족해요. 다른 은행은 자산 가치가 내려가서 자산을 모두 합쳐도 부채를 감당하기 어려워요. 각 은행에서 무엇을 비교해야 문제를 구별할 수 있을까요?",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R09_FED_LIQUIDITY",
+              "quote": "장부상 부채초과는 총부채가 총자산 가치보다 큰 상태다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "오늘의 결제자금과 장부 전체를 나눠 보기",
+          "body": "당일 자금이 부족한지 보려면 오늘 지급할 금액과 즉시 쓸 수 있는 자금을 비교해요. 이 학습 사례에서 지급불능의 위험을 자산 손실로 설명할 때는 손실을 반영한 총자산 가치와 총부채를 비교해요. 총부채가 총자산보다 큰 상태를 장부상 부채초과라고 해요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R09_FED_LIQUIDITY",
+              "quote": "단기 유동성 부족은 현재 지급해야 할 금액과 즉시 쓸 수 있는 현금 등 유동자금을 비교해 판단한다. 장부상 부채초과는 총부채가 총자산 가치보다 큰 상태다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시. 오늘 부족한 돈과 자산 손실",
+          "body": "가은행은 자산 120만 원, 부채 100만 원이에요. 오늘 지급할 30만 원 중 당장 쓸 수 있는 돈이 20만 원이고, 추가 조달이 어렵다면 10만 원이 모자라요. 자산은 부채보다 많지만 단기 유동성이 부족해요. 나은행은 오늘의 결제자금이 충분하다고 해요. 자산 손실을 반영한 총자산이 90만 원이고 부채가 100만 원이면 장부상 부채가 자산을 10만 원 초과해요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R09_FED_LIQUIDITY",
+              "quote": "가상 은행에서 단기 유동성 부족은 현재 지급해야 할 금액과 즉시 쓸 수 있는 현금 등 유동자금을 비교해 판단한다. 장부상 부채초과는 총부채가 총자산 가치보다 큰 상태다. 각각 판단에 필요한 값과 시점을 따로 제시한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "시점이 중요한지, 총액이 중요한지 보기",
+          "body": "유동성 판단에서는 ‘지금 낼 돈과 지금 쓸 돈’을, 부채초과 판단에서는 ‘손실을 반영한 자산 가치와 전체 부채’를 비교해요. 한 은행에 두 문제가 함께 생길 수도 있어요. 여기서는 경제 개념을 가상 장부로 설명해요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R09_FED_LIQUIDITY",
+              "quote": "각각 판단에 필요한 값과 시점을 따로 제시한다. 이 설명은 경제 개념과 가상 장부에 한정하며 국내 법률상 지급불능의 판정 기준으로 사용하지 않는다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R09_FED_LIQUIDITY"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R09_FED_LIQUIDITY",
+      "documentId": "SUP_R09_FED_LIQUIDITY",
+      "title": "단기 유동성 부족과 부채초과의 구분",
+      "documentVersion": "sha256:07aa5889c0654deae240b85360b0c9794e0744ca6673d8f4124241c7e4366857",
+      "references": [
+        {
+          "publisher": "Federal Reserve Board, Philip N. Jefferson",
+          "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20241008a.htm#fn5",
+          "locator": "A History of the Fed's Discount Window: 1913–2000, 각주 5",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.federalreserve.gov/disclaimer.htm",
+          "title": "A History of the Fed's Discount Window: 1913–2000",
+          "authors": [
+            "Philip N. Jefferson"
+          ],
+          "license": {
+            "id": "FED_BOARD_PUBLIC_DOMAIN",
+            "url": "https://www.federalreserve.gov/disclaimer.htm",
+            "attribution": "Source: Board of Governors of the Federal Reserve System",
+            "changes": "해당 구간을 한국어 학습용으로 재서술했다."
+          }
+        }
+      ]
+    }
+  ]
+}

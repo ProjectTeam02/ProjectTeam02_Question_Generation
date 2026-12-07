@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R01-BOSS-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -38,14 +38,14 @@
       "S0101-C02"
     ],
     "sourceDocumentIds": [
-      "bok2026-0161"
+      "SUP_R01_LEREN_C0102"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-BOSS-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -83,15 +83,14 @@
       "S0101-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0161",
-      "kdi_dic_733"
+      "SUP_R01_LEREN_OPPORTUNITY_COST"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-BOSS-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -128,14 +127,14 @@
       "S0101-C02"
     ],
     "sourceDocumentIds": [
-      "bok2026-0161"
+      "SUP_R01_LEREN_C0102"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-BOSS-004",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -160,11 +159,11 @@
         "feedbackText": "가와 다의 순편익은 둘 다 6점이에요. 같은 두 값만 보지 말고 나의 순편익도 계산해요."
       },
       {
-        "text": "편익에서 비용을 뺀 값이 가장 큰 나예요.",
+        "text": "편익에서 비용을 뺀 값이 가장 큰 나 장소예요.",
         "isCorrect": true
       }
     ],
-    "explanation": "편익에서 비용을 빼면 가는 6점, 나는 7점, 다는 6점이에요. 순편익이 가장 큰 나를 선택해요.",
+    "explanation": "가 장소의 순편익은 19−13=6점, 나 장소는 15−8=7점, 다 장소는 11−5=6점이에요. 순편익이 가장 큰 나 장소를 선택해요.",
     "difficulty": "MEDIUM",
     "questionCategory": "APPLICATION",
     "evidenceCardIds": [
@@ -172,14 +171,14 @@
       "S0102-C02"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_3033"
+      "SUP_R01_LEREN_C0104"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-BOSS-005",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -217,16 +216,14 @@
       "S0102-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0712",
-      "bok2026-0710",
-      "kdi_dic_3033"
+      "SUP_R01_LEREN_C0105"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-BOSS-006",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -264,16 +261,14 @@
       "S0102-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0712",
-      "bok2026-0710",
-      "kdi_dic_3033"
+      "SUP_R01_LEREN_C0105"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-BOSS-007",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -310,15 +305,14 @@
       "S0103-C04"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_1618",
-      "kdi_dic_609"
+      "SUP_R01_LEREN_C0203"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R01-BOSS-008",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 1,
     "stageKey": "1-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -355,8 +349,7 @@
       "S0103-C04"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_1618",
-      "kdi_dic_609"
+      "SUP_R01_LEREN_C0203"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"

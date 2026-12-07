@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R04",
+  "stageKey": "4-1",
+  "stageTitle": "단리와 복리",
+  "assessmentStageId": "S0401",
+  "assessmentConceptRefs": [
+    "C1301",
+    "C1302"
+  ],
+  "learningObjective": "두 번째 기간에 이자가 붙는 금액으로 단리와 복리를 구별한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0401-AI-C1301",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "C1301",
+      "conceptName": "단리",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "둘째 해에도 첫해와 같은 이자가 붙을까요?",
+          "body": "같은 금리로 2년 맡겨요. 첫해에 붙은 이자가 있어도, 둘째 해 이자를 어떤 금액에서 출발해 계산할지는 약정 방식에 따라 달라요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_C1301",
+              "quote": "단리에서는 매 기간 시작 때 자동으로 이전 이자가 원금에 보태지지 않는다. 기간 중 원금이 바뀌지 않는 단리 약정에서는 같은 원금에 같은 기간 이율을 적용하므로 발생하는 기간별 이자가 같다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "단리는 처음 넣은 돈에만 이자를 붙여요",
+          "body": "단리 방식에서 다시 이자를 계산할 때 기준은 처음 맡긴 원금이에요. 이미 생긴 이자는 둘째 기간의 이자 계산 원금에 더하지 않아요. 원금과 기간별 금리가 같으면 매 기간 같은 이자가 생겨요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_C1301",
+              "quote": "단리에서는 매 기간 시작 때 자동으로 이전 이자가 원금에 보태지지 않는다. 기간 중 원금이 바뀌지 않는 단리 약정에서는 같은 원금에 같은 기간 이율을 적용하므로 발생하는 기간별 이자가 같다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 · 두 해에 각각 1만 원",
+          "body": "20만 원을 연 5% 단리로 2년 동안 맡겨요. 추가 납입이나 인출, 세금과 수수료는 없다고 가정해요. 첫해 20만 원 × 5% = 1만 원이에요. 둘째 해에도 처음 들어간 20만 원에 5%를 적용하므로 1만 원이에요. 만기에 원금과 두 해 이자를 합쳐 22만 원이에요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_C1301",
+              "quote": "60만 원을 연 5% 단리로 2년 맡기면 연 이자는 각각 3만 원이다. 다른 납입이나 비용이 없다면 총이자는 6만 원이며 원리금은 66만 원이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "둘째 해의 이자 계산 기준을 확인해요",
+          "body": "둘째 기간에도 처음 원금만 이자 계산 기준이라면 단리예요. 같은 원금과 같은 이율을 매 기간 적용하면, 기간별 이자를 더해 전체 이자를 구할 수 있어요. 다른 약정과 비교할 때 먼저 같은 시점으로 맞춰요. 복리에서는 이전 이자가 남아 있으면 원금과 함께 다음 기간의 이자를 계산해요. 첫해 말 금액에 다시 (1 + 연 금리)를 곱하면 둘째 해 말 금액을 구할 수 있어요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_C1301",
+              "quote": "단리에서는 매 기간 시작 때 자동으로 이전 이자가 원금에 보태지지 않는다. 기간 중 원금이 바뀌지 않는 단리 약정에서는 같은 원금에 같은 기간 이율을 적용하므로 발생하는 기간별 이자가 같다."
+            },
+            {
+              "sourceId": "SUP_R04_LEREN_C1302",
+              "quote": "복리는 이자를 잔액에 더해 두면 다음 기간에 그 이자까지 이자 계산의 기준에 들어가는 방식이다. 이자 적용 직전 잔액과 한 기간의 이율을 곱해 새로 붙을 이자를 구한다. 이자를 꺼내 잔액이 다시 원금과 같아지면 이후 계산 기준도 그만큼 줄어든다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R04_LEREN_C1301",
+        "SUP_R04_LEREN_C1302"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    },
+    {
+      "authoringCardId": "S0401-AI-C1302",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "C1302",
+      "conceptName": "복리",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "첫해 이자도 원금에 더해질까요?",
+          "body": "첫해 이자가 원금에 더해지는 약정이라면, 둘째 해에는 더 커진 금액을 이자 계산 기준으로 삼아요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_C1302",
+              "quote": "복리는 이자를 잔액에 더해 두면 다음 기간에 그 이자까지 이자 계산의 기준에 들어가는 방식이다. 이자 적용 직전 잔액과 한 기간의 이율을 곱해 새로 붙을 이자를 구한다. 이자를 꺼내 잔액이 다시 원금과 같아지면 이후 계산 기준도 그만큼 줄어든다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "복리는 이전 이자에도 이자가 붙어요",
+          "body": "복리 방식은 먼저 생긴 이자를 일정한 시점에 원금에 더해요. 다음 기간에는 더해진 원리금 전체에 이율을 적용해요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_C1302",
+              "quote": "복리는 이자를 잔액에 더해 두면 다음 기간에 그 이자까지 이자 계산의 기준에 들어가는 방식이다. 이자 적용 직전 잔액과 한 기간의 이율을 곱해 새로 붙을 이자를 구한다. 이자를 꺼내 잔액이 다시 원금과 같아지면 이후 계산 기준도 그만큼 줄어든다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 · 둘째 해 기준이 21만 원",
+          "body": "20만 원을 연 5%에 2년 맡기고 매년 말 이자가 원금에 더해진다고 가정해요. 추가 납입이나 인출, 세금과 수수료는 없어요. 첫해 이자 1만 원이 더해져 21만 원이 돼요. 둘째 해에는 21만 원 × 5% = 1만 500원이 붙고, 만기 금액은 22만 500원이에요. 이 중 500원은 첫해 이자 1만 원에 붙은 둘째 해의 이자예요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_C1302",
+              "quote": "60만 원을 연 5%로 맡겨 이자를 매년 합치면 첫해 말 63만 원이다. 둘째 해 이자는 63만 원의 5%인 31,500원이다. 첫해 이자를 전부 인출했다면 둘째 해 초의 60만 원에 5%가 적용된다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "둘째 해 기준에 첫해 이자가 들어가는지 살펴요",
+          "body": "둘째 기간에 처음 돈과 먼저 생긴 이자가 모두 기준에 포함되면 복리예요. 첫 기간의 이자를 꺼내 원금만 남겨 뒀다면 그 이자에는 둘째 기간의 이자가 붙지 않아요. 이자가 얼마나 자주 원금에 더해지는지도 약정에서 확인해요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_C1302",
+              "quote": "복리는 이자를 잔액에 더해 두면 다음 기간에 그 이자까지 이자 계산의 기준에 들어가는 방식이다. 이자 적용 직전 잔액과 한 기간의 이율을 곱해 새로 붙을 이자를 구한다. 이자를 꺼내 잔액이 다시 원금과 같아지면 이후 계산 기준도 그만큼 줄어든다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R04_LEREN_C1302"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R04_LEREN_C1301",
+      "documentId": "SUP_R04_LEREN_C1301",
+      "title": "단리의 이자 기준",
+      "documentVersion": "sha256:ffa9abd392775d43625b2cb3798804190d0e97df0510cac1cc323837f2421bfa",
+      "references": []
+    },
+    {
+      "sourceId": "SUP_R04_LEREN_C1302",
+      "documentId": "SUP_R04_LEREN_C1302",
+      "title": "복리의 이자 기준",
+      "documentVersion": "sha256:ef87f6792150c396f69909a9f245aa530c183e73ccab0d93c08e0111135fbddb",
+      "references": []
+    }
+  ]
+}

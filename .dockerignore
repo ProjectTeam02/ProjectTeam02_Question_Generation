@@ -1,0 +1,14 @@
+*
+!Dockerfile
+!main.py
+!requirements.lock.txt
+!question_generation/
+!question_generation/**
+!schemas/
+!schemas/**
+!artifacts/
+!artifacts/evidence-2026-12/
+!artifacts/evidence-2026-12/rag-documents/
+!artifacts/evidence-2026-12/rag-documents/**
+**/__pycache__/
+**/*.pyc

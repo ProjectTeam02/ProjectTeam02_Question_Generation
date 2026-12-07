@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R03-BOSS-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -39,15 +39,14 @@
       "S0301-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0234",
-      "kdi_dic_847"
+      "SUP_R03_LEREN_C1101"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-BOSS-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -85,15 +84,14 @@
       "S0301-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0234",
-      "kdi_dic_847"
+      "SUP_R03_LEREN_C1101"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-BOSS-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -131,15 +129,14 @@
       "S0302-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0405",
-      "bok2026-0234"
+      "SUP_R03_LEREN_C1102"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-BOSS-004",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -168,7 +165,7 @@
         "feedbackText": "최초 예금액과 가격을 각각 100으로 놓으면 A는 106 ÷ 104, B는 104 ÷ 100이에요. 두 비율을 비교해요."
       }
     ],
-    "explanation": "처음 값이 각각 100이라면 A의 구매력은 106 ÷ 104로 약 1.9% 늘어요. B는 104 ÷ 100으로 4% 늘어요. 둘 다 살 수 있는 양이 늘었고 B의 증가 폭이 더 커요.",
+    "explanation": "A의 예금액은 1.06배, 물건값은 1.04배가 됐어요. 구매력은 1.06÷1.04로 약 1.019배가 돼 1.9% 늘어요. B는 예금액만 1.04배가 돼 구매력이 4% 늘었어요.",
     "difficulty": "MEDIUM",
     "questionCategory": "COMPARISON",
     "evidenceCardIds": [
@@ -177,15 +174,14 @@
       "S0302-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0405",
-      "bok2026-0234"
+      "SUP_R03_LEREN_C1102"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-BOSS-005",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -224,15 +220,14 @@
       "S0303-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0044",
-      "bok2026-0007"
+      "SUP_R03_LEREN_S0303_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-BOSS-006",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -271,15 +266,14 @@
       "S0303-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0044",
-      "bok2026-0007"
+      "SUP_R03_LEREN_S0303_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-BOSS-007",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -308,7 +302,7 @@
         "feedbackText": "A는 4월 1일에 이미 다시 정했어요. 그날의 낮아진 지표를 반영해 A의 금리가 내려가요."
       }
     ],
-    "explanation": "가산금리가 그대로여서 지표 하락 폭 1%p가 A의 4월 금리에 반영돼요. 5월에는 A가 연 3%, B가 연 4%예요.",
+    "explanation": "A의 금리는 4월 1일 조정 때 지표 하락 1%p를 반영해 연 3%가 돼요. B의 다음 조정일은 7월 1일이라 5월에는 아직 연 4%예요.",
     "difficulty": "MEDIUM",
     "questionCategory": "COMPARISON",
     "evidenceCardIds": [
@@ -318,15 +312,14 @@
       "S0303-C05"
     ],
     "sourceDocumentIds": [
-      "bok2026-0044",
-      "bok2026-0007"
+      "SUP_R03_LEREN_S0303_CORE_1"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R03-BOSS-008",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -365,7 +358,6 @@
       "S0304-C05"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_1267",
       "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -373,7 +365,7 @@
   },
   {
     "authoringQuestionId": "R03-BOSS-009",
-    "authoringVersion": 1,
+    "authoringVersion": 3,
     "topicNo": 3,
     "stageKey": "3-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -385,7 +377,7 @@
       {
         "text": "A가 2만 원 덜 내요.",
         "isCorrect": false,
-        "feedbackText": "A가 더 고르게 원금을 갚지만 총이자는 매년 초에 남은 잔액이 정해요. 둘째 해에 B의 잔액이 30만 원 더 작아요."
+        "feedbackText": "둘째 해 B의 이자가 3만 원 적고 셋째 해 B의 이자가 1만 원 많아요. 첫해 이자는 같아서 합하면 B가 2만 원 덜 내요."
       },
       {
         "text": "B가 2만 원 덜 내요.",
@@ -412,7 +404,6 @@
       "S0304-C05"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_1267",
       "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -420,7 +411,7 @@
   },
   {
     "authoringQuestionId": "R03-BOSS-010",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 3,
     "stageKey": "3-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -459,7 +450,6 @@
       "S0304-C05"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_1267",
       "SUP_R03_LEREN_REPAYMENT_EXAMPLE"
     ],
     "reviewStatus": "NOT_APPROVED",

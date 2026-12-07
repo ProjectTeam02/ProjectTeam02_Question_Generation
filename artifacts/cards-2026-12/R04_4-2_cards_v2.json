@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R04",
+  "stageKey": "4-2",
+  "stageTitle": "기간과 금리 단위",
+  "assessmentStageId": "S0402",
+  "assessmentConceptRefs": [
+    "C1306"
+  ],
+  "learningObjective": "기간금리와 복리 횟수를 같은 단위로 짝짓는다.",
+  "cards": [
+    {
+      "authoringCardId": "S0402-AI-C1306",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "C1306",
+      "conceptName": "기간·금리 단위 맞추기",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "1년 금리를 매달 그대로 적용할까요?",
+          "body": "예금 안내에 연이율이 쓰여 있고, 이자는 매달 원금에 더해진다고 해요. 금리의 기준 기간과 이자가 붙는 기간을 같게 맞춰야 몇 번, 어떤 비율을 적용할지 알 수 있어요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+              "quote": "명목 연이율 12%, 월복리, 6개월인 가상 조건에서는 월이율 1%를 6번 적용한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "금리의 시간 단위와 적용 횟수를 맞춰요",
+          "body": "표시 연이율(명목 연이율)을 한 해의 복리 횟수로 나누기로 한 약정에서는 그 몫이 한 번에 적용할 기간금리예요. 연 실효이율은 기간마다 이자를 원금에 더했을 때 1년 동안 실제로 잔액이 늘어난 비율이에요. 연 실효이율을 복리 횟수로 단순히 나눠 기간금리를 구하지 않아요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+              "quote": "명목 연이율 12%, 월복리, 6개월인 가상 조건에서는 월이율 1%를 6번 적용한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 · 분기마다 1.5%씩 세 번",
+          "body": "명목 연이율 6%를 한 해 네 분기로 균등하게 나누고, 분기 말마다 이자를 더하는 약정으로 9개월을 계산해요. 한 분기는 3개월이어서 기간금리는 6% ÷ 4 = 1.5%, 적용 횟수는 9개월 ÷ 3개월 = 3번이에요. 세금과 수수료는 없다고 가정해요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+              "quote": "명목 연이율 12%, 월복리, 6개월인 가상 조건에서는 월이율 1%를 6번 적용한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "한 번의 금리와 총 적용 횟수를 짝지어요",
+          "body": "연이율이 어떤 방식으로 표시됐는지 먼저 확인해요. 가령 반년 금리 5%의 두 배를 표시 연이율로 쓰면 10%예요. 하지만 실제로는 1.05 × 1.05 = 1.1025배가 되므로 연 실효이율은 10.25%예요. 기간금리를 분기 단위로 구했으면 전체 복리 횟수도 분기로 세어요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+              "quote": "명목 연이율 12%, 월복리, 6개월인 가상 조건에서는 월이율 1%를 6번 적용한다."
+            },
+            {
+              "sourceId": "SUP_R04_LEREN_C1306",
+              "quote": "약정이 명목 연이율을 1년의 적용 횟수로 나누도록 정하면 그 값이 한 번 적용하는 기간금리다. 전체 기간의 적용 횟수만큼 잔액에 1 + 기간금리를 곱한다. 연 실효이율은 1년간 합산을 모두 마친 성장률이라 단순히 12로 나눈 값은 월이율이 아니다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R04_LEREN_C1306",
+        "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R04_LEREN_C1306",
+      "documentId": "SUP_R04_LEREN_C1306",
+      "title": "복리의 기간금리와 횟수",
+      "documentVersion": "sha256:544733140a84638fbdeb31a4d65e3b33d6d294d1201266ebbe7e5bd012516fb7",
+      "references": []
+    },
+    {
+      "sourceId": "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+      "documentId": "SUP_R04_LEREN_COMPOUNDING_DISCOUNT_EXAMPLES",
+      "title": "월복리의 단위와 1년 현재가치",
+      "documentVersion": "sha256:f49badfc59e4615581a880b1224a82a8498e34c98bc9dbdc83f6ff37b14afb8d",
+      "references": [
+        {
+          "publisher": "California State Board of Equalization",
+          "url": "https://boe.ca.gov/info/tvm/lesson9.html",
+          "locator": "Frequency of Compounding",
+          "purpose": "HUMAN_REVIEW_ONLY",
+          "policyUrl": "https://boe.ca.gov/info/conditofuse.htm"
+        },
+        {
+          "publisher": "OpenStax",
+          "url": "https://openstax.org/books/principles-finance-2e/pages/7-4-applications-of-tvm-in-finance",
+          "locator": "Principles of Finance 2e §7.4",
+          "purpose": "HUMAN_REVIEW_ONLY"
+        }
+      ]
+    }
+  ]
+}

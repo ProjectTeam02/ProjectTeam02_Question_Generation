@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R02",
+  "stageKey": "2-1",
+  "stageTitle": "가격과 소비자물가지수",
+  "assessmentStageId": "S0201",
+  "assessmentConceptRefs": [
+    "C0701",
+    "C0702"
+  ],
+  "learningObjective": "여러 품목을 묶은 지수가 개별 가격과 어떻게 다른지 해석한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0201-AI-C0701",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C0701",
+      "conceptName": "가격과 물가수준",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "한 가지 값이 오르면 물가도 올랐을까요?",
+          "body": "자주 사는 물건의 가격이 오르면 물가가 모두 오른 듯 느껴질 수 있어요. 전체의 가격 수준을 판단하려면 다른 상품과 서비스의 가격도 함께 살펴봐야 해요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0701",
+              "quote": "한 물건의 가격은 그 물건 한 단위를 사는 데 내는 돈이다. 물가수준을 볼 때는 여러 상품과 서비스의 가격을 함께 본다. 묶음의 구매량이 일정하면 품목의 원래 지출 비중이 클수록 같은 가격 상승률이 전체 비용에 더 크게 반영된다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "물가수준은 여러 가격을 종합한 값",
+          "body": "가격은 한 품목을 사는 데 치르는 값이에요. 물가수준은 여러 상품과 서비스의 가격을, 각각이 지출에서 얼마나 중요한지도 고려해 한데 나타낸 수준이에요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0701",
+              "quote": "한 물건의 가격은 그 물건 한 단위를 사는 데 내는 돈이다. 물가수준을 볼 때는 여러 상품과 서비스의 가격을 함께 본다. 묶음의 구매량이 일정하면 품목의 원래 지출 비중이 클수록 같은 가격 상승률이 전체 비용에 더 크게 반영된다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 | 한 물건은 오르고 다른 물건은 내렸어요",
+          "body": "연필 한 자루와 공책 한 권만 각각 하나씩 산다고 가정해요. 처음엔 두 물건 모두 1,000원이었어요. 다음엔 연필이 1,200원, 공책이 800원이 되었어요. 연필값은 올랐지만 이 구매 묶음의 비용은 여전히 2,000원이에요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0701",
+              "quote": "가상 장바구니의 비용이 교통 30,000원과 간식 20,000원이다. 교통비만 10% 오르면 합계는 53,000원이 되어 6% 오른다. 간식값만 10% 오를 때의 합계 52,000원보다 변화가 크다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "판단 전에 가격이 가리키는 범위를 봐요",
+          "body": "어떤 하나가 오른 건 개별 가격의 변화예요. 여러 품목을 종합한 전체 수준도 올랐는지는 품목별 움직임과 비중을 함께 봐야 알 수 있어요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0701",
+              "quote": "한 물건의 가격은 그 물건 한 단위를 사는 데 내는 돈이다. 물가수준을 볼 때는 여러 상품과 서비스의 가격을 함께 본다. 묶음의 구매량이 일정하면 품목의 원래 지출 비중이 클수록 같은 가격 상승률이 전체 비용에 더 크게 반영된다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R02_LEREN_C0701"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    },
+    {
+      "authoringCardId": "S0201-AI-C0702",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "C0702",
+      "conceptName": "소비자물가지수(CPI)",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "소비자가 사는 것들을 한 숫자로 보면",
+          "body": "가계가 생활에서 구입하는 상품과 서비스는 많아요. 소비자물가지수는 여러 가격의 변화를 비교하기 쉽게 묶어 보여줘요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0702",
+              "quote": "소비자물가지수는 가계가 소비하는 상품·서비스의 가격 변화를 지출 비중으로 종합한다. 기준 시점을 100으로 놓으면 이후 지수 110은 그 기준에 견줘 10% 높다는 뜻이다. 두 지역의 지수가 서로 달라도 그 값만으로 어느 지역에서 같은 물건이 더 비싼지는 알 수 없다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "CPI는 기준 시점과 비교하는 물가지수",
+          "body": "소비자물가지수(CPI)는 일반 가구가 소비하는 여러 상품·서비스의 가격 변화를 종합한 지표예요. 가계 지출에서 많이 차지하는 품목의 변화가 더 크게 반영되고, 기준연도의 지수는 100으로 정해요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0702",
+              "quote": "소비자물가지수는 가계가 소비하는 상품·서비스의 가격 변화를 지출 비중으로 종합한다. 기준 시점을 100으로 놓으면 이후 지수 110은 그 기준에 견줘 10% 높다는 뜻이다. 두 지역의 지수가 서로 달라도 그 값만으로 어느 지역에서 같은 물건이 더 비싼지는 알 수 없다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 | 기준연도 지수를 100으로 놓기",
+          "body": "같은 품목을 같은 수량만큼 사는 단순한 구매 묶음을 가정해요. 기준연도에 10,000원, 비교 시점에 11,000원이 들면 이 묶음의 지수는 11,000÷10,000×100=110이에요. 지수 110은 이 묶음의 비용이 기준연도보다 10% 높다는 뜻이에요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0702",
+              "quote": "기준에 80,000원이 든 가상 묶음의 값이 88,000원이 되면 지수는 110이다. 여러 기간이 지난 뒤 지수가 110이 됐다면 10%는 기준 시점 대비 누적 변화다. 한 해의 변화율에는 직전 해 지수가 필요하다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "지수 110을 읽는 기준점은 100",
+          "body": "지수의 숫자는 기준연도 100과 비교해서 읽어요. 비교하려는 두 시점의 지수가 있어야 그 사이의 변화율을 구할 수 있어요. 같은 구매 묶음에서 한 품목만 오르면 묶음 전체의 추가 비용이 그 품목의 증가액이에요. 증가액을 그 품목의 상승률을 소수로 바꾼 값으로 나누면 인상 전 지출액을 구할 수 있어요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0702",
+              "quote": "소비자물가지수는 가계가 소비하는 상품·서비스의 가격 변화를 지출 비중으로 종합한다. 기준 시점을 100으로 놓으면 이후 지수 110은 그 기준에 견줘 10% 높다는 뜻이다. 두 지역의 지수가 서로 달라도 그 값만으로 어느 지역에서 같은 물건이 더 비싼지는 알 수 없다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R02_LEREN_C0702"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R02_LEREN_C0701",
+      "documentId": "SUP_R02_LEREN_C0701",
+      "title": "개별 가격과 물가수준",
+      "documentVersion": "sha256:9c19bce0f5ffea82fac6c3883d5059bc8e1f5d6e3c2432def4027fafe3dad3b8",
+      "references": [
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "Inflation and its Measurement",
+          "url": "https://www.rba.gov.au/education/resources/explainers/inflation-and-its-measurement.html",
+          "locator": "CPI calculation; limitations of the CPI",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.rba.gov.au/copyright/",
+          "license": {
+            "id": "CC BY 4.0",
+            "url": "https://www.rba.gov.au/copyright/",
+            "attribution": "Source: Reserve Bank of Australia (accessed 2026-12-07)",
+            "changes": "일반 원리를 한국어로 재작성했다. 상황과 수치는 Leren에서 작성했다."
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "SUP_R02_LEREN_C0702",
+      "documentId": "SUP_R02_LEREN_C0702",
+      "title": "소비자물가지수의 기준과 가중치",
+      "documentVersion": "sha256:42da1f45c577adbf1d5042b717416316f54c7db2454e1185aa27972a5e04ce61",
+      "references": [
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "Inflation and its Measurement",
+          "url": "https://www.rba.gov.au/education/resources/explainers/inflation-and-its-measurement.html",
+          "locator": "CPI calculation; limitations of the CPI",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.rba.gov.au/copyright/",
+          "license": {
+            "id": "CC BY 4.0",
+            "url": "https://www.rba.gov.au/copyright/",
+            "attribution": "Source: Reserve Bank of Australia (accessed 2026-12-07)",
+            "changes": "일반 원리를 한국어로 재작성했다. 상황과 수치는 Leren에서 작성했다."
+          }
+        }
+      ]
+    }
+  ]
+}

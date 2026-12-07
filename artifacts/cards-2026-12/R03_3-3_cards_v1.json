@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R03",
+  "stageKey": "3-3",
+  "stageTitle": "고정금리와 변동금리",
+  "assessmentStageId": "S0303",
+  "assessmentConceptRefs": [
+    "S0303:core:1"
+  ],
+  "learningObjective": "같은 대출에서 기준이 되는 금리가 바뀔 때 약정별 이자 변화를 구별한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0303-AI-S0303-CORE-1",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "S0303:core:1",
+      "conceptName": "고정·변동금리 약정",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "처음에는 같은 두 금리",
+          "body": "두 대출의 처음 금리가 같아도 다음 해에 내는 이자가 다를 수 있어요. 차이를 알려면 금리가 고정되는 기간과 변동금리를 다시 정하는 날짜를 확인해야 해요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_S0303_CORE_1",
+              "quote": "고정금리는 약정에서 정한 기간에 값이 유지된다. 변동금리는 계약상 정해진 조정 때 기준 지표와 가산금리 등을 적용해 다시 계산한다. 지표가 움직인 날짜와 대출에 새 비율이 적용되는 날짜를 구별한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "고정금리와 변동금리의 기준",
+          "body": "고정금리는 약정한 기간 동안 금리가 유지돼요. 변동금리는 약정에서 정한 날에 대출에 쓰는 기준 지표를 반영해 금리가 다시 정해져요. 약정이 ‘기준 지표 금리 + 고정 가산금리’라면, 가산금리가 그대로인 동안 기준 지표의 변화가 대출금리에 반영돼요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_S0303_CORE_1",
+              "quote": "고정금리는 약정에서 정한 기간에 값이 유지된다. 변동금리는 계약상 정해진 조정 때 기준 지표와 가산금리 등을 적용해 다시 계산한다. 지표가 움직인 날짜와 대출에 새 비율이 적용되는 날짜를 구별한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 · 재산정일에 기준 지표가 오를 때",
+          "body": "원금이 100만 원으로 유지되고, 연말에 이자를 내며 수수료는 없다고 가정해요. 고정 약정은 연 4%, 변동 약정은 ‘기준 지표 + 1%p’이고 매년 초 다시 정해요. 기준 지표가 첫해 3%에서 둘째 해 초 4%로 오르면, 둘째 해 고정 약정의 이자는 4만 원, 변동 약정의 이자는 연 5%에 해당하는 5만 원이에요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_S0303_CORE_1",
+              "quote": "반년마다 조정하는 가상 약정의 기준이 2.5%, 고정 가산금리가 1.0%p라면 조정 직후 연 3.5%가 적용된다. 한 달 뒤 지표가 3.0%가 되어도 다음 조정일까지 연 3.5%라는 조건이면 중간 달의 대출금리는 그대로다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "언제, 어느 금리가 달라지는지 살펴요",
+          "body": "고정 약정에서는 같은 원금과 기간에 적용하는 금리가 그대로예요. 변동 약정에서는 기준 지표가 바뀌어도 약정으로 정한 재산정일을 확인해야 해요. 재산정 뒤 원금과 적용 기간이 같으면 새 금리가 높은 쪽의 해당 기간 이자가 커요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R03_LEREN_S0303_CORE_1",
+              "quote": "고정금리는 약정에서 정한 기간에 값이 유지된다. 변동금리는 계약상 정해진 조정 때 기준 지표와 가산금리 등을 적용해 다시 계산한다. 지표가 움직인 날짜와 대출에 새 비율이 적용되는 날짜를 구별한다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R03_LEREN_S0303_CORE_1"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R03_LEREN_S0303_CORE_1",
+      "documentId": "SUP_R03_LEREN_S0303_CORE_1",
+      "title": "약정 기간의 고정금리와 재산정하는 변동금리",
+      "documentVersion": "sha256:f3db7b18f14be2b540f4ec43aa65540edb88cfdc6879651bbf48d008a2c937f1",
+      "references": []
+    }
+  ]
+}

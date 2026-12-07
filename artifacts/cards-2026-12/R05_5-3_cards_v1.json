@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R05",
+  "stageKey": "5-3",
+  "stageTitle": "만기수익률",
+  "assessmentStageId": "S0503",
+  "assessmentConceptRefs": [
+    "C1703"
+  ],
+  "learningObjective": "약정 현금흐름의 현재가치를 매입가격에 맞추는 수익률을 찾는다.",
+  "cards": [
+    {
+      "authoringCardId": "S0503-AI-C1703",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C1703",
+      "conceptName": "채권수익률(YTM)",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "같은 이자를 받으면 수익률도 같을까요?",
+          "body": "같은 채권을 두 사람이 서로 다른 가격에 샀다고 생각해 보세요. 두 사람에게 약속된 이자와 원금은 같지만, 그 돈을 받기 위해 오늘 낸 금액은 달라요. 이 차이가 만기수익률에 반영돼요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_SEC_BOND_YTM",
+              "quote": "약정 지급액과 지급 시점이 같은 현금흐름을 전제로 하면 더 낮은 매입가격은 더 높은 만기수익률에 대응한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "매입가격과 일치시키는 할인율",
+          "body": "만기수익률(YTM)은 약속된 현금흐름을 만기까지 받는다는 전제에서, 각 지급액을 할인한 합이 매입가격과 같아지게 하는 수익률이에요. 표면금리는 액면가를 기준으로 약정 이자를 정하는 비율이에요. YTM을 찾을 때는 이미 정해진 이자액과 원금을 두고 할인율을 바꿔 봐요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+              "quote": "관측 가격이 100만 원이면 이 후보 중 가격을 맞추는 수익률은 5%다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시: 후보 수익률 고르기",
+          "body": "연말에 한 번씩 지급하는 2년 만기 채권이 1년 후 5만 원, 2년 후 105만 원을 준다고 해 볼게요. 연 할인율이 4%, 5%, 6%일 때 계산한 가격은 각각 약 1,018,861원, 1,000,000원, 981,666원이에요. 매입가격이 1,000,000원이면 이를 맞추는 연 만기수익률은 5%예요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+              "quote": "액면가 100만 원, 연 쿠폰금리 5%, 만기 2년, 연말 연 1회 지급인 가상 채권은 1년 후 5만 원, 2년 후 105만 원을 지급한다."
+            },
+            {
+              "sourceId": "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+              "quote": "후보 할인율 4%, 5%, 6%에서 반올림 전 현재가치를 합한 뒤 원 단위로 반올림한 가격은 각각 1,018,861원, 1,000,000원, 981,666원이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "약정 이자율과 매입 수익률의 기준",
+          "body": "액면가에 곱해 연 약정 이자를 정하는 것은 표면금리예요. 실제 매입가격과 약정 현금흐름의 현재가치를 일치시키는 것은 만기수익률이에요. 약정 현금흐름이 같으면 더 싸게 산 채권의 만기수익률이 더 높아요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R05_SEC_BOND_YTM",
+              "quote": "약정 지급액과 지급 시점이 같은 현금흐름을 전제로 하면 더 낮은 매입가격은 더 높은 만기수익률에 대응한다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+        "SUP_R05_SEC_BOND_YTM"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "documentId": "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "title": "연 1회 지급 가상 채권의 현금흐름과 수익률별 가격",
+      "documentVersion": "sha256:92126ee9cf5b749c59a25e3db579443b7854fc2bed2f6ed18e661229ebbe46d2",
+      "references": [
+        {
+          "publisher": "U.S. Department of the Treasury",
+          "title": "31 CFR Part 356, Appendix B — Formulas and Tables",
+          "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-II/subchapter-A/part-356/appendix-Appendix%20B%20to%20Part%20356",
+          "locator": "§II, 수익률을 가격으로 환산하는 식과 현재가치 계수",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.govinfo.gov/about/policies",
+          "license": {
+            "id": "U.S. Government regulation",
+            "url": "https://www.govinfo.gov/about/policies",
+            "attribution": "U.S. Department of the Treasury, 31 CFR Part 356, Appendix B §II",
+            "changes": "원문 산식의 할인 원리를 참고해 연 1회 지급 예제와 수치를 Leren에서 별도로 작성했다."
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "SUP_R05_SEC_BOND_YTM",
+      "documentId": "SUP_R05_SEC_BOND_YTM",
+      "title": "같은 현금흐름을 가진 채권의 가격과 만기수익률",
+      "documentVersion": "sha256:42ec2076fbffe9d7c1801a088253c101523df923f7b62adb7be74dea31e99960",
+      "references": [
+        {
+          "publisher": "U.S. Securities and Exchange Commission",
+          "url": "https://www.sec.gov/investor/pubs/ib_corporatebonds.pdf#page=3",
+          "locator": "Investor Bulletin: What Are Corporate Bonds?, PDF 3쪽",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.sec.gov/about/privacy-information",
+          "title": "Investor Bulletin: What Are Corporate Bonds?",
+          "license": {
+            "id": "SEC_PUBLIC_INFORMATION",
+            "url": "https://www.sec.gov/about/privacy-information",
+            "attribution": "Source: U.S. Securities and Exchange Commission, Investor Bulletin: What Are Corporate Bonds?",
+            "changes": "기관 비교표의 수치를 유지하고 본문은 한국어 학습용으로 재서술했다."
+          },
+          "htmlUrl": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/what-are"
+        }
+      ]
+    }
+  ]
+}

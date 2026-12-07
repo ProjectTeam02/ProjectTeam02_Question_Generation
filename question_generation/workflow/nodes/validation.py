@@ -37,10 +37,14 @@ def validation_nodes(dependencies: WorkflowDependencies):
             "content_result": None,
             "issues": data["issues"],
         }
+        qualitative_retry = (request.generationConstraints is not None
+                             and request.generationConstraints.qualitativeOnly
+                             and any(issue.code == "CALCULATION_CHECK_NOT_SUPPORTED" for issue in checks.issues))
         if (
             checks.structure != "PASS"
             or checks.officialValues != "PASS"
             or checks.calculation == "FAIL"
+            or qualitative_retry
         ):
             return {
                 **update,

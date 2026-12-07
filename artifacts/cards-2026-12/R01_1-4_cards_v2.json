@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R01",
+  "stageKey": "1-4",
+  "stageTitle": "화폐의 기능",
+  "assessmentStageId": "S0104",
+  "assessmentConceptRefs": [
+    "C1001"
+  ],
+  "learningObjective": "생활 장면에서 돈이 수행하는 기능을 구별한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0104-AI-C1001",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C1001",
+      "conceptName": "화폐의 기능",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "문구점에서 돈은 무슨 일을 할까?",
+          "body": "문구점에서 공책 가격표를 보고, 값을 내고, 남은 돈을 지갑에 넣어 두는 장면을 떠올려 보자. 세 장면 모두에 돈이 관련돼 있지만, 돈이 하는 일은 서로 다르다. 이 카드에서는 돈이 하는 일을 장면마다 구별하는 기준을 익힌다.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_FED_MONEY",
+              "quote": "가치의 척도는 여러 재화나 서비스의 가격을 공통 단위로 표시하고 비교하는 기능이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "화폐의 세 가지 기능",
+          "body": "교환의 매개는 거래할 때 값을 치르는 기능이다. 가치의 척도는 여러 재화와 서비스의 가격을 공통 단위로 표시하고 비교하는 기능이다. 가치의 저장은 받은 돈을 보관해 나중에 쓸 수 있게 하는 기능이다. 구별할 때는 '값을 치르는가, 가격을 표시하고 비교하는가, 보관해 나중에 쓰는가'를 묻는다.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_FED_MONEY",
+              "quote": "교환의 매개는 재화나 서비스를 거래할 때 값을 치르는 기능이다. 가치의 척도는 여러 재화나 서비스의 가격을 공통 단위로 표시하고 비교하는 기능이다."
+            },
+            {
+              "sourceId": "SUP_R01_FED_MONEY",
+              "quote": "가치의 저장은 받은 돈을 보관해 나중에 사용할 수 있는 기능이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시: 민지의 문구점 나들이",
+          "body": "가상 예시다. 민지는 5,000원을 가지고 문구점에 갔다. 공책 1,000원과 펜 1,500원이라는 가격표를 보고 비교했다. 이는 가치의 척도다. 두 물건 값 2,500원을 내고 샀다. 이는 교환의 매개다. 남은 2,500원(5,000-2,500)은 저금통에 넣어 다음 주에 쓰기로 했다. 이는 가치의 저장이다. 가격은 실제 상품 조건이 아니라 설명을 위한 가정이다.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_FED_MONEY",
+              "quote": "가치의 척도는 여러 재화나 서비스의 가격을 공통 단위로 표시하고 비교하는 기능이다. 가치의 저장은 받은 돈을 보관해 나중에 사용할 수 있는 기능이다."
+            },
+            {
+              "sourceId": "SUP_R01_FED_MONEY",
+              "quote": "교환의 매개는 재화나 서비스를 거래할 때 값을 치르는 기능이다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "문제를 풀기 전 판단 기준",
+          "body": "장면에서 돈이 어떤 행동으로 쓰였는지 먼저 찾는다. 값을 치르면 교환의 매개, 가격을 같은 단위로 나타내거나 비교하면 가치의 척도, 받은 돈을 두었다가 나중에 쓰면 가치의 저장이다. 저장을 판단할 때 미래의 구매력이 일정하다고 가정할 필요는 없다.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_FED_MONEY",
+              "quote": "가치의 저장은 받은 돈을 보관해 나중에 사용할 수 있는 기능이다. 가치의 저장을 설명할 때 미래의 구매력이 일정하다고 가정할 필요는 없다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R01_FED_MONEY"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R01_FED_MONEY",
+      "documentId": "SUP_R01_FED_MONEY",
+      "title": "화폐의 세 기능",
+      "documentVersion": "sha256:9bc2744c927fe7b4686f2915cc1d1fefdda2ce76666aa123e0ad787b5cf61723",
+      "references": [
+        {
+          "publisher": "Federal Reserve Board, Lael Brainard",
+          "url": "https://www.federalreserve.gov/newsevents/speech/brainard20191016a.htm",
+          "locator": "Reassessing Money 첫 문단",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.federalreserve.gov/disclaimer.htm",
+          "title": "Digital Currencies, Stablecoins, and the Evolving Payments Landscape",
+          "authors": [
+            "Lael Brainard"
+          ],
+          "license": {
+            "id": "FED_BOARD_PUBLIC_DOMAIN",
+            "url": "https://www.federalreserve.gov/disclaimer.htm",
+            "attribution": "Source: Board of Governors of the Federal Reserve System",
+            "changes": "해당 구간을 한국어 학습용으로 재서술했다."
+          }
+        }
+      ]
+    }
+  ]
+}

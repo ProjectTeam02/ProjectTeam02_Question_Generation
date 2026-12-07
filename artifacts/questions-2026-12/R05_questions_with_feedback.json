@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R05-S0501-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-1",
     "target": "NORMAL_SLOT",
@@ -39,15 +39,14 @@
       "S0501-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0698",
-      "kdi_dic_2030"
+      "SUP_R05_LEREN_C1701"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R05-S0501-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-1",
     "target": "NORMAL_SLOT",
@@ -84,15 +83,14 @@
       "S0501-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0698",
-      "kdi_dic_2030"
+      "SUP_R05_LEREN_C1701"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R05-S0501-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-1",
     "target": "NORMAL_SLOT",
@@ -129,8 +127,7 @@
       "S0501-C03"
     ],
     "sourceDocumentIds": [
-      "bok2026-0698",
-      "kdi_dic_2030"
+      "SUP_R05_LEREN_C1701"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
@@ -272,7 +269,7 @@
   },
   {
     "authoringQuestionId": "R05-S0503-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-3",
     "target": "NORMAL_SLOT",
@@ -309,15 +306,14 @@
       "S0503-C02"
     ],
     "sourceDocumentIds": [
-      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
-      "bok2026-0226"
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R05-S0503-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-3",
     "target": "NORMAL_SLOT",
@@ -354,15 +350,14 @@
       "S0503-C03"
     ],
     "sourceDocumentIds": [
-      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
-      "bok2026-0226"
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R05-S0503-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-3",
     "target": "NORMAL_SLOT",
@@ -399,6 +394,7 @@
       "S0503-C04"
     ],
     "sourceDocumentIds": [
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
       "SUP_R05_SEC_BOND_YTM"
     ],
     "reviewStatus": "NOT_APPROVED",

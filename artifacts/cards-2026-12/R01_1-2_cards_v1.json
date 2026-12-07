@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R01",
+  "stageKey": "1-2",
+  "stageTitle": "합리적 선택과 한계적 사고",
+  "assessmentStageId": "S0102",
+  "assessmentConceptRefs": [
+    "C0104",
+    "C0105"
+  ],
+  "learningObjective": "추가 한 단위의 편익과 기회비용을 비교해 선택한다.",
+  "cards": [
+    {
+      "authoringCardId": "S0102-AI-C0104",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C0104",
+      "conceptName": "합리적 선택",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "하고 싶은 것과 내줘야 할 것을 함께 보기",
+          "body": "준비물을 하나 더 만들면 안내가 더 쉬워질 수 있어요. 그 시간에 할 수 있었던 일을 포기해야 한다면, 추가로 얻는 좋은 점과 내줘야 하는 것을 함께 살펴봐요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_LEREN_C0104",
+              "quote": "편익과 비용을 비교할 수 있는 같은 단위로 평가했다면 순편익은 편익에서 비용을 뺀 값이다. 가능한 대안마다 순편익을 구해 가장 큰 대안을 찾는다. 아무것도 하지 않는 선택이 가능하면 그 결과도 비교한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "순편익이 큰 선택",
+          "body": "편익은 선택으로 얻는 좋은 점이고 비용은 그 선택을 하면서 부담하거나 포기해야 하는 것이에요. 같은 기준으로 비교할 수 있을 때 편익에서 비용을 뺀 값이 순편익이에요. 주어진 조건에서 순편익이 가장 큰 대안을 고르는 것이 합리적 선택이에요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_LEREN_C0104",
+              "quote": "편익과 비용을 비교할 수 있는 같은 단위로 평가했다면 순편익은 편익에서 비용을 뺀 값이다. 가능한 대안마다 순편익을 구해 가장 큰 대안을 찾는다. 아무것도 하지 않는 선택이 가능하면 그 결과도 비교한다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 | 안내판을 하나 더 만들까?",
+          "body": "행사 안내판을 하나 더 만드는 편익을 9점, 그 시간에 가능한 대안 중 가장 가치 있는 휴식을 포기하는 비용을 5점으로 가정해요. 추가 제작의 순편익은 4점이에요. 만들지 않는 선택을 0점 변화로 놓고 다른 차이가 없다면 하나 더 만드는 쪽을 골라요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_LEREN_C0104",
+              "quote": "두 체험장의 편익과 비용이 각각 17점과 9점, 16점과 6점이라면 순편익은 8점과 10점이다. 편익이 더 큰 첫 체험장보다, 비용까지 고려한 순편익이 더 큰 둘째 체험장을 고른다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "선택 전에 편익과 비용의 기준 맞추기",
+          "body": "지금대로 할 때와 바꿀 때를 비교해요. 얻는 것만 따로 보거나 돈이 안 든다는 이유만으로 결정하지 말고, 실제로 포기하는 것까지 같은 기준으로 비교하세요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_LEREN_C0104",
+              "quote": "편익과 비용을 비교할 수 있는 같은 단위로 평가했다면 순편익은 편익에서 비용을 뺀 값이다. 가능한 대안마다 순편익을 구해 가장 큰 대안을 찾는다. 아무것도 하지 않는 선택이 가능하면 그 결과도 비교한다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R01_LEREN_C0104"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    },
+    {
+      "authoringCardId": "S0102-AI-C0105",
+      "authoringVersion": 2,
+      "assessmentConceptRef": "C0105",
+      "conceptName": "한계적 사고",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "한 번 더 하면 무엇이 달라질까요?",
+          "body": "이미 한 일을 합쳐서 보면 다음 하나도 해 볼 만하다고 느낄 수 있어요. 한 번 더 할지 고를 때는 지금까지의 결과에서 얼마나 더 달라지는지가 중요해요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_LEREN_C0105",
+              "quote": "한 단위의 행동을 더 할지 결정할 때는 그 행동 때문에 늘어나는 편익과 비용을 비교한다. 순편익의 추가분은 총편익 변화에서 총비용 변화를 뺀 값이다. 시간이나 자원을 바꿔 쓰면서 놓치는 대안도 추가 비용으로 셀 수 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "한 단위를 더했을 때 달라지는 것",
+          "body": "한계적 사고는 현재 상태를 기준으로 한 단위만 늘렸을 때 추가로 얻는 편익과 추가로 부담하는 비용을 비교하는 방식이에요. 합계나 평균은 추가 한 단위가 주는 순편익을 곧바로 알려주지 않아요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_LEREN_C0105",
+              "quote": "한 단위의 행동을 더 할지 결정할 때는 그 행동 때문에 늘어나는 편익과 비용을 비교한다. 순편익의 추가분은 총편익 변화에서 총비용 변화를 뺀 값이다. 시간이나 자원을 바꿔 쓰면서 놓치는 대안도 추가 비용으로 셀 수 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 | 스티커를 한 장 더 인쇄할까?",
+          "body": "이미 인쇄한 스티커에 한 장을 추가하면 장식 만족이 3점 더 늘어요. 그 대신 같은 시간에 할 수 있었던 가장 좋은 작업을 포기하는 비용은 5점이에요. 다른 조건이 같으면 추가 순편익이 3−5=−2점이므로, 이미 만든 스티커와 무관하게 한 장 더 인쇄하지 않아요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_LEREN_C0105",
+              "quote": "안내 인력을 한 명 더 두면 안내 편익이 10점 늘고, 같은 인력으로 할 수 있었던 교육의 가치가 6점이라면 순편익이 4점 늘어난다. 앞서 발생한 편익이나 비용이 모든 대안에서 같다면 비교 결과에 영향을 주지 않는다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "다음 하나로 생기는 변화에 집중해요",
+          "body": "비교 기준은 지금까지 쓴 비용이나 얻은 만족이 아니라 다음 하나로 새로 생기는 편익과 비용이에요. 추가 편익이 비용보다 크면 늘리는 쪽, 작으면 지금 상태를 유지하는 쪽이 유리해요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R01_LEREN_C0105",
+              "quote": "한 단위의 행동을 더 할지 결정할 때는 그 행동 때문에 늘어나는 편익과 비용을 비교한다. 순편익의 추가분은 총편익 변화에서 총비용 변화를 뺀 값이다. 시간이나 자원을 바꿔 쓰면서 놓치는 대안도 추가 비용으로 셀 수 있다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R01_LEREN_C0105"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R01_LEREN_C0104",
+      "documentId": "SUP_R01_LEREN_C0104",
+      "title": "선택과 순편익",
+      "documentVersion": "sha256:2e2d63d531cdc7306c54470a1ec5fe44ed9a6d4f7de2cb046640ce50fb79b845",
+      "references": []
+    },
+    {
+      "sourceId": "SUP_R01_LEREN_C0105",
+      "documentId": "SUP_R01_LEREN_C0105",
+      "title": "추가 행동의 편익과 비용",
+      "documentVersion": "sha256:3b781af6d23bf2ddc70042f26da38036f90409715694c3220894511b3592b5a1",
+      "references": []
+    }
+  ]
+}

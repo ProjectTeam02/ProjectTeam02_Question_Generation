@@ -1,7 +1,7 @@
 [
   {
     "authoringQuestionId": "R05-BOSS-001",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -39,15 +39,14 @@
       "S0501-C04"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_2030",
-      "bok2026-0698"
+      "SUP_R05_LEREN_C1701"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R05-BOSS-002",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -76,7 +75,7 @@
         "isCorrect": true
       }
     ],
-    "explanation": "가는 200,000원 × 0.05, 나는 100,000원 × 0.10으로 계산해요. 표면금리와 액면가는 다르지만 한 해 이자는 모두 10,000원이에요.",
+    "explanation": "가 채권의 한 해 이자는 200,000원×0.05=10,000원, 나 채권은 100,000원×0.10=10,000원이에요. 액면가와 표면금리는 달라도 같은 이자를 받아요.",
     "difficulty": "EASY",
     "questionCategory": "COMPARISON",
     "evidenceCardIds": [
@@ -85,15 +84,14 @@
       "S0501-C04"
     ],
     "sourceDocumentIds": [
-      "kdi_dic_2030",
-      "bok2026-0698"
+      "SUP_R05_LEREN_C1701"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R05-BOSS-003",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -131,15 +129,14 @@
       "S0502-C04"
     ],
     "sourceDocumentIds": [
-      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
-      "kdi_dic_2030"
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R05-BOSS-004",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -177,15 +174,14 @@
       "S0502-C04"
     ],
     "sourceDocumentIds": [
-      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
-      "kdi_dic_2030"
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R05-BOSS-005",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -223,15 +219,14 @@
       "S0502-C04"
     ],
     "sourceDocumentIds": [
-      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
-      "kdi_dic_2030"
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R05-BOSS-006",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -270,16 +265,15 @@
       "S0503-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R05_SEC_BOND_YTM",
-      "bok2026-0698",
-      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "SUP_R05_SEC_BOND_YTM"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R05-BOSS-007",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -318,16 +312,15 @@
       "S0503-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R05_SEC_BOND_YTM",
-      "bok2026-0698",
-      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "SUP_R05_SEC_BOND_YTM"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R05-BOSS-008",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -356,7 +349,7 @@
         "feedbackText": "1년 뒤에 같은 금액을 받는 가가 연 수익률이 더 높아요. 지급기간이 짧은 쪽과 긴 쪽의 값을 서로 바꾸어 적었어요."
       }
     ],
-    "explanation": "매입가격 100,000원이 121,000원이 되려면 가는 한 해에 1.21배가 되어야 해요. 나는 1.10 × 1.10 = 1.21이므로 해마다 1.10배가 되면 돼요. 연 YTM은 각각 21%와 10%예요.",
+    "explanation": "가 채권은 100,000원이 한 해 뒤 121,000원이 되므로 연 만기수익률이 21%예요. 나 채권은 1.10을 두 번 곱하면 1.21이 되므로 연 만기수익률이 10%예요.",
     "difficulty": "HARD",
     "questionCategory": "COMPARISON",
     "evidenceCardIds": [
@@ -366,16 +359,15 @@
       "S0503-C05"
     ],
     "sourceDocumentIds": [
-      "SUP_R05_SEC_BOND_YTM",
-      "bok2026-0698",
-      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE"
+      "SUP_R05_LEREN_ANNUAL_COUPON_PRICE_TABLE",
+      "SUP_R05_SEC_BOND_YTM"
     ],
     "reviewStatus": "NOT_APPROVED",
     "licenseReviewStatus": "PENDING"
   },
   {
     "authoringQuestionId": "R05-BOSS-009",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -413,7 +405,6 @@
       "S0504-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0045",
       "SUP_R05_SEC_BOND_YTM"
     ],
     "reviewStatus": "NOT_APPROVED",
@@ -421,7 +412,7 @@
   },
   {
     "authoringQuestionId": "R05-BOSS-010",
-    "authoringVersion": 1,
+    "authoringVersion": 2,
     "topicNo": 5,
     "stageKey": "5-BOSS",
     "target": "BOSS_CANDIDATE",
@@ -459,7 +450,6 @@
       "S0504-C04"
     ],
     "sourceDocumentIds": [
-      "bok2026-0045",
       "SUP_R05_SEC_BOND_YTM"
     ],
     "reviewStatus": "NOT_APPROVED",

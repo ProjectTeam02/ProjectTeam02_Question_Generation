@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "status": "DRAFT",
+  "regionId": "R02",
+  "stageKey": "2-2",
+  "stageTitle": "물가상승률과 인플레이션",
+  "assessmentStageId": "S0202",
+  "assessmentConceptRefs": [
+    "C0703",
+    "C0704"
+  ],
+  "learningObjective": "두 시점의 지수로 물가상승률을 구하고 방향을 읽는다.",
+  "cards": [
+    {
+      "authoringCardId": "S0202-AI-C0703",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "C0703",
+      "conceptName": "물가상승률",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "지수 포인트와 퍼센트는 달라요",
+          "body": "두 지수의 차이는 몇 포인트 움직였는지를 보여줘요. 퍼센트로 나타내려면 그 포인트 차이를 이전 지수로 나눠 이전 지수에 비해 얼마나 변했는지 봐야 해요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0703",
+              "quote": "비교할 두 시점의 지수는 지역·항목·작성 기준을 맞춘다. 나중 지수에서 이전 지수를 뺀 다음 이전 지수로 나누고 100을 곱한다. 지수 차이는 포인트이고 이렇게 계산한 비율은 퍼센트다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "물가상승률은 이전 지수 대비 변화율",
+          "body": "같은 기준으로 작성된 물가지수의 두 시점을 비교해요. (나중 지수−이전 지수)÷이전 지수×100으로 계산하면 이전 시점 대비 몇 퍼센트 변했는지 알 수 있어요. 결과가 양수면 오르고, 음수면 내린 거예요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0703",
+              "quote": "비교할 두 시점의 지수는 지역·항목·작성 기준을 맞춘다. 나중 지수에서 이전 지수를 뺀 다음 이전 지수로 나누고 100을 곱한다. 지수 차이는 포인트이고 이렇게 계산한 비율은 퍼센트다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 | 지수가 120에서 126으로 바뀌었어요",
+          "body": "나중 지수 126에서 이전 지수 120을 빼면 6이에요. 이전 지수 120을 분모로 삼아 6÷120×100을 계산하면 5%예요. 이 기간 물가가 5% 오른 거예요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0703",
+              "quote": "지수가 150에서 156으로 오르면 차이는 6포인트지만 상승률은 6 ÷ 150 × 100 = 4%다. 다음 해 156에서 150으로 내리면 하락률의 크기는 6 ÷ 156 × 100으로 달라진다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "지수 차이를 출발점으로 나눠요",
+          "body": "퍼센트를 읽을 때는 오른 지수 폭만 답으로 고르지 않아요. 문제가 묻는 비교 기간에 해당하는 이전 지수를 분모에 두고 결과의 부호를 확인해요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0703",
+              "quote": "비교할 두 시점의 지수는 지역·항목·작성 기준을 맞춘다. 나중 지수에서 이전 지수를 뺀 다음 이전 지수로 나누고 100을 곱한다. 지수 차이는 포인트이고 이렇게 계산한 비율은 퍼센트다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R02_LEREN_C0703"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    },
+    {
+      "authoringCardId": "S0202-AI-C0704",
+      "authoringVersion": 3,
+      "assessmentConceptRef": "C0704",
+      "conceptName": "인플레이션·디플레이션",
+      "sections": [
+        {
+          "pageNo": 1,
+          "sortOrder": 1,
+          "sectionType": "INTRO",
+          "title": "상승률이 낮아졌다는 소식 어떻게 읽을까요?",
+          "body": "물가상승률이 낮아져도 그 수치가 여전히 양수라면 물가 자체는 이전보다 높아요. 가격 수준이 어느 방향으로 움직이는지와 변화의 속도를 나눠서 봐요.",
+          "cardTone": "DEFAULT",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0704",
+              "quote": "여러 품목을 아우르는 전반적인 물가수준이 계속 오르면 인플레이션, 지속적으로 낮아지면 디플레이션이라고 한다. 최근 상승률이 작아져도 그 값이 양수면 물가수준은 여전히 오른다. 기준연도에 비해 높은 지수와 최근 하락은 동시에 성립할 수 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 2,
+          "sortOrder": 1,
+          "sectionType": "DEFINITION",
+          "title": "물가수준의 지속적인 방향이 기준",
+          "body": "인플레이션은 여러 품목을 종합한 물가수준이 지속적으로 오르는 현상이에요. 디플레이션은 물가수준이 지속적으로 내리는 현상이에요. 물건 하나의 가격이나 한 시점의 지수 변동만으로 구분하지 않아요.",
+          "cardTone": "INFO",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0704",
+              "quote": "여러 품목을 아우르는 전반적인 물가수준이 계속 오르면 인플레이션, 지속적으로 낮아지면 디플레이션이라고 한다. 최근 상승률이 작아져도 그 값이 양수면 물가수준은 여전히 오른다. 기준연도에 비해 높은 지수와 최근 하락은 동시에 성립할 수 있다."
+            }
+          ]
+        },
+        {
+          "pageNo": 3,
+          "sortOrder": 1,
+          "sectionType": "EXAMPLE",
+          "title": "가상 예시 | 두 지역의 물가 흐름",
+          "body": "같은 간격으로 잰 가 지역의 지수가 100→105→108이면 물가수준이 계속 오르는 흐름이에요. 나 지역이 100→98→96이면 계속 내리는 흐름이에요. 이 방향이 지속된다면 각각 인플레이션과 디플레이션으로 해석할 수 있어요.",
+          "cardTone": "EXAMPLE",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0704",
+              "quote": "같은 기준으로 계산한 가상 도시 지수가 112, 109, 106으로 이어졌다면 각 값은 100보다 높지만 제시된 기간에는 물가가 계속 내렸다. 다른 도시의 연간 상승률이 7%, 4%, 1%라면 상승 속도가 느려졌을 뿐 물가는 매년 올랐다."
+            }
+          ]
+        },
+        {
+          "pageNo": 4,
+          "sortOrder": 1,
+          "sectionType": "SUMMARY",
+          "title": "상승률이 느려져도 물가는 오를 수 있어요",
+          "body": "물가상승률이 4%에서 2%로 줄어도 두 해 모두 물가는 전년보다 높아요. 물가수준이 오르면서 양의 상승률이 낮아지는 흐름을 디스인플레이션이라고 해요. 물가수준이 지속적으로 내려가는 디플레이션과 구별해요.",
+          "cardTone": "SUCCESS",
+          "evidence": [
+            {
+              "sourceId": "SUP_R02_LEREN_C0704",
+              "quote": "여러 품목을 아우르는 전반적인 물가수준이 계속 오르면 인플레이션, 지속적으로 낮아지면 디플레이션이라고 한다. 최근 상승률이 작아져도 그 값이 양수면 물가수준은 여전히 오른다. 기준연도에 비해 높은 지수와 최근 하락은 동시에 성립할 수 있다."
+            }
+          ]
+        }
+      ],
+      "sourceDocumentIds": [
+        "SUP_R02_LEREN_C0704"
+      ],
+      "reviewStatus": "NOT_APPROVED",
+      "licenseReviewStatus": "PENDING"
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SUP_R02_LEREN_C0703",
+      "documentId": "SUP_R02_LEREN_C0703",
+      "title": "지수에서 물가상승률 구하기",
+      "documentVersion": "sha256:570aaa66685b37b33e4d02949482dbbdc347253621a6f79b6b515a68ca76c0f7",
+      "references": [
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "Inflation and its Measurement",
+          "url": "https://www.rba.gov.au/education/resources/explainers/inflation-and-its-measurement.html",
+          "locator": "CPI calculation; limitations of the CPI",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.rba.gov.au/copyright/",
+          "license": {
+            "id": "CC BY 4.0",
+            "url": "https://www.rba.gov.au/copyright/",
+            "attribution": "Source: Reserve Bank of Australia (accessed 2026-12-07)",
+            "changes": "일반 원리를 한국어로 재작성했다. 상황과 수치는 Leren에서 작성했다."
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "SUP_R02_LEREN_C0704",
+      "documentId": "SUP_R02_LEREN_C0704",
+      "title": "인플레이션과 디플레이션",
+      "documentVersion": "sha256:35f44a1b538af989c99ddd456527787c71b0b2a302ba3d4bfe7ca2df7298d8b9",
+      "references": [
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "Inflation and its Measurement",
+          "url": "https://www.rba.gov.au/education/resources/explainers/inflation-and-its-measurement.html",
+          "locator": "CPI calculation; limitations of the CPI",
+          "purpose": "EVIDENCE_CANDIDATE",
+          "policyUrl": "https://www.rba.gov.au/copyright/",
+          "license": {
+            "id": "CC BY 4.0",
+            "url": "https://www.rba.gov.au/copyright/",
+            "attribution": "Source: Reserve Bank of Australia (accessed 2026-12-07)",
+            "changes": "일반 원리를 한국어로 재작성했다. 상황과 수치는 Leren에서 작성했다."
+          }
+        }
+      ]
+    }
+  ]
+}
