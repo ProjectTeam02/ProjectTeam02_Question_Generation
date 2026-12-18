@@ -55,6 +55,8 @@ def revision_node(dependencies: WorkflowDependencies, policy: WorkflowPolicy):
             "blind_result": None,
             "content_result": None,
             "issues": [],
+            # The revised candidate has not reached the duplicate check yet.
+            "duplicate_check": "NOT_RUN",
             "route": "code",
             "model_calls": calls,
         }

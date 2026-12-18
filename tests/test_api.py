@@ -4,13 +4,13 @@ import json
 
 import httpx
 import pytest
-from conftest import ScriptedClient, generated
+from conftest import ScriptedClient, generated, revise_explanation
 from fastapi.testclient import TestClient
 
 from question_generation.api import create_app
 from question_generation.evidence import InlineEvidenceProvider, SnapshotQuestionBank
 from question_generation.service import QuestionGenerationService
-from question_generation.workflow.ports import WorkflowDependencies
+from question_generation.workflow.ports import WorkflowDependencies, WorkflowPolicy
 
 
 @pytest.mark.parametrize(
@@ -87,10 +87,8 @@ async def test_api_rejects_invalid_internal_request_before_generation(raw_reques
     assert response.status_code == 422
 
 
-@pytest.mark.asyncio
-async def test_review_route_runs_workflow_with_approved_source_version(
-    tmp_path, monkeypatch, raw_question, raw_request, blind_pass, content_pass
-):
+@pytest.fixture
+def review_payload(tmp_path, monkeypatch, raw_question, raw_request, blind_pass):
     monkeypatch.setenv("LEREN_INTERNAL_API_KEY", "internal-test-key")
     source = raw_request["sourceDocuments"][0]
     (tmp_path / "source.txt").write_text(source["text"], encoding="utf-8")
@@ -109,12 +107,7 @@ async def test_review_route_runs_workflow_with_approved_source_version(
     for choice, code in zip(raw_question["choices"], ["PREVIOUS_ERROR", None, "CONDITION_MISREAD", "CONCEPT_CONFUSION"]):
         choice["misconceptionType"] = code
         choice["text"] = options[choice["choiceNo"] - 1]
-    generator = ScriptedClient(generated(raw_question))
-    service = QuestionGenerationService(WorkflowDependencies(
-        InlineEvidenceProvider(), SnapshotQuestionBank(), generator,
-        ScriptedClient(blind_pass), ScriptedClient(content_pass),
-    ))
-    payload = {
+    return {
         "requestId": "00000000-0000-4000-8000-000000000001",
         "concept": {"conceptId": "00000000-0000-4000-8000-000000000002",
                     "conceptCode": raw_request["conceptCode"], "conceptVersion": 2, "title": raw_request["topic"]},
@@ -126,6 +119,18 @@ async def test_review_route_runs_workflow_with_approved_source_version(
         "existingQuestions": [],
         "requested": {"questionCount": 1, "questionCategory": "APPLICATION", "difficulty": "BEGINNER"},
     }
+
+
+@pytest.mark.asyncio
+async def test_review_route_runs_workflow_with_approved_source_version(
+    review_payload, raw_question, blind_pass, content_pass
+):
+    payload = review_payload
+    generator = ScriptedClient(generated(raw_question))
+    service = QuestionGenerationService(WorkflowDependencies(
+        InlineEvidenceProvider(), SnapshotQuestionBank(), generator,
+        ScriptedClient(blind_pass), ScriptedClient(content_pass),
+    ))
     path = "/internal/v1/review-reserve-generation"
     headers = {"X-Internal-API-Key": "internal-test-key"}
     async with httpx.AsyncClient(
@@ -142,6 +147,72 @@ async def test_review_route_runs_workflow_with_approved_source_version(
         rejected = await client.post(path, json=payload, headers=headers)
         assert rejected.json()["status"] == "FAILED"
     assert len(generator.calls) == 1
+
+
+@pytest.mark.parametrize(
+    ("limit", "revision", "expected"),
+    [
+        (0, None, "stage=duplicates issues=DUPLICATE_CONTENT revisions=0"),
+        (1, "valid", None),
+        (1, "duplicate", "stage=duplicates issues=DUPLICATE_CONTENT revisions=1"),
+        (1, "malformed", "stage=code issues=SCHEMA_VIOLATION revisions=1"),
+        (1, "answer", "stage=blind issues=ANSWER_MISMATCH revisions=1"),
+        (1, "explanation", "stage=content issues=EXPLANATION_MISMATCH revisions=1"),
+    ],
+)
+async def test_repeat_review_revalidates_revision_and_logs_only_codes(
+    review_payload, raw_question, blind_pass, content_pass, limit, revision, expected, caplog
+):
+    revised = dict(raw_question, question="이자를 재예치한 뒤 이율을 적용하는 기준은 무엇인가요?")
+    if revision == "duplicate":
+        revised = raw_question
+    if revision == "malformed":
+        revised["private-model-field"] = "private-model-value"
+    solution = blind_pass
+    if revision == "answer":
+        solution = dict(blind_pass, independentChoiceNo=3, supportedChoiceNos=[3])
+    decision = revise_explanation() if revision == "explanation" else content_pass
+    generator = ScriptedClient(generated(raw_question), generated(raw_question), generated(revised))
+    blind = ScriptedClient(blind_pass, blind_pass, solution)
+    content = ScriptedClient(content_pass, content_pass, decision)
+    service = QuestionGenerationService(
+        WorkflowDependencies(
+            InlineEvidenceProvider(), SnapshotQuestionBank(), generator, blind, content
+        ),
+        policy=WorkflowPolicy(max_revisions=limit),
+    )
+    path = "/internal/v1/review-reserve-generation"
+    async with httpx.AsyncClient(
+        transport=httpx.ASGITransport(app=create_app(service)),
+        base_url="http://test",
+        headers={"X-Internal-API-Key": "internal-test-key"},
+    ) as client:
+        first = (await client.post(path, json=review_payload)).json()["questions"][0]
+        review_payload["existingQuestions"] = [
+            {"questionCode": "FIRST", "version": 1, "questionText": first["questionText"]}
+        ]
+        review_payload["requestId"] = "00000000-0000-4000-8000-000000000005"
+        result = (await client.post(path, json=review_payload)).json()
+    assert len(generator.calls) == 2 + limit
+    assert len(blind.calls) == len(content.calls) == (3 if limit and revision != "malformed" else 2)
+    if limit:
+        issues = generator.calls[-1]["user_payload"]["revision"]["issues"]
+        assert [issue["code"] for issue in issues] == ["DUPLICATE_CONTENT"]
+    if expected is None:
+        assert result["questions"][0]["questionText"] == revised["question"]
+        assert "Review generation failed" not in caplog.text
+        return
+    assert result == {
+        "requestId": review_payload["requestId"],
+        "conceptId": review_payload["concept"]["conceptId"],
+        "status": "FAILED",
+    }
+    assert caplog.messages == [
+        f"Review generation failed request={review_payload['requestId']} "
+        f"failure=REVISION_LIMIT_EXCEEDED accepted=0 {expected}"
+    ]
+
+
 def test_review_readiness_checks_approved_source_files(tmp_path, monkeypatch):
     manifest = tmp_path / "manifest.json"
     monkeypatch.setenv("LEREN_INTERNAL_API_KEY", "internal-test")
