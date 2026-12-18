@@ -3,18 +3,23 @@
 import json
 import logging
 from pathlib import Path
-from typing import Literal
+from typing import Literal, get_args
 from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field
 
-from schemas.question_generation import GenerationRequest, Question
-
+from schemas.question_generation import ContentIssueCode, GenerationRequest, Question
 
 Category = Literal["CONCEPT", "COMPARISON", "SCENARIO", "APPLICATION"]
 Difficulty = Literal["BEGINNER", "INTERMEDIATE", "ADVANCED"]
 DIFFICULTY = {"BEGINNER": "EASY", "INTERMEDIATE": "MEDIUM", "ADVANCED": "HARD"}
 logger = logging.getLogger(__name__)
+_REVIEW_ISSUE_CODES = {
+    *get_args(ContentIssueCode),
+    "GENERATION_CONSTRAINT_MISMATCH",
+    "CALCULATION_CHECK_NOT_SUPPORTED",
+    "CALCULATION_OBJECTIVE_REQUIRES_CHECK",
+}
 
 
 class Shape(BaseModel):
@@ -112,6 +117,30 @@ def approved_source_texts(path, requested):
     return result
 
 
+def _validation_details(output):
+    """실패한 문항의 마지막 검증만 요약한다. 원문·피드백·모델 응답은 기록하지 않는다."""
+    error = output.get("failure") or {}
+    last = next(
+        (item for item in reversed(output.get("validationHistory", []))
+         if item["questionIndex"] == error.get("questionIndex")),
+        {},
+    )
+    revisions = last.get("revision", 0)
+    code = error.get("code")
+    if code not in {"REVISION_LIMIT_EXCEEDED", "CONTENT_REJECTED", "CALCULATION_CHECK_INCOMPLETE"}:
+        return "workflow", "-", revisions
+    if output.get("checks", {}).get("finalDuplicates") == "FAIL":
+        return "duplicates", "DUPLICATE_CONTENT", revisions
+    content = last.get("contentResult")
+    if content and content["decision"] == "APPROVE":
+        # 내용 승인이 났어도 독립 풀이가 생성 정답과 다르면 수정을 요구한다.
+        return "blind", "ANSWER_MISMATCH", revisions
+    checks = content or last.get("codeChecks") or {}
+    codes = {item["code"] for item in checks.get("issues", [])}
+    safe = ",".join(sorted(codes & _REVIEW_ISSUE_CODES))
+    return "content" if content else "code", safe or "UNKNOWN", revisions
+
+
 async def generate_review_questions(service, request, manifest):
     keys = {"requestId": str(request.requestId), "conceptId": str(request.concept.conceptId)}
     settings = request.requested
@@ -143,9 +172,14 @@ async def generate_review_questions(service, request, manifest):
     })
     output = await service.generate(workflow)
     if output["status"] != "SUCCESS" or len(output["questions"]) != settings.questionCount:
-        logger.warning("Review generation failed request=%s failure=%s accepted=%s",
-                       keys["requestId"], (output.get("failure") or {}).get("code", "INCOMPLETE_BATCH"),
-                       len(output["questions"]))
+        logger.warning(
+            "Review generation failed request=%s failure=%s accepted=%s "
+            "stage=%s issues=%s revisions=%s",
+            keys["requestId"],
+            (output.get("failure") or {}).get("code", "INCOMPLETE_BATCH"),
+            len(output["questions"]),
+            *_validation_details(output),
+        )
         return {**keys, "status": "FAILED"}
     versions = {s.documentId: s.documentVersion for s in request.sources}
     questions = []
